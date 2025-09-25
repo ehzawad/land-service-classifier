@@ -1,0 +1,20 @@
+# Python caches
+__pycache__/
+*.py[cod]
+
+# Virtual environments
+venv/
+
+# Model artifacts
+gemma_stage1_model/
+
+# Analysis outputs
+confusion_matrix_analysis.png
+confusion_matrix_analysis.pdf
+simple_confusion_analysis.json
+confusion_analysis_results.json
+
+# Editor settings
+*.swp
+.DS_Store
+.claude/

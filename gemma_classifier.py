@@ -379,6 +379,86 @@ class GemmaClassifier:
 
         return results
 
+    def create_confusion_analysis(self, results: Dict[str, Any], output_dir: str):
+        """Create comprehensive confusion matrix analysis and visualizations"""
+        print("Generating confusion matrix analysis and visualizations...")
+
+        # Create confusion matrix visualization
+        cm = np.array(results["confusion_matrix"])
+        cm_normalized = np.array(results["confusion_matrix_normalized"])
+
+        fig, (ax_counts, ax_normalized) = plt.subplots(1, 2, figsize=(14, 6))
+        fig.suptitle('EmbeddingGemma: Bengali Land Service Classification Results',
+                     fontsize=16, fontweight='bold')
+
+        labels = list(self.category_full_names.values())
+
+        # Raw counts confusion matrix
+        sns.heatmap(
+            cm,
+            annot=True,
+            fmt='d',
+            cmap='Blues',
+            xticklabels=labels,
+            yticklabels=labels,
+            ax=ax_counts
+        )
+        ax_counts.set_title('Confusion Matrix (Counts)', fontweight='bold')
+        ax_counts.set_xlabel('Predicted Category')
+        ax_counts.set_ylabel('True Category')
+
+        # Normalized confusion matrix
+        sns.heatmap(
+            cm_normalized,
+            annot=True,
+            fmt='.3f',
+            cmap='Greens',
+            xticklabels=labels,
+            yticklabels=labels,
+            ax=ax_normalized
+        )
+        ax_normalized.set_title('Confusion Matrix (Normalized)', fontweight='bold')
+        ax_normalized.set_xlabel('Predicted Category')
+        ax_normalized.set_ylabel('True Category')
+
+        plt.tight_layout()
+        plt.savefig(f'{output_dir}/confusion_matrix_analysis.png', dpi=300, bbox_inches='tight')
+        print(f"Confusion matrix visualization saved to {output_dir}/confusion_matrix_analysis.png")
+
+        # Create simplified analysis (like original implementation)
+        simplified_results = {
+            "total_misclassifications": len(results["misclassifications"]),
+            "accuracy": results["accuracy"],
+            "classification_report": results["classification_report"],
+            "misclassifications": results["misclassifications"]
+        }
+
+        # Save simplified analysis
+        with open(f'{output_dir}/simple_confusion_analysis.json', 'w', encoding='utf-8') as f:
+            json.dump(simplified_results, f, indent=2, ensure_ascii=False)
+
+        print(f"Simple confusion analysis saved to {output_dir}/simple_confusion_analysis.json")
+
+        # Print detailed misclassification summary
+        print("\nMisclassification Details:")
+        for i, error in enumerate(results["misclassifications"], 1):
+            true_name = self.category_full_names[error['true_category']]
+            pred_name = self.category_full_names[error['predicted_category']]
+            print(f"   {i}. {true_name} -> {pred_name}")
+
+            # Format probability scores
+            score_parts = []
+            for code in ['KHATIYAN', 'LDT', 'LSG', 'MUTATION']:
+                label_full = self.category_full_names[code]
+                score = error['probabilities'][code]
+                score_parts.append(f"{label_full}={score:.3f}")
+            print(f"      Scores: {', '.join(score_parts)}")
+
+        print(f"\nFiles generated:")
+        print(f"   - {output_dir}/evaluation_results.json (complete analysis)")
+        print(f"   - {output_dir}/simple_confusion_analysis.json (simplified analysis)")
+        print(f"   - {output_dir}/confusion_matrix_analysis.png (visualization)")
+
     def predict(self, text: str, return_confidence: bool = False):
         """Predict with final optimized model"""
         if self.calibrated_pipeline is None:
@@ -481,6 +561,9 @@ def main():
 
     # Evaluate on test set
     results = classifier.evaluate_model(test_file)
+
+    # Create comprehensive analysis and visualizations
+    classifier.create_confusion_analysis(results, output_dir)
 
     # Save detailed results
     with open(f"{output_dir}/evaluation_results.json", 'w') as f:

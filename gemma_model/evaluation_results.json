@@ -1,14 +1,14 @@
 {
-  "accuracy": 0.9896142433234422,
-  "balanced_accuracy": 0.9896925561082919,
-  "macro_f1": 0.9897372245454906,
-  "weighted_f1": 0.9896135270253612,
-  "calibration_log_loss": 0.15803638945115486,
+  "accuracy": 0.9881305637982196,
+  "balanced_accuracy": 0.9873697615319762,
+  "macro_f1": 0.9879781255353832,
+  "weighted_f1": 0.9881263647803101,
+  "calibration_log_loss": 0.1567666772703041,
   "classification_report": {
     "Khatian Services": {
-      "precision": 0.993006993006993,
-      "recall": 0.993006993006993,
-      "f1-score": 0.993006993006993,
+      "precision": 0.9929078014184397,
+      "recall": 0.9790209790209791,
+      "f1-score": 0.9859154929577465,
       "support": 143.0
     },
     "Land Development Tax": {
@@ -24,31 +24,31 @@
       "support": 87.0
     },
     "Mutation (Name Transfer)": {
-      "precision": 0.9905660377358491,
-      "recall": 0.9859154929577465,
-      "f1-score": 0.9882352941176471,
+      "precision": 0.985981308411215,
+      "recall": 0.9906103286384976,
+      "f1-score": 0.9882903981264637,
       "support": 213.0
     },
-    "accuracy": 0.9896142433234422,
+    "accuracy": 0.9881305637982196,
     "macro avg": {
-      "precision": 0.98978693584663,
-      "recall": 0.9896925561082919,
-      "f1-score": 0.9897372245454906,
+      "precision": 0.9886159556183332,
+      "recall": 0.9873697615319762,
+      "f1-score": 0.9879781255353832,
       "support": 674.0
     },
     "weighted avg": {
-      "precision": 0.989619431857891,
-      "recall": 0.9896142433234422,
-      "f1-score": 0.9896135270253612,
+      "precision": 0.9881495034553538,
+      "recall": 0.9881305637982196,
+      "f1-score": 0.9881263647803101,
       "support": 674.0
     }
   },
   "confusion_matrix": [
     [
-      142,
-      1,
+      140,
+      2,
       0,
-      0
+      1
     ],
     [
       0,
@@ -64,17 +64,17 @@
     ],
     [
       1,
-      2,
+      1,
       0,
-      210
+      211
     ]
   ],
   "confusion_matrix_normalized": [
     [
-      0.993006993006993,
-      0.006993006993006993,
+      0.9790209790209791,
+      0.013986013986013986,
       0.0,
-      0.0
+      0.006993006993006993
     ],
     [
       0.0,
@@ -90,21 +90,43 @@
     ],
     [
       0.004694835680751174,
-      0.009389671361502348,
+      0.004694835680751174,
       0.0,
-      0.9859154929577465
+      0.9906103286384976
     ]
   ],
   "misclassifications": [
+    {
+      "question": "এসি ল্যান্ড অফিসে নকশা নিতে কত ফি দিতে হয়?",
+      "true_category": "KHATIYAN",
+      "predicted_category": "LDT",
+      "probabilities": {
+        "KHATIYAN": 0.4385531767208253,
+        "LDT": 0.4577588829063515,
+        "LSG": 0.011104574825791927,
+        "MUTATION": 0.09258336554703124
+      }
+    },
     {
       "question": "আপনারা কি ইপর্চা দেন?",
       "true_category": "KHATIYAN",
       "predicted_category": "LDT",
       "probabilities": {
-        "KHATIYAN": 0.25840930056614225,
-        "LDT": 0.4800288228752356,
-        "LSG": 0.016125084943632052,
-        "MUTATION": 0.24543679161499
+        "KHATIYAN": 0.20174164658629734,
+        "LDT": 0.5181372408570405,
+        "LSG": 0.012281275267945268,
+        "MUTATION": 0.2678398372887169
+      }
+    },
+    {
+      "question": "এখন কি অনলাইনে খতিয়ান ঠিক করা যায়?",
+      "true_category": "KHATIYAN",
+      "predicted_category": "MUTATION",
+      "probabilities": {
+        "KHATIYAN": 0.4118058357485001,
+        "LDT": 0.10199839282676007,
+        "LSG": 0.010757839124937689,
+        "MUTATION": 0.47543793229980214
       }
     },
     {
@@ -112,10 +134,10 @@
       "true_category": "LDT",
       "predicted_category": "MUTATION",
       "probabilities": {
-        "KHATIYAN": 0.022773512916356868,
-        "LDT": 0.4784220948459673,
-        "LSG": 0.0030894969326043186,
-        "MUTATION": 0.49571489530507157
+        "KHATIYAN": 0.015783013327832135,
+        "LDT": 0.4716961089593078,
+        "LSG": 0.0029634418217764024,
+        "MUTATION": 0.5095574358910835
       }
     },
     {
@@ -123,10 +145,10 @@
       "true_category": "LDT",
       "predicted_category": "LSG",
       "probabilities": {
-        "KHATIYAN": 0.30049772352827814,
-        "LDT": 0.20663462657049156,
-        "LSG": 0.41711796111944766,
-        "MUTATION": 0.07574968878178259
+        "KHATIYAN": 0.3492570051417144,
+        "LDT": 0.16836014926927514,
+        "LSG": 0.4043908836947345,
+        "MUTATION": 0.07799196189427586
       }
     },
     {
@@ -134,10 +156,10 @@
       "true_category": "LSG",
       "predicted_category": "MUTATION",
       "probabilities": {
-        "KHATIYAN": 0.0005410719815829809,
-        "LDT": 0.037197699531843355,
-        "LSG": 0.3873079546018353,
-        "MUTATION": 0.5749532738847384
+        "KHATIYAN": 0.0005533536201046946,
+        "LDT": 0.035022901358684314,
+        "LSG": 0.4117154627130474,
+        "MUTATION": 0.5527082823081636
       }
     },
     {
@@ -145,10 +167,10 @@
       "true_category": "MUTATION",
       "predicted_category": "KHATIYAN",
       "probabilities": {
-        "KHATIYAN": 0.5600492221837704,
-        "LDT": 0.01783896269611817,
-        "LSG": 0.0061351227645003534,
-        "MUTATION": 0.4159766923556112
+        "KHATIYAN": 0.558008117448331,
+        "LDT": 0.01555806072018453,
+        "LSG": 0.006822322612361475,
+        "MUTATION": 0.41961149921912294
       }
     },
     {
@@ -156,24 +178,13 @@
       "true_category": "MUTATION",
       "predicted_category": "LDT",
       "probabilities": {
-        "KHATIYAN": 0.22338327314156942,
-        "LDT": 0.71719547546233,
-        "LSG": 0.003629082314128225,
-        "MUTATION": 0.05579216908197241
-      }
-    },
-    {
-      "question": "ভার্চুয়াল ভূমি শুনানিতে যোগ দিতে চাই, লিংকটা কীভাবে পাব?",
-      "true_category": "MUTATION",
-      "predicted_category": "LDT",
-      "probabilities": {
-        "KHATIYAN": 0.06918137412075565,
-        "LDT": 0.5149973449542389,
-        "LSG": 0.026642332227260396,
-        "MUTATION": 0.389178948697745
+        "KHATIYAN": 0.17427583453739742,
+        "LDT": 0.778792599731218,
+        "LSG": 0.0034459776230662655,
+        "MUTATION": 0.04348558810831838
       }
     }
   ],
   "total_samples": 674,
-  "misclassified_samples": 7
+  "misclassified_samples": 8
 }

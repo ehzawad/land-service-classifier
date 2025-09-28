@@ -444,15 +444,19 @@ class GemmaClassifier:
         for i, error in enumerate(results["misclassifications"], 1):
             true_name = self.category_full_names[error['true_category']]
             pred_name = self.category_full_names[error['predicted_category']]
-            print(f"   {i}. {true_name} -> {pred_name}")
+            print(f"   {i}. PREDICTED: {pred_name} | CORRECT: {true_name}")
+            print(f"      Question: {error['question']}")
 
-            # Format probability scores
-            score_parts = []
-            for code in ['KHATIYAN', 'LDT', 'LSG', 'MUTATION']:
-                label_full = self.category_full_names[code]
-                score = error['probabilities'][code]
-                score_parts.append(f"{label_full}={score:.3f}")
-            print(f"      Scores: {', '.join(score_parts)}")
+            # Format probability scores - show top 2 for clarity
+            probs = error['probabilities']
+            sorted_probs = sorted(probs.items(), key=lambda x: x[1], reverse=True)
+
+            pred_score = probs[error['predicted_category']]
+            true_score = probs[error['true_category']]
+            margin = pred_score - true_score
+
+            print(f"      Predicted: {pred_name} ({pred_score:.3f}) | Correct: {true_name} ({true_score:.3f}) | Margin: {margin:+.3f}")
+            print(f"      All scores: " + ", ".join([f"{self.category_full_names[k]}={v:.3f}" for k, v in sorted_probs]))
 
         print(f"\nFiles generated:")
         print(f"   - {output_dir}/evaluation_results.json (complete analysis)")

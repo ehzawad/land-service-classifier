@@ -1,0 +1,179 @@
+{
+  "accuracy": 0.9897209985315712,
+  "balanced_accuracy": 0.9897726829805376,
+  "macro_f1": 0.9889892939042281,
+  "weighted_f1": 0.9897276244458371,
+  "calibration_log_loss": 0.14908444827301845,
+  "classification_report": {
+    "Khatian Services": {
+      "precision": 0.9931506849315068,
+      "recall": 0.9931506849315068,
+      "f1-score": 0.9931506849315068,
+      "support": 146.0
+    },
+    "Land Development Tax": {
+      "precision": 0.9872340425531915,
+      "recall": 0.9914529914529915,
+      "f1-score": 0.9893390191897654,
+      "support": 234.0
+    },
+    "Land Services Gateway": {
+      "precision": 0.9772727272727273,
+      "recall": 0.9885057471264368,
+      "f1-score": 0.9828571428571429,
+      "support": 87.0
+    },
+    "Mutation (Name Transfer)": {
+      "precision": 0.9952830188679245,
+      "recall": 0.985981308411215,
+      "f1-score": 0.9906103286384976,
+      "support": 214.0
+    },
+    "accuracy": 0.9897209985315712,
+    "macro avg": {
+      "precision": 0.9882351184063376,
+      "recall": 0.9897726829805376,
+      "f1-score": 0.9889892939042281,
+      "support": 681.0
+    },
+    "weighted avg": {
+      "precision": 0.9897592647105872,
+      "recall": 0.9897209985315712,
+      "f1-score": 0.9897276244458371,
+      "support": 681.0
+    }
+  },
+  "confusion_matrix": [
+    [
+      145,
+      1,
+      0,
+      0
+    ],
+    [
+      0,
+      232,
+      2,
+      0
+    ],
+    [
+      0,
+      0,
+      86,
+      1
+    ],
+    [
+      1,
+      2,
+      0,
+      211
+    ]
+  ],
+  "confusion_matrix_normalized": [
+    [
+      0.9931506849315068,
+      0.00684931506849315,
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      0.9914529914529915,
+      0.008547008547008548,
+      0.0
+    ],
+    [
+      0.0,
+      0.0,
+      0.9885057471264368,
+      0.011494252873563218
+    ],
+    [
+      0.004672897196261682,
+      0.009345794392523364,
+      0.0,
+      0.985981308411215
+    ]
+  ],
+  "misclassifications": [
+    {
+      "question": "আপনারা কি ইপর্চা দেন?",
+      "true_category": "KHATIYAN",
+      "predicted_category": "LDT",
+      "probabilities": {
+        "KHATIYAN": 0.32833628054437475,
+        "LDT": 0.40419546136198115,
+        "LSG": 0.013721281424136877,
+        "MUTATION": 0.2537469766695072
+      }
+    },
+    {
+      "question": "আমার ভূমি মন্ত্রণালয়ের প্রোফাইল থেকে আপত্তি জমা দিয়েছি দুই দিন হয়েছে, স্ট্যাটাস চেক করার উপায় কী?",
+      "true_category": "LDT",
+      "predicted_category": "LSG",
+      "probabilities": {
+        "KHATIYAN": 0.0008559262420130955,
+        "LDT": 0.4960206769585821,
+        "LSG": 0.4993400587768028,
+        "MUTATION": 0.003783338022601883
+      }
+    },
+    {
+      "question": "সিস্টেমে রিকনসিলিয়েশন সফল দেখাচ্ছে, তবু দাখিলা নেই, এখন কী করা উচিত?",
+      "true_category": "LDT",
+      "predicted_category": "LSG",
+      "probabilities": {
+        "KHATIYAN": 0.29609686171540855,
+        "LDT": 0.20710177083409248,
+        "LSG": 0.4121268664842751,
+        "MUTATION": 0.0846745009662239
+      }
+    },
+    {
+      "question": "অনলাইন নামজারি করতে গিয়ে একটা তথ্য দিইনি। আমি কি আবার হালনাগাদ করতে পারব?",
+      "true_category": "LSG",
+      "predicted_category": "MUTATION",
+      "probabilities": {
+        "KHATIYAN": 0.0005567248396159203,
+        "LDT": 0.024936278421872425,
+        "LSG": 0.3862443449129479,
+        "MUTATION": 0.5882626518255638
+      }
+    },
+    {
+      "question": "খতিয়ান নামজারি করতে কত টাকা লাগে?",
+      "true_category": "MUTATION",
+      "predicted_category": "KHATIYAN",
+      "probabilities": {
+        "KHATIYAN": 0.5634164987060937,
+        "LDT": 0.019138003361930674,
+        "LSG": 0.0033631283672876447,
+        "MUTATION": 0.4140823695646881
+      }
+    },
+    {
+      "question": "ভূমিসেবা পোর্টালে নাম কর্তনের খতিয়ান কি চেক করা যায়?",
+      "true_category": "MUTATION",
+      "predicted_category": "LDT",
+      "probabilities": {
+        "KHATIYAN": 0.28904787029154405,
+        "LDT": 0.6407179260421056,
+        "LSG": 0.005422564570918375,
+        "MUTATION": 0.06481163909543186
+      }
+    },
+    {
+      "question": "ভার্চুয়াল ভূমি শুনানিতে যোগ দিতে চাই, লিংকটা কীভাবে পাব?",
+      "true_category": "MUTATION",
+      "predicted_category": "LDT",
+      "probabilities": {
+        "KHATIYAN": 0.09023220367381267,
+        "LDT": 0.5468836228107264,
+        "LSG": 0.03333106998872827,
+        "MUTATION": 0.3295531035267326
+      }
+    }
+  ],
+  "total_samples": 681,
+  "misclassified_samples": 7
+}

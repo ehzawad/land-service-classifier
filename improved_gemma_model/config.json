@@ -1,0 +1,28 @@
+{
+  "model_type": "improved_embeddinggemma_stage1",
+  "embedding_model": "google/embeddinggemma-300m",
+  "num_labels": 4,
+  "label2id": {
+    "KHATIYAN": 0,
+    "LDT": 1,
+    "LSG": 2,
+    "MUTATION": 3
+  },
+  "id2label": {
+    "0": "KHATIYAN",
+    "1": "LDT",
+    "2": "LSG",
+    "3": "MUTATION"
+  },
+  "category_full_names": {
+    "KHATIYAN": "Khatian Services",
+    "LDT": "Land Development Tax",
+    "LSG": "Land Services Gateway",
+    "MUTATION": "Mutation (Name Transfer)"
+  },
+  "best_params": {
+    "clf__C": "1.0",
+    "scale": "StandardScaler()"
+  },
+  "best_cv_score": 0.9865036219539622
+}

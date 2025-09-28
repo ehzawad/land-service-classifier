@@ -1,0 +1,200 @@
+{
+  "accuracy": 0.986784140969163,
+  "balanced_accuracy": 0.9883797317732219,
+  "macro_f1": 0.9856153027763197,
+  "weighted_f1": 0.9867912598779469,
+  "classification_report": {
+    "Khatian Services": {
+      "precision": 0.9798657718120806,
+      "recall": 1.0,
+      "f1-score": 0.9898305084745763,
+      "support": 146.0
+    },
+    "Land Development Tax": {
+      "precision": 1.0,
+      "recall": 0.9743589743589743,
+      "f1-score": 0.987012987012987,
+      "support": 234.0
+    },
+    "Land Services Gateway": {
+      "precision": 0.9662921348314607,
+      "recall": 0.9885057471264368,
+      "f1-score": 0.9772727272727273,
+      "support": 87.0
+    },
+    "Mutation (Name Transfer)": {
+      "precision": 0.986046511627907,
+      "recall": 0.9906542056074766,
+      "f1-score": 0.9883449883449883,
+      "support": 214.0
+    },
+    "accuracy": 0.986784140969163,
+    "macro avg": {
+      "precision": 0.9830511045678622,
+      "recall": 0.9883797317732219,
+      "f1-score": 0.9856153027763197,
+      "support": 681.0
+    },
+    "weighted avg": {
+      "precision": 0.986992322912295,
+      "recall": 0.986784140969163,
+      "f1-score": 0.9867912598779469,
+      "support": 681.0
+    }
+  },
+  "confusion_matrix": [
+    [
+      146,
+      0,
+      0,
+      0
+    ],
+    [
+      1,
+      228,
+      3,
+      2
+    ],
+    [
+      0,
+      0,
+      86,
+      1
+    ],
+    [
+      2,
+      0,
+      0,
+      212
+    ]
+  ],
+  "confusion_matrix_normalized": [
+    [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    [
+      0.004273504273504274,
+      0.9743589743589743,
+      0.01282051282051282,
+      0.008547008547008548
+    ],
+    [
+      0.0,
+      0.0,
+      0.9885057471264368,
+      0.011494252873563218
+    ],
+    [
+      0.009345794392523364,
+      0.0,
+      0.0,
+      0.9906542056074766
+    ]
+  ],
+  "misclassifications": [
+    {
+      "question": "ভূমি মন্ত্রণালয়ের নিবন্ধিত প্রোফাইল থেকে আপত্তি দিয়েছি ২ দিন আগে, এখনও সমাধান হয়নি, এখন কী করব?",
+      "true_category": "LDT",
+      "predicted_category": "LSG",
+      "probabilities": {
+        "KHATIYAN": 0.0040598465274655745,
+        "LDT": 0.47858714879609304,
+        "LSG": 0.5127946857340271,
+        "MUTATION": 0.004558318942414343
+      }
+    },
+    {
+      "question": "আমার ভূমি মন্ত্রণালয়ের প্রোফাইল থেকে আপত্তি জমা দিয়েছি দুই দিন হয়েছে, স্ট্যাটাস চেক করার উপায় কী?",
+      "true_category": "LDT",
+      "predicted_category": "LSG",
+      "probabilities": {
+        "KHATIYAN": 0.0017620513391315119,
+        "LDT": 0.42308012881328044,
+        "LSG": 0.5712762904593671,
+        "MUTATION": 0.003881529388220916
+      }
+    },
+    {
+      "question": "নাম ভুলের আপত্তি জমা দেওয়ার পর কত দিনে রেকর্ড আপডেট হয়?",
+      "true_category": "LDT",
+      "predicted_category": "MUTATION",
+      "probabilities": {
+        "KHATIYAN": 0.0020368148259962697,
+        "LDT": 0.359470008981047,
+        "LSG": 0.15401640119369972,
+        "MUTATION": 0.48447677499925695
+      }
+    },
+    {
+      "question": "ভূমি মন্ত্রণালয়ের ওয়েবসাইটে দাখিলা কি পাওয়া যায়?",
+      "true_category": "LDT",
+      "predicted_category": "MUTATION",
+      "probabilities": {
+        "KHATIYAN": 0.2287888495526594,
+        "LDT": 0.25339911381379226,
+        "LSG": 0.007780625071262519,
+        "MUTATION": 0.5100314115622858
+      }
+    },
+    {
+      "question": "প্রোফাইলে লগইন করে খাজনা পরিশোধ করেছি, দাখিলা কোথায় থেকে নেব?",
+      "true_category": "LDT",
+      "predicted_category": "LSG",
+      "probabilities": {
+        "KHATIYAN": 0.0031915116108005392,
+        "LDT": 0.4966339066666277,
+        "LSG": 0.5000156803508174,
+        "MUTATION": 0.00015890137175425406
+      }
+    },
+    {
+      "question": "সিস্টেমে রিকনসিলিয়েশন সফল দেখাচ্ছে, তবু দাখিলা নেই, এখন কী করা উচিত?",
+      "true_category": "LDT",
+      "predicted_category": "KHATIYAN",
+      "probabilities": {
+        "KHATIYAN": 0.4559901512227727,
+        "LDT": 0.14761730547309784,
+        "LSG": 0.27182950806853373,
+        "MUTATION": 0.1245630352355957
+      }
+    },
+    {
+      "question": "অনলাইন নামজারি করতে গিয়ে একটা তথ্য দিইনি। আমি কি আবার হালনাগাদ করতে পারব?",
+      "true_category": "LSG",
+      "predicted_category": "MUTATION",
+      "probabilities": {
+        "KHATIYAN": 0.0013203306361482424,
+        "LDT": 0.025026924883821137,
+        "LSG": 0.34080479959174514,
+        "MUTATION": 0.6328479448882854
+      }
+    },
+    {
+      "question": "খতিয়ান নামজারি করতে কত টাকা লাগে?",
+      "true_category": "MUTATION",
+      "predicted_category": "KHATIYAN",
+      "probabilities": {
+        "KHATIYAN": 0.6633207488307051,
+        "LDT": 0.024725485500717157,
+        "LSG": 0.0034329687310105435,
+        "MUTATION": 0.3085207969375671
+      }
+    },
+    {
+      "question": "ভূমিসেবা পোর্টালে নাম কর্তনের খতিয়ান কি চেক করা যায়?",
+      "true_category": "MUTATION",
+      "predicted_category": "KHATIYAN",
+      "probabilities": {
+        "KHATIYAN": 0.4937520412743112,
+        "LDT": 0.39902041751738954,
+        "LSG": 0.014791660038970237,
+        "MUTATION": 0.09243588116932894
+      }
+    }
+  ],
+  "total_samples": 681,
+  "misclassified_samples": 9
+}

@@ -19,6 +19,8 @@ def create_question_hash(question: str) -> str:
 
 def remove_duplicates():
     """Remove exact duplicates from test set."""
+    print("🏛️  Ministry of Land (MoL) Dataset Cleaner")
+    print("="*50)
     print("Loading datasets...")
     train_df = pd.read_csv('gemma_train.csv', encoding='utf-8')
     test_df = pd.read_csv('gemma_test.csv', encoding='utf-8')
@@ -47,8 +49,8 @@ def remove_duplicates():
     print(f"New test size: {len(test_df_clean)}")
     
     # Save cleaned test set
-    test_df_clean.to_csv('gemma_test_clean.csv', index=False, encoding='utf-8')
-    print("Saved cleaned test set to 'gemma_test_clean.csv'")
+    test_df_clean.to_csv('mol_test_dataset.csv', index=False, encoding='utf-8')
+    print("Saved cleaned test set to 'mol_test_dataset.csv'")
     
     # Show what was removed
     print("\nRemoved questions:")

@@ -247,7 +247,7 @@ def generate_report(exact_results: Dict, similar_results: List, category_results
 
 def main():
     """Main function to run the data leakage check."""
-    print("Data Leakage Checker for Gemma Datasets")
+    print("🏛️  Ministry of Land (MoL) Dataset Validator")
     print("="*50)
     
     # Load datasets

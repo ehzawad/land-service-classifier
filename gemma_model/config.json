@@ -22,10 +22,10 @@
   },
   "best_params": {
     "clf__C": "2.0",
-    "clf__class_weight": "None",
+    "clf__class_weight": "balanced",
     "scale": "StandardScaler()"
   },
-  "best_cv_score": 0.9824644534695641,
+  "best_cv_score": 0.9802119258008333,
   "optimizations": [
     "Enhanced Bengali text normalization",
     "Train/validation/test split methodology",

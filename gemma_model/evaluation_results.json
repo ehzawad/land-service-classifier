@@ -1,0 +1,190 @@
+{
+  "accuracy": 0.9882525697503671,
+  "balanced_accuracy": 0.9875162497453563,
+  "macro_f1": 0.9880991628032286,
+  "weighted_f1": 0.98824870028309,
+  "calibration_log_loss": 0.15750906756387,
+  "classification_report": {
+    "Khatian Services": {
+      "precision": 0.9930555555555556,
+      "recall": 0.9794520547945206,
+      "f1-score": 0.9862068965517241,
+      "support": 146.0
+    },
+    "Land Development Tax": {
+      "precision": 0.9872340425531915,
+      "recall": 0.9914529914529915,
+      "f1-score": 0.9893390191897654,
+      "support": 234.0
+    },
+    "Land Services Gateway": {
+      "precision": 0.9885057471264368,
+      "recall": 0.9885057471264368,
+      "f1-score": 0.9885057471264368,
+      "support": 87.0
+    },
+    "Mutation (Name Transfer)": {
+      "precision": 0.986046511627907,
+      "recall": 0.9906542056074766,
+      "f1-score": 0.9883449883449883,
+      "support": 214.0
+    },
+    "accuracy": 0.9882525697503671,
+    "macro avg": {
+      "precision": 0.9887104642157727,
+      "recall": 0.9875162497453563,
+      "f1-score": 0.9880991628032286,
+      "support": 681.0
+    },
+    "weighted avg": {
+      "precision": 0.988271410509442,
+      "recall": 0.9882525697503671,
+      "f1-score": 0.98824870028309,
+      "support": 681.0
+    }
+  },
+  "confusion_matrix": [
+    [
+      143,
+      2,
+      0,
+      1
+    ],
+    [
+      0,
+      232,
+      1,
+      1
+    ],
+    [
+      0,
+      0,
+      86,
+      1
+    ],
+    [
+      1,
+      1,
+      0,
+      212
+    ]
+  ],
+  "confusion_matrix_normalized": [
+    [
+      0.9794520547945206,
+      0.0136986301369863,
+      0.0,
+      0.00684931506849315
+    ],
+    [
+      0.0,
+      0.9914529914529915,
+      0.004273504273504274,
+      0.004273504273504274
+    ],
+    [
+      0.0,
+      0.0,
+      0.9885057471264368,
+      0.011494252873563218
+    ],
+    [
+      0.004672897196261682,
+      0.004672897196261682,
+      0.0,
+      0.9906542056074766
+    ]
+  ],
+  "misclassifications": [
+    {
+      "question": "এসি ল্যান্ড অফিসে নকশা নিতে কত ফি দিতে হয়?",
+      "true_category": "KHATIYAN",
+      "predicted_category": "LDT",
+      "probabilities": {
+        "KHATIYAN": 0.43103927855392643,
+        "LDT": 0.4637941142614649,
+        "LSG": 0.00893081054182045,
+        "MUTATION": 0.0962357966427883
+      }
+    },
+    {
+      "question": "আপনারা কি ইপর্চা দেন?",
+      "true_category": "KHATIYAN",
+      "predicted_category": "LDT",
+      "probabilities": {
+        "KHATIYAN": 0.18952071170854726,
+        "LDT": 0.5332761504095336,
+        "LSG": 0.011118106054334696,
+        "MUTATION": 0.2660850318275846
+      }
+    },
+    {
+      "question": "এখন কি অনলাইনে খতিয়ান ঠিক করা যায়?",
+      "true_category": "KHATIYAN",
+      "predicted_category": "MUTATION",
+      "probabilities": {
+        "KHATIYAN": 0.40189443320755325,
+        "LDT": 0.09785581884145203,
+        "LSG": 0.010638811232856833,
+        "MUTATION": 0.48961093671813793
+      }
+    },
+    {
+      "question": "আবেদন করার পর জোত নম্বর কবে পাওয়া যায়?",
+      "true_category": "LDT",
+      "predicted_category": "MUTATION",
+      "probabilities": {
+        "KHATIYAN": 0.013750261271832678,
+        "LDT": 0.4714744454563397,
+        "LSG": 0.0029326311448863353,
+        "MUTATION": 0.5118426621269412
+      }
+    },
+    {
+      "question": "সিস্টেমে রিকনসিলিয়েশন সফল দেখাচ্ছে, তবু দাখিলা নেই, এখন কী করা উচিত?",
+      "true_category": "LDT",
+      "predicted_category": "LSG",
+      "probabilities": {
+        "KHATIYAN": 0.36023875713426634,
+        "LDT": 0.1598885858550977,
+        "LSG": 0.4023186829534736,
+        "MUTATION": 0.07755397405716222
+      }
+    },
+    {
+      "question": "অনলাইন নামজারি করতে গিয়ে একটা তথ্য দিইনি। আমি কি আবার হালনাগাদ করতে পারব?",
+      "true_category": "LSG",
+      "predicted_category": "MUTATION",
+      "probabilities": {
+        "KHATIYAN": 0.0005610654626084695,
+        "LDT": 0.03753665482479265,
+        "LSG": 0.42127818301141307,
+        "MUTATION": 0.5406240967011857
+      }
+    },
+    {
+      "question": "খতিয়ান নামজারি করতে কত টাকা লাগে?",
+      "true_category": "MUTATION",
+      "predicted_category": "KHATIYAN",
+      "probabilities": {
+        "KHATIYAN": 0.550625281278067,
+        "LDT": 0.015288828993972107,
+        "LSG": 0.007245001971806877,
+        "MUTATION": 0.4268408877561541
+      }
+    },
+    {
+      "question": "ভূমিসেবা পোর্টালে নাম কর্তনের খতিয়ান কি চেক করা যায়?",
+      "true_category": "MUTATION",
+      "predicted_category": "LDT",
+      "probabilities": {
+        "KHATIYAN": 0.16664293719995787,
+        "LDT": 0.7877988631716104,
+        "LSG": 0.0035578427813669255,
+        "MUTATION": 0.04200035684706482
+      }
+    }
+  ],
+  "total_samples": 681,
+  "misclassified_samples": 8
+}

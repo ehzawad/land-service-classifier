@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """
-Final Optimized EmbeddingGemma Classifier
-Selective improvements based on proven techniques:
+Optimized EmbeddingGemma Classifier
+Proven techniques for Bengali land service classification:
 - Enhanced Bengali text normalization
 - Proper train/validation/test split
 - Log loss calibration scoring
@@ -35,8 +35,8 @@ from tempfile import mkdtemp
 import warnings
 warnings.filterwarnings('ignore')
 
-class FinalOptimizedGemmaClassifier:
-    """Final optimized classifier with selective, proven improvements"""
+class GemmaClassifier:
+    """Optimized classifier with selective, proven improvements"""
 
     def __init__(self, model_name="google/embeddinggemma-300m", cache_dir=None):
         """Initialize with validated optimizations only"""
@@ -198,9 +198,9 @@ class FinalOptimizedGemmaClassifier:
             return 'sigmoid'
 
     def train_with_validation_split(self, train_file: str,
-                                  output_dir: str = "./final_optimized_model"):
+                                  output_dir: str = "./gemma_model"):
         """Train with proper train/validation/test methodology"""
-        print("Training Final Optimized EmbeddingGemma Classifier")
+        print("Training Optimized EmbeddingGemma Classifier")
         print("=" * 65)
 
         # Load training data
@@ -459,8 +459,8 @@ class FinalOptimizedGemmaClassifier:
 
 def main():
     """Main training and evaluation function"""
-    print("Final Optimized EmbeddingGemma Classifier")
-    print("=" * 65)
+    print("Optimized EmbeddingGemma Classifier")
+    print("=" * 45)
     print("Evidence-based optimizations: Validation Split, Log Loss, Enhanced Normalization")
     print()
 
@@ -472,21 +472,21 @@ def main():
         print("Training or test dataset not found.")
         return
 
-    # Initialize final optimized classifier
-    classifier = FinalOptimizedGemmaClassifier()
+    # Initialize optimized classifier
+    classifier = GemmaClassifier()
 
     # Train with validation methodology
-    output_dir = "./final_optimized_model"
+    output_dir = "./gemma_model"
     classifier.train_with_validation_split(train_file, output_dir)
 
     # Evaluate on test set
     results = classifier.evaluate_model(test_file)
 
     # Save detailed results
-    with open(f"{output_dir}/final_evaluation_results.json", 'w') as f:
+    with open(f"{output_dir}/evaluation_results.json", 'w') as f:
         json.dump(results, f, indent=2, ensure_ascii=False)
 
-    print(f"\nAll final results saved to {output_dir}/")
+    print(f"\nAll results saved to {output_dir}/")
 
 if __name__ == "__main__":
     main()

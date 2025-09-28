@@ -1,5 +1,5 @@
 {
-  "model_type": "improved_embeddinggemma_stage1",
+  "model_type": "final_optimized_embeddinggemma",
   "embedding_model": "google/embeddinggemma-300m",
   "num_labels": 4,
   "label2id": {
@@ -21,8 +21,17 @@
     "MUTATION": "Mutation (Name Transfer)"
   },
   "best_params": {
-    "clf__C": "1.0",
+    "clf__C": "8.0",
+    "clf__class_weight": "balanced",
     "scale": "StandardScaler()"
   },
-  "best_cv_score": 0.9865036219539622
+  "best_cv_score": 0.983480729803679,
+  "optimizations": [
+    "Enhanced Bengali text normalization",
+    "Train/validation/test split methodology",
+    "Log loss calibration scoring",
+    "Embedding normalization",
+    "Expanded hyperparameter search",
+    "Evidence-based feature selection"
+  ]
 }

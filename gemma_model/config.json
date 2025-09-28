@@ -21,11 +21,11 @@
     "MUTATION": "Mutation (Name Transfer)"
   },
   "best_params": {
-    "clf__C": "0.25",
-    "clf__class_weight": "balanced",
+    "clf__C": "2.0",
+    "clf__class_weight": "None",
     "scale": "StandardScaler()"
   },
-  "best_cv_score": 0.9835577316480245,
+  "best_cv_score": 0.9824644534695641,
   "optimizations": [
     "Enhanced Bengali text normalization",
     "Train/validation/test split methodology",

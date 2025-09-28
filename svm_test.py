@@ -13,15 +13,35 @@ from sklearn.svm import SVC
 print("⚡ SVM RBF TEST")
 print("=" * 20)
 
-# Load cached embeddings
-print("📁 Loading cached embeddings...")
-with open('train_embeddings.pkl', 'rb') as f:
-    train_data = pickle.load(f)
-X_train, y_train = train_data['X'], train_data['y']
+# Load and generate embeddings (updated for new dataset names)
+print("📁 Loading datasets and generating embeddings...")
+from sentence_transformers import SentenceTransformer
+import csv
 
-with open('test_embeddings.pkl', 'rb') as f:
-    test_data = pickle.load(f)
-X_test, y_test = test_data['X'], test_data['y']
+def load_dataset(filepath):
+    questions, categories = [], []
+    with open(filepath, 'r', encoding='utf-8') as f:
+        reader = csv.DictReader(f)
+        for row in reader:
+            questions.append(row['question'])
+            categories.append(row['category'])
+    return questions, categories
+
+# Load datasets
+train_questions, train_categories = load_dataset('mol_train_dataset.csv')
+test_questions, test_categories = load_dataset('mol_test_dataset.csv')
+
+# Generate embeddings
+model = SentenceTransformer("google/embeddinggemma-300m")
+X_train = model.encode([f"task: classification | query: {text}" for text in train_questions],
+                      normalize_embeddings=True)
+X_test = model.encode([f"task: classification | query: {text}" for text in test_questions],
+                     normalize_embeddings=True)
+
+# Convert labels
+label2id = {'KHATIYAN': 0, 'LDT': 1, 'LSG': 2, 'MUTATION': 3}
+y_train = np.array([label2id[cat] for cat in train_categories])
+y_test = np.array([label2id[cat] for cat in test_categories])
 
 # Train/validation split
 X_tr, X_val, y_tr, y_val = train_test_split(

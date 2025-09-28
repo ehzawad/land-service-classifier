@@ -545,8 +545,8 @@ def main():
     print()
 
     # Check if datasets exist
-    train_file = 'gemma_train.csv'
-    test_file = 'gemma_test.csv'
+    train_file = 'mol_train_dataset.csv'
+    test_file = 'mol_test_dataset.csv'
 
     if not os.path.exists(train_file) or not os.path.exists(test_file):
         print("Training or test dataset not found.")

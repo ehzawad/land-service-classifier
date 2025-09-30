@@ -1,63 +1,80 @@
-# 🏛️ Ministry of Land (MoL) Dataset Project
+# Bengali Land Service Classification
 
-## Quick Start Guide
+Optimized EmbeddingGemma classifier for categorizing Bengali land service questions into four categories: KHATIYAN, LDT, LSG, and MUTATION.
 
-This project provides tools to validate and clean the MoL question-answering datasets for training and evaluation.
+## Pipeline Architecture
 
-### 📊 Datasets
+EmbeddingGemma (300M) -> StandardScaler -> Logistic Regression -> Sigmoid Calibration (CV=5)
 
-| File | Description | Size | Status |
-|------|-------------|------|--------|
-| `gemma_train.csv` | Training dataset | 2,896 questions | ✅ Ready |
-| `gemma_test.csv` | Original test dataset | 681 questions | ⚠️ Contains duplicates |
-| `mol_test_dataset.csv` | **Cleaned test dataset** | 674 questions | ✅ **Use this!** |
+## Key Features
 
-### 🔧 Tools
+- Enhanced Bengali text normalization with stop word removal
+- Train/validation/test split methodology with leakage prevention
+- Hyperparameter optimization using GridSearchCV with StratifiedGroupKFold
+- Sigmoid calibration for smooth decision boundaries
+- L2 embedding normalization for stable training
 
-#### 1. Dataset Validator
+## Usage
+
+### Training
+
 ```bash
-python mol_dataset_validator.py
+python gemma_classifier.py
 ```
-- Checks for exact duplicate questions between train/test sets
-- Analyzes highly similar questions  
-- Validates category distributions
-- Generates detailed reports
 
-#### 2. Dataset Cleaner
+Trains the model on `mol_train_dataset.csv` and saves to `gemma_model/` directory.
+
+### Evaluation
+
 ```bash
-python mol_dataset_cleaner.py
+python evaluate_model.py
 ```
-- Removes exact duplicates from test set
-- Preserves category balance
-- Creates cleaned dataset (`mol_test_dataset.csv`)
 
-### 📋 Reports Generated
+Evaluates the trained model on `mol_test_dataset.csv` and generates:
+- `confusion_matrix_analysis.png` - Visualization
+- `evaluation_results.json` - Complete metrics
+- `simple_confusion_analysis.json` - Misclassification details
 
-- `mol_data_analysis_report.txt` - Detailed analysis with all findings
-- `mol_project_summary.md` - Comprehensive project documentation
-- `README_MoL.md` - This quick-start guide
+## Dataset
 
-### 🎯 Usage Recommendation
+- **Training**: 2,896 questions (`mol_train_dataset.csv`)
+- **Testing**: 674 questions (`mol_test_dataset.csv`)
 
-**For Model Training & Evaluation:**
-- **Training**: Use `gemma_train.csv` 
-- **Testing**: Use `mol_test_dataset.csv` ✅
+### Category Distribution
 
-### ✅ Data Quality Status
+| Category | Training | Testing |
+|----------|----------|---------|
+| LDT      | 988      | 231     |
+| MUTATION | 920      | 213     |
+| KHATIYAN | 628      | 143     |
+| LSG      | 360      | 87      |
 
-- **Exact Duplicates**: 0 (removed 7 duplicates)
-- **Data Leakage**: ❌ None detected
-- **Category Balance**: ✅ Preserved across all datasets
+## Dependencies
 
-### 📊 Category Distribution
+```bash
+pip install -r requirements.txt
+```
 
-| Category | Train | Test (Clean) | Percentage |
-|----------|-------|--------------|------------|
-| LDT | 988 | 231 | 34.3% |
-| MUTATION | 920 | 213 | 31.6% |
-| KHATIYAN | 628 | 143 | 21.2% |
-| LSG | 360 | 87 | 12.9% |
+## Model Loading and Prediction
 
-### 🚀 Ready to Use!
+```python
+from gemma_classifier import GemmaClassifier
 
-Your MoL datasets are clean and validated. Use `mol_test_dataset.csv` for unbiased model evaluation.
+classifier = GemmaClassifier()
+classifier.load_model('./gemma_model')
+
+# Predict
+category, confidence = classifier.predict("আমার খতিয়ান দরকার", return_confidence=True)
+```
+
+## Output Structure
+
+```
+gemma_model/
+├── final_calibrated_pipeline.pkl    # Trained model
+├── final_grid_search.pkl            # Grid search results
+├── config.json                      # Model configuration
+├── confusion_matrix_analysis.png    # Visualization
+├── evaluation_results.json          # Complete metrics
+└── simple_confusion_analysis.json   # Misclassification analysis
+```

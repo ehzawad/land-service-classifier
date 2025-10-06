@@ -1,10 +1,10 @@
 #!/usr/bin/env python3
 """
-General Inference from input.txt
-Output: Prints question, tag_name, answer (3 columns)
+Inference from input.txt to output.txt
+Reads questions from input.txt, writes simple results to output.txt
 """
 
-import pandas as pd
+import csv
 import warnings
 warnings.filterwarnings('ignore')
 
@@ -12,19 +12,19 @@ from integrated_rag_pipeline import IntegratedRAGPipeline
 from utils import load_tag_answers
 
 
-def inference_from_input(input_file: str = "input.txt"):
+def inference_from_input(input_file: str = "input.txt", output_file: str = "output.txt"):
     """
     Run inference on questions from input.txt
-    Output: question, tag_name, answer
+    Writes to output.txt: question, tag, answer
     """
     print("="*80)
-    print("RAG PIPELINE INFERENCE FROM INPUT.TXT")
+    print("RAG PIPELINE: input.txt -> output.txt")
     print("="*80)
     
     # Load tag-answer mapping
     print("\n[1/3] Loading tag-answer mappings...")
     tag_to_answer = load_tag_answers("tag_answer.csv")
-    print(f"   ✓ Loaded {len(tag_to_answer)} tag-answer pairs")
+    print(f"   Loaded {len(tag_to_answer)} tag-answer pairs")
     
     # Initialize pipeline
     print("\n[2/3] Initializing RAG Pipeline...")
@@ -32,44 +32,42 @@ def inference_from_input(input_file: str = "input.txt"):
         classifier_model_dir="./gemma_model",
         use_cache=True
     )
-    print("   ✓ Pipeline initialized")
+    print("   Pipeline initialized")
     
     # Read questions from input.txt
-    print(f"\n[3/3] Reading questions from {input_file}...")
+    print(f"\n[3/3] Processing {input_file}...")
     with open(input_file, 'r', encoding='utf-8') as f:
         questions = [line.strip() for line in f if line.strip()]
     
-    print(f"   ✓ Loaded {len(questions)} questions")
+    print(f"   Found {len(questions)} questions")
     
-    # Process and print results
+    # Write results to output.txt
+    with open(output_file, 'w', encoding='utf-8', newline='') as f:
+        writer = csv.writer(f)
+        
+        # Write header
+        writer.writerow(['question', 'tag', 'answer'])
+        
+        # Process each question
+        for idx, question in enumerate(questions, 1):
+            # Get prediction
+            result = pipeline.predict(question, top_k=1)
+            
+            predicted_tag = result['predicted_tag']
+            
+            # Get answer
+            answer = tag_to_answer.get(predicted_tag, "No answer available")
+            
+            # Write to CSV
+            writer.writerow([question, predicted_tag, answer])
+            
+            # Print to console
+            print(f"   [{idx}] {question[:50]}... -> {predicted_tag}")
+    
+    print(f"\n   Saved to: {output_file}")
     print("\n" + "="*80)
-    print("INFERENCE RESULTS")
-    print("="*80)
-    print(f"\nFormat: question | tag_name | answer\n")
-    print("-"*80)
-    
-    for idx, question in enumerate(questions, 1):
-        # Get prediction
-        result = pipeline.predict(question, top_k=1)
-        
-        predicted_tag = result['predicted_tag']
-        confidence = result['confidence']
-        predicted_category = result['predicted_category']
-        
-        # Get answer
-        answer = tag_to_answer.get(predicted_tag, "No answer available")
-        
-        # Print results
-        print(f"\n[Query {idx}]")
-        print(f"Question: {question}")
-        print(f"Tag Name: {predicted_tag}")
-        print(f"Category: {predicted_category}")
-        print(f"Confidence: {confidence:.4f}")
-        print(f"Answer: {answer}")
-        print("-"*80)
-    
-    print("\n" + "="*80)
-    print("INFERENCE COMPLETE")
+    print(f"COMPLETE: {len(questions)} questions processed")
+    print(f"Output: {output_file} (3 columns: question | tag | answer)")
     print("="*80)
 
 

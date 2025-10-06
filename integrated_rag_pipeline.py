@@ -1,11 +1,11 @@
 #!/usr/bin/env python3
 """
-Integrated RAG Pipeline: Classification + Category-specific RAG V3
-Combines GemmaClassifier routing with two-stage reranking RAG systems
+Integrated RAG Pipeline: Classification + Category-specific RAG
+Combines GemmaClassifier routing with question-level RAG systems (V1)
 """
 
 from gemma_classifier import GemmaClassifier
-from category_rag_v3 import CategoryRAGv3
+from category_rag import CategoryRAG
 from config_rag import config
 from typing import Dict, List, Optional
 from sentence_transformers import SentenceTransformer
@@ -63,12 +63,11 @@ class IntegratedRAGPipeline:
         thresholds = category_confidence_thresholds or config.DEFAULT_CONFIDENCE_THRESHOLDS
 
         for category in ['KHATIYAN', 'LDT', 'LSG', 'MUTATION']:
-            self.category_rags[category] = CategoryRAGv3(
+            self.category_rags[category] = CategoryRAG(
                 category=category,
                 model=self.embedding_model,  # Share the model
                 confidence_threshold=thresholds.get(category),
-                use_cache=use_cache,
-                learn_threshold=False  # Use provided/default thresholds
+                use_cache=use_cache
             )
 
         print("\n" + "=" * 70)

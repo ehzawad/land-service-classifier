@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """
-Comprehensive Evaluation of Integrated RAG Pipeline V3
-Tests classification + category-specific two-stage reranking RAG on test sets
+Comprehensive Evaluation of Integrated RAG Pipeline
+Tests classification + category-specific question-level RAG on test sets
 """
 
 import pandas as pd

@@ -28,10 +28,7 @@ def evaluate_and_save_csv(output_file: str = "eval_output.txt"):
         classifier_model_dir="./gemma_model",
         use_cache=True
     )
-    
-    # Set custom thresholds (lower for LDT)
-    pipeline.category_rags['LDT'].confidence_threshold = 0.70
-    print("   ✓ Pipeline initialized (LDT threshold: 0.70)")
+    print("   Pipeline initialized")
     
     # Categories and their test files
     categories = {

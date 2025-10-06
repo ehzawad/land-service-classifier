@@ -223,7 +223,7 @@ def main():
 
     for query in test_queries:
         result = pipeline.predict(query, top_k=1)
-        print(f"\n✅ Query: '{query[:60]}...'")
+        print(f"\nQuery: '{query[:60]}...'")
         print(f"   → Category: {result['predicted_category']}")
         print(f"   → Tag: {result['predicted_tag']}")
         print(f"   → RAG Confidence: {result['confidence']:.4f}")

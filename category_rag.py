@@ -42,13 +42,13 @@ class CategoryRAG:
         self.category = category
         self.use_cache = use_cache
 
-        logger.info(f"🚀 Initializing {category} RAG System...")
+        logger.info(f"Initializing {category} RAG System...")
 
         # Use shared model or create new one
         if model is not None:
             self.model = model
         else:
-            logger.info(f"🔧 Loading EmbeddingGemma model...")
+            logger.info(f"Loading EmbeddingGemma model...")
             self.model = SentenceTransformer(
                 config.MODEL_NAME,
                 trust_remote_code=config.TRUST_REMOTE_CODE,
@@ -76,12 +76,12 @@ class CategoryRAG:
         self._load_data()
         self._load_or_build_index()
 
-        logger.info(f"✅ {category} RAG System ready! ({len(self.train_questions)} train, "
+        logger.info(f"{category} RAG System ready! ({len(self.train_questions)} train, "
                    f"{len(self.test_questions)} test samples)")
 
     def _load_data(self):
         """Load training and test data for this category"""
-        logger.info(f"📂 Loading {self.category} data...")
+        logger.info(f"Loading {self.category} data...")
 
         # Load training data
         train_df = pd.read_csv(self.train_file)
@@ -99,7 +99,7 @@ class CategoryRAG:
     def _load_or_build_index(self):
         """Load cached FAISS index or build new one"""
         if self.use_cache and self.index_path.exists() and self.metadata_path.exists():
-            logger.info(f"📂 Loading cached FAISS index for {self.category}...")
+            logger.info(f"Loading cached FAISS index for {self.category}...")
             try:
                 self.index = faiss.read_index(str(self.index_path))
 
@@ -110,19 +110,19 @@ class CategoryRAG:
                 if (metadata.get('category') == self.category and
                     metadata.get('num_samples') == len(self.train_questions)):
 
-                    logger.info(f"   ✅ Loaded cached index: {self.index.ntotal} vectors")
+                    logger.info(f"   Loaded cached index: {self.index.ntotal} vectors")
                     return
                 else:
-                    logger.info("   ⚠️ Cache mismatch, rebuilding...")
+                    logger.info("   Cache mismatch, rebuilding...")
             except Exception as e:
-                logger.info(f"   ⚠️ Cache load failed: {e}, rebuilding...")
+                logger.info(f"   Cache load failed: {e}, rebuilding...")
 
         # Build new index
         self._build_index()
 
         # Save index and metadata
         if self.use_cache:
-            logger.info(f"💾 Saving FAISS index for {self.category}...")
+            logger.info(f"Saving FAISS index for {self.category}...")
             faiss.write_index(self.index, str(self.index_path))
 
             metadata = {
@@ -137,7 +137,7 @@ class CategoryRAG:
 
     def _build_index(self):
         """Build FAISS index from training questions with EmbeddingGemma prompts"""
-        logger.info(f"🔨 Building FAISS index for {self.category}...")
+        logger.info(f"Building FAISS index for {self.category}...")
 
         # Format training questions as documents with EmbeddingGemma prompts
         prompted_documents = [
@@ -158,7 +158,7 @@ class CategoryRAG:
         self.index = faiss.IndexFlatIP(embeddings.shape[1])
         self.index.add(embeddings.astype('float32'))
 
-        logger.info(f"   ✅ Built index: {self.index.ntotal} vectors, {embeddings.shape[1]}D")
+        logger.info(f"   Built index: {self.index.ntotal} vectors, {embeddings.shape[1]}D")
 
     def classify(self, query: str, top_k: Optional[int] = None) -> Dict:
         """
@@ -224,12 +224,11 @@ class CategoryRAG:
         if use_test_set:
             questions = self.test_questions
             true_tags = self.test_tags
-            logger.info(f"🧪 Evaluating {self.category} on test set...")
+            logger.info(f"Evaluating {self.category} on test set...")
         else:
             questions = self.train_questions
             true_tags = self.train_tags
-            logger.warning(f"⚠️  Evaluating {self.category} on training set "
-                          f"- expect inflated accuracy")
+            logger.warning(f"Evaluating {self.category} on training set - expect inflated accuracy")
 
         predictions = []
         confidences = []
@@ -269,7 +268,7 @@ class CategoryRAG:
 
 def main():
     """Demo of category-specific RAG"""
-    print("🚀 Category-specific RAG Demo")
+    print("Category-specific RAG Demo")
     print("=" * 70)
 
     # Test on LDT category
@@ -278,7 +277,7 @@ def main():
 
     # Show stats
     stats = rag.get_stats()
-    print(f"\n📊 {category} Statistics:")
+    print(f"\n{category} Statistics:")
     for key, value in stats.items():
         print(f"   {key}: {value}")
 
@@ -286,14 +285,14 @@ def main():
     test_query = rag.test_questions[0]
     result = rag.classify(test_query)
 
-    print(f"\n📝 Sample Classification:")
+    print(f"\nSample Classification:")
     print(f"   Query: {result['query']}")
     print(f"   Predicted: {result['predicted_tag']}")
     print(f"   Confidence: {result['confidence']:.4f}")
 
     # Evaluate
     eval_results = rag.evaluate(use_test_set=True)
-    print(f"\n🎯 Test Set Results:")
+    print(f"\nTest Set Results:")
     print(f"   Accuracy: {eval_results['accuracy']:.2%}")
     print(f"   Avg Confidence: {eval_results['average_confidence']:.4f}")
 

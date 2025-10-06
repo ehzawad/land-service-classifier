@@ -26,14 +26,12 @@ class IntegratedRAGPipeline:
 
     def __init__(self,
                  classifier_model_dir: str = "./gemma_model",
-                 category_confidence_thresholds: Optional[Dict[str, float]] = None,
                  use_cache: bool = True):
         """
         Initialize integrated RAG pipeline
 
         Args:
             classifier_model_dir: Directory containing trained classification model
-            category_confidence_thresholds: Custom confidence thresholds per category
             use_cache: Whether to use cached FAISS indexes
         """
         print("=" * 70)
@@ -59,14 +57,10 @@ class IntegratedRAGPipeline:
         print("\n[3/3] Loading Category-specific RAG Systems...")
         self.category_rags = {}
 
-        # Get confidence thresholds (use defaults if not provided)
-        thresholds = category_confidence_thresholds or config.DEFAULT_CONFIDENCE_THRESHOLDS
-
         for category in ['KHATIYAN', 'LDT', 'LSG', 'MUTATION']:
             self.category_rags[category] = CategoryRAG(
                 category=category,
                 model=self.embedding_model,  # Share the model
-                confidence_threshold=thresholds.get(category),
                 use_cache=use_cache
             )
 
@@ -92,7 +86,6 @@ class IntegratedRAGPipeline:
                 - predicted_category: Predicted category from classifier
                 - predicted_tag: Most similar tag from category RAG
                 - confidence: RAG similarity score
-                - meets_threshold: Whether confidence meets category threshold
                 - similar_questions: List of top-k similar questions from RAG
                 - category_confidence: Category prediction scores (optional)
         """
@@ -112,7 +105,6 @@ class IntegratedRAGPipeline:
             'predicted_category': predicted_category,
             'predicted_tag': rag_result['predicted_tag'],
             'confidence': rag_result['confidence'],
-            'meets_threshold': rag_result['meets_threshold'],
             'similar_questions': rag_result['similar_questions'],
         }
 
@@ -174,8 +166,6 @@ class IntegratedRAGPipeline:
         explanation.append("STEP 2: Category-specific RAG Search")
         explanation.append("-" * 70)
         explanation.append(f"Searching within: {result['predicted_category']} category")
-        explanation.append(f"Confidence Threshold: "
-                          f"{self.category_rags[result['predicted_category']].confidence_threshold:.4f}")
         explanation.append(f"\nTop {len(result['similar_questions'])} Similar Questions (RAG):")
 
         for i, sim_q in enumerate(result['similar_questions'], 1):
@@ -188,7 +178,6 @@ class IntegratedRAGPipeline:
         explanation.append("-" * 70)
         explanation.append(f"Predicted Tag: {result['predicted_tag']}")
         explanation.append(f"RAG Confidence: {result['confidence']:.4f}")
-        explanation.append(f"Meets Threshold: {result['meets_threshold']}")
 
         explanation.append("\n" + "=" * 70)
 
@@ -234,12 +223,10 @@ def main():
 
     for query in test_queries:
         result = pipeline.predict(query, top_k=1)
-        status = "✅" if result['meets_threshold'] else "⚠️"
-        print(f"\n{status} Query: '{query[:60]}...'")
+        print(f"\n✅ Query: '{query[:60]}...'")
         print(f"   → Category: {result['predicted_category']}")
         print(f"   → Tag: {result['predicted_tag']}")
         print(f"   → RAG Confidence: {result['confidence']:.4f}")
-        print(f"   → Meets Threshold: {result['meets_threshold']}")
 
     # Detailed explanation for one query
     print("\n\n" + "=" * 70)
@@ -264,7 +251,6 @@ def main():
         print(f"    Training Samples: {cat_stats['training_samples']}")
         print(f"    Test Samples: {cat_stats['test_samples']}")
         print(f"    Unique Tags: {cat_stats['unique_tags']}")
-        print(f"    Confidence Threshold: {cat_stats['confidence_threshold']:.4f}")
 
 
 if __name__ == "__main__":

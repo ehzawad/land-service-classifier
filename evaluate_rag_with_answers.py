@@ -13,11 +13,7 @@ warnings.filterwarnings('ignore')
 
 from integrated_rag_pipeline import IntegratedRAGPipeline
 from config_rag import config
-
-def load_tag_answers(tag_answer_file: str = "tag_answer.csv") -> Dict[str, str]:
-    """Load tag-to-answer mappings"""
-    df = pd.read_csv(tag_answer_file)
-    return dict(zip(df['tag'], df['answer']))
+from utils import load_tag_answers
 
 
 def evaluate_category(pipeline: IntegratedRAGPipeline,

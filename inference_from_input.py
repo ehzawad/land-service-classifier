@@ -9,11 +9,7 @@ import warnings
 warnings.filterwarnings('ignore')
 
 from integrated_rag_pipeline import IntegratedRAGPipeline
-
-def load_tag_answers(tag_answer_file: str = "tag_answer.csv"):
-    """Load tag-to-answer mappings"""
-    df = pd.read_csv(tag_answer_file)
-    return dict(zip(df['tag'], df['answer']))
+from utils import load_tag_answers
 
 
 def inference_from_input(input_file: str = "input.txt"):
@@ -36,10 +32,7 @@ def inference_from_input(input_file: str = "input.txt"):
         classifier_model_dir="./gemma_model",
         use_cache=True
     )
-    
-    # Set custom thresholds (lower for LDT)
-    pipeline.category_rags['LDT'].confidence_threshold = 0.70
-    print("   ✓ Pipeline initialized (LDT threshold: 0.70)")
+    print("   ✓ Pipeline initialized")
     
     # Read questions from input.txt
     print(f"\n[3/3] Reading questions from {input_file}...")

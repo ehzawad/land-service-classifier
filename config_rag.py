@@ -29,14 +29,6 @@ class RAGConfig:
     CONVERT_TO_NUMPY = True
     NORMALIZE_EMBEDDINGS = True
 
-    # Default confidence thresholds per category (can be customized)
-    DEFAULT_CONFIDENCE_THRESHOLDS = {
-        'KHATIYAN': 0.75,
-        'LDT': 0.75,
-        'LSG': 0.75,
-        'MUTATION': 0.75
-    }
-
     # Retrieval parameters
     TOP_K_SIMILAR = 3  # Number of similar documents to retrieve
 
@@ -48,23 +40,19 @@ class RAGConfig:
     CATEGORIES = {
         'KHATIYAN': {
             'train_file': 'khatiyan_train.csv',
-            'test_file': 'khatiyan_test.csv',
-            'queries_file': 'Khatiyan_queries_with_tags.csv'  # Note: capital K
+            'test_file': 'khatiyan_test.csv'
         },
         'LDT': {
             'train_file': 'ldt_train.csv',
-            'test_file': 'ldt_test.csv',
-            'queries_file': 'ldt_queries_with_tags.csv'
+            'test_file': 'ldt_test.csv'
         },
         'LSG': {
             'train_file': 'lsg_train.csv',
-            'test_file': 'lsg_test.csv',
-            'queries_file': 'lsg_queries_with_tags.csv'
+            'test_file': 'lsg_test.csv'
         },
         'MUTATION': {
             'train_file': 'mutation_train.csv',
-            'test_file': 'mutation_test.csv',
-            'queries_file': 'mutation_queries_with_tags.csv'
+            'test_file': 'mutation_test.csv'
         }
     }
 
@@ -77,7 +65,6 @@ class RAGConfig:
         return {
             'train': category_dir / config['train_file'],
             'test': category_dir / config['test_file'],
-            'queries': category_dir / config['queries_file'],
             'cache_dir': cls.CACHE_DIR / category
         }
 

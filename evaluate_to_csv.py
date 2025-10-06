@@ -11,11 +11,7 @@ import warnings
 warnings.filterwarnings('ignore')
 
 from integrated_rag_pipeline import IntegratedRAGPipeline
-
-def load_tag_answers(tag_answer_file: str = "tag_answer.csv"):
-    """Load tag-to-answer mappings"""
-    df = pd.read_csv(tag_answer_file)
-    return dict(zip(df['tag'], df['answer']))
+from utils import load_tag_answers
 
 
 def evaluate_and_save_csv(output_file: str = "eval_output.txt"):

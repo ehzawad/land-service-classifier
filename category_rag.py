@@ -27,7 +27,6 @@ class CategoryRAG:
     def __init__(self,
                  category: str,
                  model: Optional[SentenceTransformer] = None,
-                 confidence_threshold: Optional[float] = None,
                  use_cache: bool = True):
         """
         Initialize category-specific RAG system
@@ -35,14 +34,12 @@ class CategoryRAG:
         Args:
             category: Category name (KHATIYAN, LDT, LSG, MUTATION)
             model: Shared SentenceTransformer model (optional, will create if None)
-            confidence_threshold: Minimum confidence for predictions
             use_cache: Whether to use cached FAISS index
         """
         if category not in config.CATEGORIES:
             raise ValueError(f"Invalid category: {category}. Must be one of {list(config.CATEGORIES.keys())}")
 
         self.category = category
-        self.confidence_threshold = confidence_threshold or config.DEFAULT_CONFIDENCE_THRESHOLDS[category]
         self.use_cache = use_cache
 
         logger.info(f"🚀 Initializing {category} RAG System...")
@@ -50,7 +47,6 @@ class CategoryRAG:
         # Use shared model or create new one
         if model is not None:
             self.model = model
-            self.owns_model = False
         else:
             logger.info(f"🔧 Loading EmbeddingGemma model...")
             self.model = SentenceTransformer(
@@ -58,7 +54,6 @@ class CategoryRAG:
                 trust_remote_code=config.TRUST_REMOTE_CODE,
                 device='cuda' if torch.cuda.is_available() else 'cpu'
             )
-            self.owns_model = True
 
         # Get file paths
         paths = config.get_category_paths(category)
@@ -207,14 +202,12 @@ class CategoryRAG:
         # Primary prediction from most similar
         predicted_tag = similar_questions[0]['tag']
         confidence = similar_questions[0]['similarity']
-        meets_threshold = confidence >= self.confidence_threshold
 
         return {
             'category': self.category,
             'query': query,
             'predicted_tag': predicted_tag,
             'confidence': confidence,
-            'meets_threshold': meets_threshold,
             'similar_questions': similar_questions
         }
 
@@ -240,20 +233,11 @@ class CategoryRAG:
 
         predictions = []
         confidences = []
-        top3_correct = 0
-        top5_correct = 0
 
         for question, true_tag in zip(questions, true_tags):
-            result = self.classify(question, top_k=5)
+            result = self.classify(question, top_k=1)
             predictions.append(result['predicted_tag'])
             confidences.append(result['confidence'])
-
-            # Check top-K accuracy
-            similar_tags = [q['tag'] for q in result['similar_questions']]
-            if true_tag in similar_tags[:3]:
-                top3_correct += 1
-            if true_tag in similar_tags[:5]:
-                top5_correct += 1
 
         # Calculate metrics
         from sklearn.metrics import accuracy_score
@@ -263,8 +247,6 @@ class CategoryRAG:
         return {
             'category': self.category,
             'accuracy': accuracy,
-            'top3_accuracy': top3_correct / len(questions),
-            'top5_accuracy': top5_correct / len(questions),
             'average_confidence': avg_confidence,
             'total_samples': len(questions),
             'predictions': predictions,
@@ -281,8 +263,7 @@ class CategoryRAG:
             'training_samples': len(self.train_questions),
             'test_samples': len(self.test_questions),
             'unique_tags': len(set(self.train_tags)),
-            'embedding_dim': config.EMBEDDING_DIM,
-            'confidence_threshold': self.confidence_threshold
+            'embedding_dim': config.EMBEDDING_DIM
         }
 
 
@@ -309,14 +290,11 @@ def main():
     print(f"   Query: {result['query']}")
     print(f"   Predicted: {result['predicted_tag']}")
     print(f"   Confidence: {result['confidence']:.4f}")
-    print(f"   Meets threshold: {result['meets_threshold']}")
 
     # Evaluate
     eval_results = rag.evaluate(use_test_set=True)
     print(f"\n🎯 Test Set Results:")
     print(f"   Accuracy: {eval_results['accuracy']:.2%}")
-    print(f"   Top-3 Accuracy: {eval_results['top3_accuracy']:.2%}")
-    print(f"   Top-5 Accuracy: {eval_results['top5_accuracy']:.2%}")
     print(f"   Avg Confidence: {eval_results['average_confidence']:.4f}")
 
 

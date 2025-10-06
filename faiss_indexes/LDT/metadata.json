@@ -1,0 +1,27 @@
+{
+  "tag_list": [
+    "ldt_definition",
+    "ldt_payment_procedure",
+    "ldt_holding_definition",
+    "ldt_hloding_approval",
+    "ldt_holding_approval_time",
+    "ldt_holding_correction",
+    "ldt_paid_dakhila_receive_time",
+    "ldt_dakhila_not_received",
+    "ldt_objection_submitted_correction_timeline",
+    "ldt_payment_website",
+    "ldt_khajna_rate_for_farming",
+    "ldt_partial_khajna_payment_procedure",
+    "ldt_advance_khajna_payment_procedure",
+    "ldt_heir_khajna_payment_frequency",
+    "ldt_dakhila_online_download",
+    "ldt_profile_khatian_attach_limit",
+    "ldt_payment_without_holding",
+    "ldt_payment_reconciliation_no_receipt_troubleshoot",
+    "ldt_dakhila_authenticity_check"
+  ],
+  "num_tags": 19,
+  "embedding_dim": 768,
+  "index_type": "IndexFlatIP",
+  "model": "google/embeddinggemma-300m"
+}

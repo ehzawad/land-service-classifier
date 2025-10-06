@@ -1,0 +1,215 @@
+question,tag
+নামজারি করতে অফিসে কত টাকা জমা দিতে হয়?,mutation_fee
+নামজারি মিউটেশন করতে মোট কত টাকা লাগে?,mutation_fee
+ভূমি মন্ত্রণালয় অনুযায়ী মিউটেশন ফি কত?,mutation_fee
+খতিয়ান নামজারি করতে কত টাকা লাগে?,mutation_fee
+ইমিউটেশন ফি কত টাকা দেয়ার কথা?,mutation_fee
+ই মিউটেশন করতে ন্যূনতম কত টাকা দরকার?,mutation_fee
+জমাভাগ করতে সরকার নির্ধারিত মোট ফি কত?,mutation_fee
+জমি ভাগ করতে পুরোটা মিলিয়ে কত টাকা ধরতে হবে?,mutation_fee
+নামজারি খারিজের চার্জ কত দিতে হয়?,mutation_fee
+খারিজের টাকা কত পরিশোধ করতে হবে?,mutation_fee
+সরকারি নিয়মে নামজারি খারিজের খরচ কত?,mutation_fee
+ভূমি মন্ত্রণালয়ের নিয়মে খারিজ করতে কত টাকা লাগে?,mutation_fee
+ভূমি মন্ত্রণালয়ের জমা একত্রীকরণে সরকারি ফি কত?,mutation_fee
+জমা একত্রিকরণ সম্পন্ন করতে মোট খরচ কত?,mutation_fee
+নাম কর্তন শেষ করতে মোট কত টাকা লাগবে?,mutation_fee
+নাম কর্তনের সব খরচ মিলিয়ে কত দিতে হবে?,mutation_fee
+বর্তমান নামজারি ফি কত টাকা?,mutation_fee
+ফি তালিকা অনুযায়ী নামজারির সরকারি ফি কত?,mutation_fee
+অনলাইনে নামজারির ফি ঠিক কত?,mutation_fee
+নামজারি অনলাইনে করতে ফি কত পড়ে?,mutation_fee
+নামজারি করতে কী কী কাগজ লাগবে বলবেন?,mutation_documents
+জমির নামজারির জন্য কোন কোন ডকুমেন্ট লাগে?,mutation_documents
+মিউটেশন করতে প্রয়োজনীয় কাগজপত্রগুলো কী কী?,mutation_documents
+জমির মিউটেশন করতে কী কী ডকুমেন্ট লাগবে?,mutation_documents
+নামজারি করতে কোন কোন কাগজ চায়?,mutation_documents_submission_in_land_ministry
+ভূমি অফিসে খারিজ করতে কী কী কাগজ দরকার?,mutation_documents_submission_in_land_ministry
+জমা খারিজের প্রয়োজনীয় কাগজপত্র কী কী?,mutation_documents
+জমা খারিজ করতে কী কী নথিপত্র দরকার?,mutation_documents
+জমা একত্রীকরণের আবেদনে কোন কোন কাগজ সংযুক্ত করতে হবে?,mutation_documents
+উপজেলা ভূমি অফিসে জমা একত্রীকরণ করতে কী কী কাগজপত্র লাগবে?,mutation_documents
+মিউটেশন করার জন্য কোন কোন কাগজ জমা দিতে হবে?,mutation_documents
+ইমিউটেশন করতে কোন কোন কাগজ লাগে?,mutation_documents
+নামজারি হবার সময়সীমা কতদিন?,mutation_processing_time
+ভূমি মন্ত্রণালয়ের নামজারি করতে কতদিন লাগে?,mutation_processing_time
+নামজারি করতে আনুমানিক কতদিন সময় ধরতে হবে?,mutation_processing_time
+নামজারি শেষ হতে সাধারণত কত কর্মদিবস লাগে?,mutation_processing_time
+মিউটেশন রেকর্ড আপডেট হতে কতদিন অপেক্ষা করতে হয়?,mutation_processing_time
+ভূমি মন্ত্রণালয়ের মিউটেশন সেবা পেতে কত কর্মদিবস লাগে?,mutation_processing_time
+খারিজ প্রক্রিয়া শেষ হতে কতটা সময় ধরতে হবে?,mutation_processing_time
+জমির খতিয়ান খারিজ করতে মোট কত দিন লাগে?,mutation_processing_time
+খারিজের কাজ শেষ হতে কত সময় লাগে?,mutation_processing_time
+ইমিউটেশন সম্পন্ন হতে সাধারণত কতদিন সময় লাগে?,mutation_processing_time
+জমাভাগের কাজ শেষ করতে কত কর্মদিবস ধরতে হয়?,mutation_processing_time
+ভূমি মন্ত্রণালয়ের জমাভাগে আনুমানিক কত কর্মদিবস লাগে?,mutation_processing_time
+অনলাইনে জমা একত্রীকরণ করলে কত দিন লাগে?,mutation_processing_time
+জমা একত্রীকরণ কাজটা করতে কত দিন ধরতে হবে?,mutation_processing_time
+ভূমি অফিসে নাম কর্তনের টাইমলাইনটা কয় কর্মদিবস?,mutation_processing_time
+খতিয়ান থেকে নাম কর্তন করতে কত কর্মদিবস সময় লাগে?,mutation_processing_time
+জমা খারিজ ফাইনাল হতে কতদিন সময় লাগে?,mutation_processing_time
+জমা খারিজের ফলাফল পেতে কতদিন অপেক্ষা করতে হবে?,mutation_processing_time
+খারিজ সেবার আনুমানিক সময় কত কর্মদিবস?,mutation_processing_time
+আবেদন থেকে খারিজ ফাইনাল হতে কতদিন লাগে?,mutation_processing_time
+ডিজিটালি নামজারি করা যাবে কি?,mutation_online_application_availability
+ভূমি সেবার অনলাইন মাধ্যমে নামজারি করা সম্ভব কি?,mutation_online_application_availability
+অফিসে না গিয়ে ইন্টারনেটে খারিজ করা যাবে?,mutation_online_application_availability
+মোবাইল থেকে অনলাইনে খারিজ করা সম্ভব?,mutation_online_application_availability
+ঘরে বসে কি অনলাইনে মিউটেশন আবেদন করতে পারব?,mutation_online_application_availability
+মোবাইল দিয়ে কি অনলাইনে নামজারি করা যাবে?,mutation_online_application_availability
+ভূমি মন্ত্রণালয়ের ই সেবায় মিউটেশন করা যায় কি?,mutation_online_application_availability
+অনলাইনে মিউটেশন করতে পারব?,mutation_online_application_availability
+অনলাইন নামজারির মাধ্যমে খারিজ করা যায় কি?,mutation_online_application_availability
+মোবাইল থেকে অনলাইনে খারিজ করা যাবে?,mutation_online_application_availability
+নামজারি কি এখন অনলাইনে করা যায়?,mutation_online_application_availability
+জমা খারিজের কাজটা কি অনলাইনে হয়?,mutation_online_application_availability
+জমাভাগে অনলাইনে আবেদন নেওয়া হয় কি?,mutation_online_application_availability
+মোবাইল থেকে জমা ভাগের আবেদন অনলাইনে করা যাবে কি?,mutation_online_application_availability
+নাম কর্তনের কাজটা কি অনলাইনে হয়?,mutation_online_application_availability
+অনলাইনে কি নাম কাটার আবেদন দেওয়া যায়?,mutation_online_application_availability
+খারিজের আবেদন কি এখন অনলাইনে দেওয়া যায়?,mutation_online_application_availability
+ভূমি মন্ত্রণালয়ের ওয়েবসাইটে কি জমির খারিজের আবেদন করা যাবে?,mutation_online_application_availability
+অনলাইনে জমার ভাগ করার ব্যবস্থা আছে কি?,mutation_online_application_availability
+ভূমি সেবা পোর্টালে জমাভাগের আবেদন করা যায় কি?,mutation_online_application_availability
+আমি কি নিজে অনলাইনে জমা একত্রীকরণ করতে পারব?,mutation_online_application_availability
+অনলাইনে জমা একত্রীকরণের আবেদন দেওয়া যাবে কি?,mutation_online_application_availability
+ভূমি মন্ত্রণালয়ের খারিজ কি এখন অনলাইনে হয়?,mutation_online_application_availability
+এখন অনলাইনে খারিজ করা যাবে নাকি?,mutation_online_application_availability
+এখন কি ডিজিটালি মিউটেশন করা যাবে?,mutation_online_application_availability
+এখন কি ভূমি সেবায় মিউটেশন অনলাইনে করা যায়?,mutation_online_application_availability
+উত্তরাধিকার অনুযায়ী নামজারির জন্য কোন কোন দলিল লাগবে?,mutation_heir_documents_requirement
+ওয়ারিশি নামজারি আবেদনে কী কী কাগজ দিতে হবে?,mutation_heir_documents_requirement
+উত্তরাধিকার ভিত্তিতে জমির নামজারি করতে কোন কাগজ লাগবে?,mutation_heir_documents_requirement
+ওয়ারিশ হিসেবে নামজারি করতে প্রয়োজনীয় কাগজপত্র কী কী?,mutation_heir_documents_requirement
+বংশগত জমির নামজারি করতে কী কী কাগজ জমা দিতে হবে?,mutation_heir_documents_requirement
+পরিবার থেকে পাওয়া জমির নামজারি করতে দরকারি কাগজগুলো কী?,mutation_heir_documents_requirement
+বাবা মারা যাওয়ার পর তার জমির নামজারি আমার নামে করতে কোন কোন কাগজ দরকার?,mutation_heir_documents_requirement
+"বাবার মৃত্যু হয়েছে, তার সম্পত্তি আমার নামে নামজারি করতে কী কী ডকুমেন্ট লাগবে?",mutation_heir_documents_requirement
+মায়ের সম্পত্তি আমার নামে করতে নামজারি করতে কী কী পেপারস লাগবে?,mutation_heir_documents_requirement
+মায়ের মৃত্যু পরবর্তী জমির নামজারি আমার নামে করতে কোন কোন কাগজপত্র চাই?,mutation_heir_documents_requirement
+অনলাইনে কি ভূমি সেবা থেকে মিউটেশন খতিয়ান ও ডিসিআর পাওয়া যায়?,mutation_khatian_and_dcr_online
+নামজারি খতিয়ান আর ডিসিআর কি ভূমি মন্ত্রণালয়ের অনলাইন প্ল্যাটফর্মে পাওয়া যাবে?,mutation_khatian_and_dcr_online
+ভূমি সেবার অনলাইন পোর্টাল থেকে খারিজ খতিয়ান পাওয়া যাবে?,mutation_khatian_and_dcr_online
+অনলাইনে মিউটেশন খতিয়ানের কপি নেওয়া যাবে কি?,mutation_khatian_and_dcr_online
+অনলাইনে নামজারি খতিয়ান ও ডি সি আরের প্রিন্ট কপি পাওয়া যাবে কি?,mutation_khatian_and_dcr_online
+ভূমি অফিসের অনলাইন সেবায় কি নামজারি খতিয়ান ও ডি সি আর পাওয়া যায়?,mutation_khatian_and_dcr_online
+ভূমিসেবা পোর্টালে নাম কর্তনের খতিয়ান কি চেক করা যায়?,mutation_khatian_and_dcr_online
+অনলাইনে নাম কর্তনের খতিয়ান কিভাবে পাবো?,mutation_khatian_and_dcr_online
+অনলাইনে নামজারি খতিয়ান কি সরাসরি ডাউনলোড দেওয়া হয়?,mutation_khatian_and_dcr_online
+ঘরে বসে কি নামজারি খতিয়ান অনলাইনে ডাউনলোড করা যায়?,mutation_khatian_and_dcr_online
+"খতিয়ান কপি প্রিন্ট কি ডিজিটালভাবে করা যায়, নাকি ভূমি অফিসে যাওয়া লাগবে?",mutation_khatian_and_dcr_online
+খতিয়ান প্রিন্ট করতে কি যে কোনো ভূমি অফিসে যেতে হয়?,mutation_khatian_and_dcr_online
+ভূমি সেবা পোর্টালে কি নামজারির সব ফি অনলাইনে দেওয়া যায়?,mutation_fee_payment_online
+ঘরে বসে কি নামজারির সব ফি অনলাইনে দেওয়া যায়?,mutation_fee_payment_online
+ট্রেজারি চালান অনলাইনে দিয়ে কি নামজারির সব ফি জমা দেয়া যাবে?,mutation_fee_payment_online
+ভূমি মন্ত্রণালয়ের নামজারির ফি কি পুরোটা ডিজিটালভাবে পরিশোধ করা যায়?,mutation_fee_payment_online
+অনলাইনের মাধ্যমে কি মিউটেশন ফি এখন জমা দেওয়া যাবে?,mutation_fee_payment_online
+অনলাইনে কি মিউটেশন ফি এই মুহূর্তে পরিশোধ করা সম্ভব?,mutation_fee_payment_online
+নামজারির টাকা কি এখন শুধুই অনলাইনে নেওয়া হয়?,mutation_fee_payment_online
+মোবাইল থেকে কি নামজারির সব পেমেন্ট অনলাইনে সম্পূর্ণ করা যাবে?,mutation_fee_payment_online
+একসাথে কি জমাভাগের সব ফি অনলাইনে জমা দিতে পারব?,mutation_fee_payment_online
+জমাভাগের পেমেন্টগুলো কি সম্পূর্ণ অনলাইনে করা যাবে?,mutation_fee_payment_online
+নাম কর্তনের ফি কি ঘরে বসে অনলাইনে পেমেন্ট করা যাবে?,mutation_fee_payment_online
+নাম কর্তন ফি কি ব্যাংকে না গিয়ে অনলাইনে পরিশোধ করা যায়?,mutation_fee_payment_online
+ব্যাংকে না গিয়ে বাড়ি থেকে কি খারিজ ফি বিকাশ বা নগদে দেওয়া যাবে?,mutation_fee_payment_online
+ব্যাংকে না গিয়ে ঘরে বসে কি মিউটেশনের ফি অনলাইন পেমেন্ট করা সম্ভব?,mutation_fee_payment_online
+নামজারি আবেদন সম্পন্নের পর কি স্ক্যান কপি যথেষ্ট নাকি অফিসে কাগজ জমা দিতে হবে?,mutation_documents_submission_in_land_ministry
+নামজারি সাবমিট করার পর কি উপজেলা ভূমি অফিসে কোনো মূলকপি জমা দেওয়া লাগবে নাকি?,mutation_documents_submission_in_land_ministry
+মিউটেশন আবেদনের পর কি চালানের কপি ভূমি অফিসে দিতে হয়?,mutation_documents_submission_in_land_ministry
+অনলাইন নামজারি করার পর কি আবেদন কপিটা ভূমি অফিসে জমা দেওয়া লাগবে?,mutation_documents_submission_in_land_ministry
+জমা খারিজের আবেদন দেওয়ার পরে কি আবার নথি নিয়ে অফিসে যেতে হবে?,mutation_documents_submission_in_land_ministry
+জমা খারিজ আবেদন করার পর কি কাগজপত্র পুনরায় জমা দেওয়া বাধ্যতামূলক?,mutation_documents_submission_in_land_ministry
+জমা ভাগ খারিজ আবেদন করার পর উপজেলা ভূমি অফিসে কোন কপি নিয়ে যেতে হবে?,mutation_documents_submission_in_land_ministry
+জমা ভাগ খারিজের আবেদনের পর এসি ল্যান্ড অফিসে কোন কপিটি জমা দেব?,mutation_documents_submission_in_land_ministry
+জমা একত্রীকরণ মিউটেশন আবেদন পরবর্তী সময়ে ভূমি অফিসে কোন কপি লাগবে?,mutation_documents_submission_in_land_ministry
+জমা একত্রীকরণ মিউটেশন আবেদন করার পর ভূমি অফিসে কোন স্বীকৃতি স্লিপের কপি দিতে হবে?,mutation_documents_submission_in_land_ministry
+খারিজ মিউটেশন অনলাইনে করার পর কি আবেদনপত্রের কপি আলাদা করে ভূমি অফিসে দিতে হবে?,mutation_documents_submission_in_land_ministry
+নামজারি অনলাইনে করলে পরে কি কাগজের কপি ভূমি অফিসে জমা দিতে হবে?,mutation_documents_submission_in_land_ministry
+"নামজারি আবেদন করেছি, পরবর্তী ধাপে কি কাগজ অফিসে জমা দেওয়া বাধ্যতামূলক?",mutation_documents_submission_in_land_ministry
+"ইমিউটেশন সাবমিট করেছি, এরপর কি কাগজপত্র এসি ল্যান্ড অফিসে দিতে হবে?",mutation_documents_submission_in_land_ministry
+নাম কর্তন আবেদন সাবমিট করার পর কি আবার হাতে কাগজপত্র জমা দিতে হবে ভূমি অফিসে?,mutation_documents_submission_in_land_ministry
+নাম কর্তন আবেদন করার পরে কি ভূমি মন্ত্রণালয়ের অধীন কোনো অফিসে অতিরিক্ত কাগজপত্র দিতে হবে?,mutation_documents_submission_in_land_ministry
+"মিউটেশন আবেদন করেছি, এখন কি ভূমি অফিসে কোনো কাগজ জমা দিতে হবে?",mutation_documents_submission_in_land_ministry
+"নামজারি দিয়েছি, এই ধাপে কি উপজেলা ভূমি অফিসে নথি জমা দেওয়া লাগবে?",mutation_documents_submission_in_land_ministry
+অনলাইন মিউটেশন আবেদনের পর কি শারীরিকভাবে কোনো কাগজ অফিসে জমা দিতে হবে?,mutation_documents_submission_in_land_ministry
+অনলাইনে নামজারি করলাম এখন কি অফিসে কোনো কাগজ দিতে হবে নাকি?,mutation_documents_submission_in_land_ministry
+অনলাইন আবেদন করার পর নামজারির জন্য কি আলাদা করে ভূমি অফিসে কাগজপত্র জমা দিতে হয়?,mutation_documents_submission_in_land_ministry
+অনলাইনে নামজারি হলে কি পরে ভূমি অফিসে কাগজপত্র নিয়ে যেতে হবে?,mutation_documents_submission_in_land_ministry
+আবেদন অনলাইনে শেষ করেছি এরপর কি অ্যাপয়েন্টমেন্ট পেলে অফিসে যেতে হবে?,mutation_office_visit_requirement_after_online
+নামজারি অনলাইনে করেছি সবকিছু কি অনলাইনেই হবে নাকি অফিসে যেতে হবে?,mutation_office_visit_requirement_after_online
+অনলাইনে নামজারির রিসিপ্ট থাকলে কি আর অফিসে যেতে হবে না?,mutation_office_visit_requirement_after_online
+অনলাইন নামজারি করার পর কি ডাকা হলে তবেই অফিসে যেতে হবে?,mutation_office_visit_requirement_after_online
+অনলাইন আবেদন দেওয়ার পর কি আর ভূমি অফিসে যাওয়ার দরকার আছে?,mutation_office_visit_requirement_after_online
+নামজারি অনলাইনে সাবমিটের পরে কি ভেরিফিকেশনের জন্য ল্যান্ড অফিসে যেতে হয়?,mutation_office_visit_requirement_after_online
+"অনলাইন মিউটেশন করে ফেলেছি, এখন কি কোনো কাগজপত্র অফলাইনে জমা দিতে হবে এসি ল্যান্ড অফিসে?",mutation_office_visit_requirement_after_online
+"অনলাইনে জমা খারিজের ফরম পূরণ করেছি, কি কোনো কাগজপত্র অফিসে দিয়ে আসতে হবে?",mutation_office_visit_requirement_after_online
+"অনলাইনে মিউটেশন রিকোয়েস্ট দিয়েছি, এখন কি ইউনিয়ন ভূমি অফিসে কাগজপত্র জমা দিতে হবে?",mutation_office_visit_requirement_after_online
+অনলাইনে মিউটেশন আবেদন করার পর কি ইউনিয়ন ভূমি অফিসে গিয়ে কোনো কপি দিতে হবে?,mutation_office_visit_requirement_after_online
+"অনলাইনে জমাভাগের আবেদন করেছি, কি আমাকে অফিসে গিয়ে কোনো কাগজ জমা দিতে হবে?",mutation_office_visit_requirement_after_online
+অনলাইন সেবায় জমাভাগের আবেদন দেওয়ার পর কি ভূমি অফিসে অতিরিক্ত নথি জমা দিতে হয়?,mutation_office_visit_requirement_after_online
+অনলাইনে আবেদন করার পর জমা একত্রীকরণের কাগজপত্র কি ভূমি অফিসে জমা দিতে হবে?,mutation_office_visit_requirement_after_online
+অনলাইনে জমা একত্রীকরণ দিলে কি আর ভূমি অফিসে গিয়ে বলতে হবে?,mutation_office_visit_requirement_after_online
+"নাম কর্তন কাল আবেদন করেছি, প্রতিনিধি পাঠালেই হবে নাকি আমাকে নিজে যেতে হবে?",mutation_office_visit_requirement_after_online
+"আমি গতকাল খতিয়ান থেকে নাম কর্তনের আবেদন করেছি, এ ক্ষেত্রে কি সরাসরি ভূমি অফিসে যাওয়া বাধ্যতামূলক?",mutation_office_visit_requirement_after_online
+নামজারি করার জন্য আবেদন করার পর কি আবার কাগজপত্র নিয়ে সরাসরি ভূমি অফিসে যেতে হবে নাকি?,mutation_office_visit_requirement_after_online
+মিউটেশন আবেদন দেওয়ার পর কি আরেকবার সব কাগজ নিয়ে ভূমি অফিসে দেখা করতে হয়?,mutation_office_visit_requirement_after_online
+অনলাইন মিউটেশন করার পর কি ইউনিয়ন ভূমি অফিসে নায়েবকে কাগজ জমা দিতে হয়?,mutation_office_visit_requirement_after_online
+অনলাইনে নামজারি সাবমিট করলে কি নায়েবের কাছে কপি জমা দিতে হবে?,mutation_office_visit_requirement_after_online
+"নামজারি করেছি, কাগজগুলো কি তহসিলদারের কাছে নিয়ে যাওয়া দরকার?",mutation_office_visit_requirement_after_online
+"নামজারি আবেদন করেছি, এখন কি তহসিলদারের ফোন বা এসএমএসের জন্য অপেক্ষা করব, নাকি নিজে কাগজপত্র নিয়ে যাব?",mutation_office_visit_requirement_after_online
+"ভূমি সেবায় অনলাইন আবেদন দিয়েছি, শুনানি কি অনলাইনে নেওয়া হয়?",mutation_online_hearing_availability
+"আমি অনলাইনে আবেদন করেছি, এখন কি ভিডিও শুনানিতে অংশ নিতে পারব?",mutation_online_hearing_availability
+অনলাইনে নামজারি শুনানিতে এখন কি অংশ নেওয়া যায়?,mutation_online_hearing_availability
+নামজারি শুনানি অনলাইনে এখন করা যায় তো?,mutation_online_hearing_availability
+অনলাইনে খারিজের শুনানি করার অপশন আছে কি?,mutation_online_hearing_availability
+খারিজের শুনানি কি অনলাইনে ভিডিও কলে হয়?,mutation_online_hearing_availability
+"অনলাইন নামজারি আবেদনের শুনানি কি বাসা থেকে অনলাইনে দেওয়া সম্ভব, কারণ আমি অফিস থেকে অনেক দূরে?",mutation_online_hearing_availability
+"অনলাইনে নামজারি করেছি, দেশের বাইরে থাকায় কি অনলাইনে শুনানিতে অংশ নিতে পারব?",mutation_online_hearing_availability
+"মিউটেশন আবেদন আছে, অফিসে যেতে পারছি না অনলাইনে শুনানির সুযোগ কি আছে?",mutation_online_hearing_availability
+"নামজারি করছি, ভূমি অফিসে যাওয়া ঝামেলা অনলাইনে শুনানি করতে পারব কি?",mutation_online_hearing_availability
+অনলাইনে জমাভাগের আবেদন করেছি। এখন কি ভূমি সেবা পোর্টালে অনলাইন শুনানিতে অংশ নিতে পারব?,mutation_online_hearing_availability
+আমি জমা ভাগের আবেদন অনলাইনে করেছি। এখন কি অনলাইনে শুনানিতে ঢোকা যাবে?,mutation_online_hearing_availability
+জমাভাগের কেস কি এখন অনলাইনে শুনানি হয়?,mutation_online_hearing_availability
+ভূমি অফিসে জমা ভাগের অনলাইন শুনানি কি চলছে?,mutation_online_hearing_availability
+জমা একত্রিকরণ নিয়ে অনলাইন হিয়ারিং করা কি সম্ভব?,mutation_online_hearing_availability
+জমা একত্রীকরণের শুনানিতে অনলাইনে অংশ নেওয়া কি যাবে?,mutation_online_hearing_availability
+"আমি অনলাইনে জমা একত্রীকরণ করেছি, শুনানির তারিখ এসএমএসে এসেছে, দূরে থাকায় কি মোবাইল দিয়ে অনলাইনে শুনানিতে অংশ নিতে পারি?",mutation_online_hearing_availability
+"জমা একত্রীকরণ আবেদনের শুনানির এসএমএস পেয়েছি, বর্তমানে ঢাকা বাইরে আছি, কি অনলাইন লিংকে শুনানিতে যোগ দেওয়া যাবে?",mutation_online_hearing_availability
+"ভূমি শুনানির সময় এসএমএসে জানানো হয়েছে, অনলাইনে যুক্ত হওয়া যাবে কি?",mutation_online_hearing_availability
+"ভূমি শুনানির জন্য এসএমএস নোটিশ পেয়েছি, আমি কি ডিজিটাল শুনানিতে অংশ নিতে পারব?",mutation_online_hearing_availability
+আমি আগে নাম কর্তনের আবেদন করেছি শুনানির জন্য ওয়েবসাইটে আবেদন করা যাবে কি?,mutation_online_hearing_availability
+আগে করা নাম কর্তনের ফাইলের শুনানির জন্য অনলাইনে আবেদন করা যাবে কি?,mutation_online_hearing_availability
+"ভার্চুয়াল ভূমি শুনানিতে যোগ দিতে চাই, লিংকটা কীভাবে পাব?",mutation_online_hearing_availability
+"অনলাইনে শুনানি করতে চাই, ফি বা নিয়ম কী?",mutation_online_hearing_availability
+ভূমি মন্ত্রণালয়ের নামজারি সেবায় কি একই আবেদনে একাধিক উৎস দেখানো যায়?,mutation_multiple_applications_selection_procedure
+নামজারি করতে কি একইসাথে ভিন্ন ভিন্ন উৎস নির্বাচন করা যায়?,mutation_multiple_applications_selection_procedure
+খারিজের অনলাইন সেবা ফরমে কি একাধিক কারণ বা সূত্র একসাথে সিলেক্ট করা যাবে?,mutation_multiple_applications_selection_procedure
+একটাই নামজারি আবেদনে কি একাধিক সূত্র দেখানো যায়?,mutation_multiple_applications_selection_procedure
+জমা একত্রীকরণের আবেদন করতে কি এক ফর্মেই একাধিক সূত্র নির্বাচন করা যাবে?,mutation_multiple_applications_selection_procedure
+জমা একত্রীকরণের অনলাইন ফর্মে কি একসাথে একাধিক সূত্র নির্বাচন করা যায়?,mutation_multiple_applications_selection_procedure
+জমাভাগের আবেদন কি একাধিক সূত্র দিয়ে একবারেই করা যাবে?,mutation_multiple_applications_selection_procedure
+জমাভাগে কি একটা আবেদনেই একাধিক সূত্র সিলেক্ট করা যায়?,mutation_multiple_applications_selection_procedure
+ভূমি মন্ত্রণালয়ের নাম কর্তন ফরমে কি একাধিক প্রমাণপত্র একযোগে সিলেক্ট করতে পারি?,mutation_multiple_applications_selection_procedure
+ভূমি সেবার নাম কর্তন আবেদন ফর্মে কি একই সাথে একাধিক সূত্র নির্বাচন করা যাবে?,mutation_multiple_applications_selection_procedure
+ক্রয় ও উত্তরাধিকার দুটোই কি একটি আবেদনেই সম্পন্ন করা যায়?,mutation_multiple_applications_selection_procedure
+ক্রয় এবং উত্তরাধিকার উভয় ভিত্তিতে কি একত্রে নামজারি করা যাবে?,mutation_multiple_applications_selection_procedure
+"একটাই আবেদন দিয়ে কি ক্রয়, উত্তরাধিকার ও হেবা তিনটাই সিলেক্ট করা সম্ভব?",mutation_multiple_applications_selection_procedure
+"একই সাথে ক্রয়, উত্তরাধিকার ও হেবা সিলেক্ট করে আবেদন করা যাবে তো?",mutation_multiple_applications_selection_procedure
+"একই মৌজার ক্রয় ও হেবা দলিল আছে, ওয়ারিশসূত্রেও অংশ রয়েছে, মিউটেশন কি একবারেই করা যাবে?",mutation_multiple_applications_selection_procedure
+ক্রয় আর হেবার কাগজপত্র ও ওয়ারিশ সনদ নিয়ে কি একটি মিউটেশন আবেদনই যথেষ্ট?,mutation_multiple_applications_selection_procedure
+ই-নামজারি আবেদনে হেবা আর উত্তরাধিকার একসাথে সাবমিট করা যাবে কি?,mutation_multiple_applications_selection_procedure
+নামজারি ফরমে হেবা ও উত্তরাধিকার দুটো অপশন কি একসাথেই নির্বাচন করা যায়?,mutation_multiple_applications_selection_procedure
+ক্রয়কৃত ও উত্তরাধিকারসূত্রে পাওয়া জমির নামজারি কি একবারেই করা যাবে?,mutation_multiple_applications_selection_procedure
+ওয়ারিশ ও নিজের কেনা জমির খারিজ কি একসাথে করতে পারব?,mutation_multiple_applications_selection_procedure
+ডিজিটাল নামজারি আবেদনে একত্রে সর্বোচ্চ কয়টি সূত্র যোগ করা যাবে?,mutation_multiple_applications_selection_procedure
+জমির নামজারি অনলাইনে একসাথে সর্বোচ্চ কতটি সূত্র সিলেক্ট করা যায়?,mutation_multiple_applications_selection_procedure
+অনলাইন নামজারি পোর্টালে কি ডিক্রি বন্দোবস্ত এবং এওয়াজ বা বিনিময় একত্রে নির্বাচন করার অপশন আছে?,mutation_multi_source_selection_decree_settlement_exchange
+নামজারি আবেদন জমা দেয়ার সময় কি ডিক্রি বন্দোবস্ত এওয়াজ বা বিনিময় একযোগে যুক্ত করা যাবে?,mutation_multi_source_selection_decree_settlement_exchange
+"ভূমি সেবায় কি ডিক্রি, বন্দোবস্ত, এওয়াজ, বিনিময় সূত্র একযোগে নির্বাচন করে খারিজ করা সম্ভব?",mutation_multi_source_selection_decree_settlement_exchange
+"অনলাইন খারিজে ডিক্রি, বন্দোবস্ত, এওয়াজ, বিনিময় সবগুলো একসাথে সিলেক্ট করে খারিজ করতে পারব কি?",mutation_multi_source_selection_decree_settlement_exchange
+ক্রয় ও ডিক্রি দুটো কারণ দেখিয়ে কি একসাথে নামজারি হবে?,mutation_multi_source_selection_decree_settlement_exchange
+ক্রয় ও ডিক্রি দুটোই সিলেক্ট করলে কি এক মিউটেশন নেয়া হবে?,mutation_multi_source_selection_decree_settlement_exchange
+"মিউটেশনের জন্য কি এক আবেদনেই বন্দোবস্ত, এওয়াজ ও বিনিময় একসাথে সিলেক্ট করা সম্ভব?",mutation_multi_source_selection_decree_settlement_exchange
+"ভূমি সেবায় কি একসাথে বন্দোবস্ত, এওয়াজ এবং বিনিময় নির্বাচন করে আবেদন করা যাবে?",mutation_multi_source_selection_decree_settlement_exchange
+দুইখানা দলিল দিয়ে কি এক ফাইলেই নামজারি আবেদন দেওয়া যায়?,mutation_multi_source_selection_decree_settlement_exchange
+"দুইটি দলিল একত্রে দিয়ে নামজারি করতে পারি কি, না কি আলাদা আবেদন দরকার?",mutation_multi_source_selection_decree_settlement_exchange

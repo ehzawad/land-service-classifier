@@ -1,0 +1,16 @@
+{
+  "tag_list": [
+    "lsg_citizen_profile_registration",
+    "lsg_organization_profile_registration",
+    "lsg_profile_nid_update_procedure",
+    "lsg_profile_number_recovery",
+    "lsg_profile_phone_number_update",
+    "lsg_profile_password_recovery",
+    "lsg_info_update_on_nid_name_update",
+    "lsg_registered_profile_update_times"
+  ],
+  "num_tags": 8,
+  "embedding_dim": 768,
+  "index_type": "IndexFlatIP",
+  "model": "google/embeddinggemma-300m"
+}

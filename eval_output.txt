@@ -1,0 +1,682 @@
+question,predicted_tag,actual_tag,top-1_similarity,correct
+ভূমি অফিসে মৌজা ম্যাপের আবেদন কিভাবে করব?,mouja_map_applicaton_procedure,mouja_map_applicaton_procedure,0.7037,✓
+মৌজা ম্যাপ পেতে কিভাবে আবেদন করব?,mouja_map_applicaton_procedure,mouja_map_applicaton_procedure,0.6987,✓
+আমি মৌজা ম্যাপ কীভাবে সংগ্রহ করতে পারি?,mouja_map_applicaton_procedure,mouja_map_applicaton_procedure,0.6225,✓
+ভূমি মন্ত্রণালয় থেকে মৌজা ম্যাপ পাওয়ার প্রক্রিয়া কী?,mouja_map_applicaton_procedure,mouja_map_applicaton_procedure,0.7242,✓
+ভূমি মন্ত্রণালয়ের ইসেবায় নকশা কিভাবে পাব?,mouja_map_applicaton_procedure,mouja_map_applicaton_procedure,0.6497,✓
+ভূমি মন্ত্রণালয় থেকে নকশা কিভাবে উত্তোলন করব?,mouja_map_application_fee,mouja_map_applicaton_procedure,0.6688,✗
+অনলাইনে মৌজা মানচিত্র দেখা যায় নাকি?,mouja_map_applicaton_procedure,mouja_map_applicaton_procedure,0.6692,✓
+অনলাইনে মৌজা ম্যাপ ডাউনলোড করা যাবে?,mouja_map_applicaton_procedure,mouja_map_applicaton_procedure,0.6509,✓
+কোন ওয়েবসাইটে মৌজা ম্যাপের আবেদন করা হয়?,mouja_map_applicaton_procedure,mouja_map_applicaton_procedure,0.6962,✓
+অনলাইনে মৌজা মানচিত্রের আবেদন কোন ওয়েবসাইটে করা যায়?,mouja_map_applicaton_procedure,mouja_map_applicaton_procedure,0.7020,✓
+ভূমি মন্ত্রণালয় কি মৌজা ম্যাপ দিয়ে থাকে?,mouja_map_applicaton_procedure,mouja_map_applicaton_procedure,0.7166,✓
+আপনারা কি মৌজা মানচিত্রের কপি দেন?,mouja_map_applicaton_procedure,mouja_map_applicaton_procedure,0.6627,✓
+অনলাইনে আপনাদের মাধ্যমে কি মৌজা ম্যাপ পাওয়া যায়?,mouja_map_applicaton_procedure,mouja_map_applicaton_procedure,0.6800,✓
+আপনাদের সেবার মাধ্যমে কি মৌজা ম্যাপ পাওয়া যায়?,mouja_map_applicaton_procedure,mouja_map_applicaton_procedure,0.6260,✓
+আমার জমির নকশা লাগবে?,mouja_map_applicaton_procedure,mouja_map_applicaton_procedure,0.6616,✓
+আমার আরএস নকশা লাগবে?,mouja_map_applicaton_procedure,mouja_map_applicaton_procedure,0.6787,✓
+"অনলাইনে নকশা নিতে চাই, উপায়টা কী?",mouja_map_application_fee,mouja_map_applicaton_procedure,0.5932,✗
+"জমির নকশা নিতে চাই, কীভাবে পাব?",mouja_map_applicaton_procedure,mouja_map_applicaton_procedure,0.6543,✓
+মৌজা ম্যাপ নিতে কোথায় যেতে হয়?,mouja_map_applicaton_procedure,mouja_map_applicaton_procedure,0.6717,✓
+আর এস নকশা কোথা থেকে পাওয়া যাবে?,khatian_certified_copy_collection_procedure,mouja_map_applicaton_procedure,0.5417,✗
+মৌজা ম্যাপ পেতে কত টাকা লাগে?,mouja_map_application_fee,mouja_map_application_fee,0.6884,✓
+মৌজা ম্যাপের জন্য কত টাকা দিতে হয়?,mouja_map_application_fee,mouja_map_application_fee,0.6627,✓
+উপজেলা ভূমি অফিসে মৌজা ম্যাপ নিতে কত ফি লাগে?,mouja_map_application_fee,mouja_map_application_fee,0.6949,✓
+মৌজা ম্যাপের নির্ধারিত সরকারি রেট কত?,mouja_map_application_fee,mouja_map_application_fee,0.5973,✓
+জেলা রেকর্ড রুম থেকে মৌজা ম্যাপ তুলতে খরচ কত?,mouja_map_application_fee,mouja_map_application_fee,0.6963,✓
+মৌজা ম্যাপের কপি পেতে মোট ফি কত দিতে হয়?,mouja_map_application_fee,mouja_map_application_fee,0.7074,✓
+ভূমি অফিস থেকে মৌজা মানচিত্রের কপি নিতে কত টাকা লাগে?,mouja_map_application_fee,mouja_map_application_fee,0.7100,✓
+মৌজা ম্যাপ নিতে কত টাকা লাগে?,mouja_map_application_fee,mouja_map_application_fee,0.7085,✓
+মৌজা ম্যাপের কপি সংগ্রহ করতে কত টাকা লাগে?,mouja_map_application_fee,mouja_map_application_fee,0.6963,✓
+মৌজা ম্যাপ কপি তোলার সরকারি ফি কত?,mouja_map_application_fee,mouja_map_application_fee,0.6629,✓
+মৌজা ম্যাপের আবেদন করতে সরকারি ফি কি আগে থেকেই ঠিক আছে?,mouja_map_application_fee,mouja_map_application_fee,0.7019,✓
+মৌজা ম্যাপের জন্য ফি কি আগে থেকেই ঠিক করা আছে?,mouja_map_application_fee,mouja_map_application_fee,0.6232,✓
+অনলাইনে মৌজা ম্যাপ নিতে ফি কত পড়বে?,mouja_map_application_fee,mouja_map_application_fee,0.7009,✓
+মৌজা ম্যাপ নিতে ব্যাংক চালানে কত টাকা জমা দিতে হবে?,mouja_map_application_fee,mouja_map_application_fee,0.6501,✓
+মৌজা মানচিত্র পেতে ভূমি অফিসে কত দিতে হবে?,mouja_map_application_fee,mouja_map_application_fee,0.6938,✓
+মৌজা ম্যাপের নির্ধারিত ফি অফিসে কত?,mouja_map_application_fee,mouja_map_application_fee,0.6320,✓
+মৌজা ম্যাপ তুলতে খরচ কত পড়বে?,mouja_map_application_fee,mouja_map_application_fee,0.6954,✓
+মৌজা ম্যাপ সংগ্রহ করতে মোট খরচ কত?,mouja_map_application_fee,mouja_map_application_fee,0.6735,✓
+মৌজা ম্যাপের দাম কত?,mouja_map_application_fee,mouja_map_application_fee,0.6928,✓
+মৌজা ম্যাপ কিনতে কত টাকা লাগে?,mouja_map_application_fee,mouja_map_application_fee,0.6934,✓
+ভূমি মন্ত্রণালয় থেকে ম্যাপ নিতে খরচ কত?,mouja_map_application_fee,mouja_map_application_fee,0.6689,✓
+ভূমি অফিস থেকে ম্যাপ নিতে কত টাকা দিতে হয়?,mouja_map_application_fee,mouja_map_application_fee,0.6875,✓
+অনলাইনে নকশা নেওয়ার ফি কত?,mouja_map_application_fee,mouja_map_application_fee,0.6388,✓
+ম্যাপ কপির ফি কত?,mouja_map_application_fee,mouja_map_application_fee,0.6124,✓
+অনলাইনে ভূমি ম্যাপ নিতে ফি কত লাগবে?,mouja_map_application_fee,mouja_map_application_fee,0.7092,✓
+এসি ল্যান্ড অফিসে নকশা নিতে কত ফি দিতে হয়?,mouja_map_application_fee,mouja_map_application_fee,0.5099,✓
+জমির নকশা কপির চার্জ কত?,mouja_map_application_fee,mouja_map_application_fee,0.6390,✓
+জমির নকশার কপি নিতে সরকারি ফি কত?,mouja_map_application_fee,mouja_map_application_fee,0.6458,✓
+নকশার কপি পেতে কত টাকা প্রয়োজন?,mouja_map_application_fee,mouja_map_application_fee,0.5921,✓
+ভূমি সেবাকেন্দ্র থেকে নকশা নিতে কত টাকা লাগে?,mouja_map_application_fee,mouja_map_application_fee,0.6129,✓
+খতিয়ানের সার্টিফাইড কপি নিতে কত খরচ হবে?,khatian_certified_copy_fee,khatian_certified_copy_fee,0.6816,✓
+খতিয়ানের প্রত্যয়িত অনুলিপির ফি কত লাগে?,khatian_certified_copy_fee,khatian_certified_copy_fee,0.6066,✓
+পর্চা আবেদনের সরকারি ফি কত?,khatian_certified_copy_fee,khatian_certified_copy_fee,0.5660,✓
+পর্চার ফি কত পড়ে?,khatian_certified_copy_fee,khatian_certified_copy_fee,0.5444,✓
+অনলাইনে খতিয়ানের কপি নিতে খরচ কত?,khatian_certified_copy_fee,khatian_certified_copy_fee,0.7003,✓
+অনলাইনে খতিয়ানের প্রত্যয়িত কপির ফি কত?,khatian_certified_copy_fee,khatian_certified_copy_fee,0.6555,✓
+অনলাইনে করা পর্চা বাড়িতে পাঠাতে খরচ কত?,khatian_correction_fee,khatian_certified_copy_fee,0.5904,✗
+পর্চা হোম ডেলিভারির খরচ কত?,khatian_certified_copy_fee,khatian_certified_copy_fee,0.6638,✓
+ডাকের মাধ্যমে পর্চার সার্টিফায়েড কপি করতে কত টাকা লাগে?,khatian_certified_copy_fee,khatian_certified_copy_fee,0.5997,✓
+ডাকের মাধ্যমে পর্চার সার্টিফাইড কপি তুলতে খরচ কত পড়বে?,khatian_certified_copy_fee,khatian_certified_copy_fee,0.6072,✓
+খতিয়ানের কপি পেতে খরচ কত?,khatian_certified_copy_fee,khatian_certified_copy_fee,0.6466,✓
+খতিয়ান তুলতে কত টাকা লাগে?,khatian_certified_copy_fee,khatian_certified_copy_fee,0.6603,✓
+খতিয়ান আবেদন করলে কত টাকা দিতে হয়?,khatian_correction_fee,khatian_certified_copy_fee,0.5950,✗
+খতিয়ানের কপি নিতে কত ফি লাগবে?,khatian_certified_copy_fee,khatian_certified_copy_fee,0.6597,✓
+খতিয়ান পেতে কত খরচ হয়?,khatian_certified_copy_fee,khatian_certified_copy_fee,0.6451,✓
+খতিয়ান কপি নিতে কত টাকা লাগে?,khatian_certified_copy_fee,khatian_certified_copy_fee,0.6622,✓
+উপজেলা ভূমি অফিসে খতিয়ান তুলতে কত টাকা লাগে?,khatian_certified_copy_fee,khatian_certified_copy_fee,0.6288,✓
+খতিয়ানের কপি তুলতে কত টাকা লাগে?,khatian_certified_copy_fee,khatian_certified_copy_fee,0.6667,✓
+খতিয়ান তুলতে কোন অফিসে যেতে হবে?,khatian_certified_copy_collection_procedure,khatian_certified_copy_collection_procedure,0.6231,✓
+খতিয়ান সংগ্রহ করতে গেলে কোন অফিসে যাওয়া লাগে?,khatian_certified_copy_collection_procedure,khatian_certified_copy_collection_procedure,0.5861,✓
+ভূমি মন্ত্রণালয়ে খতিয়ান তুলতে কী কী কাগজ লাগবে?,mouja_map_applicaton_procedure,khatian_certified_copy_collection_procedure,0.6960,✗
+খতিয়ান সংগ্রহ করতে কী কী কাগজপত্র লাগবে?,khatian_certified_copy_collection_procedure,khatian_certified_copy_collection_procedure,0.6388,✓
+পর্চা আবেদনে কোন কোন কাগজপত্র লাগবে?,khatian_certified_copy_collection_procedure,khatian_certified_copy_collection_procedure,0.6542,✓
+ভূমি সেবা পোর্টালে পর্চা আবেদন দিতে কী কী দরকার?,mouja_map_applicaton_procedure,khatian_certified_copy_collection_procedure,0.6653,✗
+বাবার নামে খতিয়ান কিভাবে পাব?,khatian_certified_copy_collection_procedure,khatian_certified_copy_collection_procedure,0.6090,✓
+বাবার খতিয়ান তোলার নিয়মটা কী?,khatian_certified_copy_collection_procedure,khatian_certified_copy_collection_procedure,0.6020,✓
+সহি মুহুরী পর্চা কেমন করে পাওয়া যায়?,khatian_certified_copy_collection_procedure,khatian_certified_copy_collection_procedure,0.5775,✓
+সহি মুহুরী পর্চা পেতে কীভাবে আবেদন করব?,khatian_certified_copy_collection_procedure,khatian_certified_copy_collection_procedure,0.6089,✓
+খতিয়ানের সার্টিফাইড কপি অনলাইনে নেওয়া যায় কি?,khatian_certified_copy_collection_procedure,khatian_certified_copy_collection_procedure,0.6014,✓
+"খতিয়ানের প্রত্যয়িত কপি চাই, প্রক্রিয়াটা কী?",khatian_certified_copy_collection_procedure,khatian_certified_copy_collection_procedure,0.6277,✓
+পর্চার কপি কীভাবে পাব?,khatian_certified_copy_collection_procedure,khatian_certified_copy_collection_procedure,0.5744,✓
+জমির পর্চা কিভাবে পাব?,khatian_definition,khatian_certified_copy_collection_procedure,0.5829,✗
+ভূমি সেবা পোর্টালে খতিয়ানের অনলাইন আবেদন কীভাবে করব?,mouja_map_applicaton_procedure,khatian_certified_copy_collection_procedure,0.6589,✗
+খতিয়ান নকলের অনলাইন আবেদনটা কীভাবে করি?,khatian_certified_copy_collection_procedure,khatian_certified_copy_collection_procedure,0.6180,✓
+খতিয়ানের জন্য আবেদন কীভাবে করব?,khatian_certified_copy_collection_procedure,khatian_certified_copy_collection_procedure,0.6140,✓
+খতিয়ান পাওয়ার ধাপগুলো কী কী?,khatian_certified_copy_collection_procedure,khatian_certified_copy_collection_procedure,0.5226,✓
+"জমির খতিয়ানের কপি নিতে চাই, আবেদন কোথায় দেব?",khatian_certified_copy_collection_procedure,khatian_certified_copy_collection_procedure,0.6828,✓
+"জমির খতিয়ান চাই, আবেদনটা কোথায় করব?",khatian_certified_copy_collection_procedure,khatian_certified_copy_collection_procedure,0.6960,✓
+আপনারা কি ইপর্চা দেন?,ldt_definition,khatian_certified_copy_collection_procedure,0.4993,✗
+ভূমি অফিস থেকে পর্চা তোলা যাবে কি?,mouja_map_applicaton_procedure,khatian_certified_copy_collection_procedure,0.6303,✗
+"জাবেদা নকল নিতে চাই, উপজেলা ভূমি অফিসে যাব নাকি জেলা অফিসে?",khatian_certified_copy_collection_procedure,khatian_certified_copy_collection_procedure,0.6982,✓
+"জাবেদা নকল নিতে চাই, অনলাইনে করা যাবে?",khatian_certified_copy_collection_procedure,khatian_certified_copy_collection_procedure,0.7000,✓
+জমির পর্চা কোথায় পাওয়া যাবে?,mouja_map_applicaton_procedure,khatian_certified_copy_collection_procedure,0.6456,✗
+পর্চা নিতে কোন অফিসে যেতে হবে?,mouja_map_applicaton_procedure,khatian_certified_copy_collection_procedure,0.6427,✗
+ভূমি সেবা থেকে খতিয়ান সংশোধন অনলাইনে করার অপশন আছে কি?,khatian_correction_procedure,khatian_correction_procedure,0.6641,✓
+খতিয়ান সংশোধনের আবেদন অনলাইনে করা যায় কি?,khatian_correction_procedure,khatian_correction_procedure,0.6960,✓
+খতিয়ান সংশোধন কি অনলাইনে করা যায়?,khatian_correction_procedure,khatian_correction_procedure,0.6853,✓
+খতিয়ানের ভুল সংশোধনের আবেদন অনলাইনে দেওয়া যাবে কি?,khatian_correction_procedure,khatian_correction_procedure,0.6963,✓
+খতিয়ান সংশোধনের আবেদন কি অনলাইনে সাবমিট করা যাবে?,khatian_correction_procedure,khatian_correction_procedure,0.6590,✓
+খতিয়ান সংশোধন কি অনলাইনে জমা দিতে পারি?,khatian_correction_procedure,khatian_correction_procedure,0.6599,✓
+land.gov.bd ওয়েবসাইটে খতিয়ান সংশোধন করা যায় কি?,khatian_correction_procedure,khatian_correction_procedure,0.7079,✓
+land.gov.bd দিয়ে খতিয়ান সংশোধনের আবেদন করা যায় কি?,khatian_correction_procedure,khatian_correction_procedure,0.6931,✓
+ভূমি সেবা ওয়েবসাইটে খতিয়ান ভুল সংশোধনের সুযোগ আছে কি?,khatian_correction_procedure,khatian_correction_procedure,0.6663,✓
+ডিজিটাল সিস্টেমে খতিয়ান সংশোধন করা সম্ভব কি?,khatian_correction_procedure,khatian_correction_procedure,0.6164,✓
+খতিয়ানের বানান ভুল অনলাইনে ঠিক করা যাবে?,khatian_correction_procedure,khatian_correction_procedure,0.6895,✓
+ভূমি মন্ত্রণালয়ের অনলাইন সেবায় খতিয়ানের ভুল ঠিক করা সম্ভব?,khatian_correction_procedure,khatian_correction_procedure,0.7233,✓
+খতিয়ান সংশোধনের অনলাইন আবেদন কি খোলা আছে?,khatian_correction_procedure,khatian_correction_procedure,0.6780,✓
+এখন কি অনলাইনে খতিয়ান ঠিক করা যায়?,khatian_correction_procedure,khatian_correction_procedure,0.6255,✓
+বাড়ি থেকে খতিয়ান সংশোধনের অনলাইন আবেদন দেয়া যায় কি?,khatian_correction_procedure,khatian_correction_procedure,0.6675,✓
+খতিয়ান ভুল ঠিক করতে কি বাড়ি থেকে অনলাইনে আবেদন দেয়া সম্ভব?,khatian_correction_procedure,khatian_correction_procedure,0.6736,✓
+অনলাইন খতিয়ানে ভুল দেখালে কী করব?,khatian_correction_procedure,khatian_correction_procedure,0.7104,✓
+অনলাইন খতিয়ানে নাম বা দাগ নম্বর ভুল হলে কী করব?,khatian_correction_procedure,khatian_correction_procedure,0.6759,✓
+ভূমি মন্ত্রণালয়ের ডিজিটাল খতিয়ানের ভুল ঠিক করতে কোন দপ্তরে যেতে হবে?,khatian_correction_procedure,khatian_correction_procedure,0.7360,✓
+"অনলাইনে পাওয়া খতিয়ানের ভুল সংশোধন কীভাবে করব, প্রয়োজনীয় কাগজপত্র কী?",khatian_correction_procedure,khatian_correction_procedure,0.6976,✓
+ভুল খতিয়ান অনলাইনে পাওয়া গেলে কীভাবে ঠিক করা যায়?,khatian_correction_procedure,khatian_correction_procedure,0.6746,✓
+অনলাইনে খতিয়ানে ভুল থাকলে সংশোধনের প্রক্রিয়াটা কী?,khatian_correction_procedure,khatian_correction_procedure,0.7069,✓
+অনলাইন খতিয়ানের তথ্য ভুল থাকলে আবেদনটা কোথায় জমা দেব?,khatian_correction_procedure,khatian_correction_procedure,0.7236,✓
+অনলাইন ভূমি খতিয়ানে ত্রুটি দেখলে সংশোধনের আবেদন কার কাছে করব?,khatian_correction_procedure,khatian_correction_procedure,0.6490,✓
+অনলাইন খতিয়ানের ভুল সংশোধন করতে কী করতে হবে?,khatian_correction_procedure,khatian_correction_procedure,0.7281,✓
+অনলাইনে খতিয়ান ভুল দেখলে সংশোধনের উপায় কী?,khatian_correction_procedure,khatian_correction_procedure,0.7034,✓
+খতিয়ান মানে কী?,khatian_definition,khatian_definition,0.6284,✓
+খতিয়ান বলতে কী বোঝায়?,khatian_definition,khatian_definition,0.6198,✓
+জমির খতিয়ান বলতে আমরা কী বুঝি?,khatian_definition,khatian_definition,0.6622,✓
+জমির খতিয়ান কাকে বলে?,khatian_definition,khatian_definition,0.6494,✓
+ভূমির পর্চা কী?,khatian_definition,khatian_definition,0.6155,✓
+জমির পর্চা ঠিক কী?,khatian_definition,khatian_definition,0.6529,✓
+খতিয়ান কাগজটা কী?,khatian_definition,khatian_definition,0.6776,✓
+খতিয়ান ঠিক কী জিনিস?,khatian_definition,khatian_definition,0.6102,✓
+জমির পর্চা কাকে বলে?,khatian_definition,khatian_definition,0.6376,✓
+জমির খতিয়ান বা পর্চা কী?,khatian_definition,khatian_definition,0.6234,✓
+অনলাইনে রেকর্ড সংশোধনের সরকারি ফি কত?,khatian_correction_fee,khatian_correction_fee,0.6705,✓
+ভূমি সেবায় অনলাইনে খতিয়ান সংশোধনের খরচ কত?,khatian_correction_fee,khatian_correction_fee,0.6572,✓
+ভূমি সেবার ওয়েবসাইটে খতিয়ানের ডাটায় ভুল থাকলে ঠিক করতে কত টাকা লাগবে?,khatian_correction_procedure,khatian_correction_fee,0.6568,✗
+অনলাইনের খতিয়ান ভুল থাকলে সংশোধন করতে কত টাকা লাগে?,khatian_correction_fee,khatian_correction_fee,0.6325,✓
+খতিয়ান সংশোধনের অনলাইন আবেদন করতে মোট কত ফি দিতে হয়?,khatian_correction_fee,khatian_correction_fee,0.6981,✓
+অনলাইনে খতিয়ান সংশোধনের চার্জ কত ধরা হয়?,khatian_correction_fee,khatian_correction_fee,0.7016,✓
+অনলাইনে খতিয়ান আপডেট করতে কত ফি দিতে হয়?,khatian_correction_fee,khatian_correction_fee,0.7083,✓
+খতিয়ান সংশোধন অনলাইনে করতে টাকা কত লাগে?,khatian_correction_fee,khatian_correction_fee,0.6811,✓
+অনলাইন মাধ্যমে খতিয়ান সংশোধনে কি বাড়তি চার্জ নেওয়া হয়?,khatian_correction_fee,khatian_correction_fee,0.6592,✓
+খতিয়ান অনলাইনে ঠিক করতে কি অতিরিক্ত চার্জ লাগে?,khatian_correction_fee,khatian_correction_fee,0.6630,✓
+অনলাইনে খতিয়ান সংশোধন করতে কোনো সার্ভিস চার্জ আছে নাকি?,khatian_correction_fee,khatian_correction_fee,0.7218,✓
+অনলাইনে খতিয়ান সংশোধন করতে কি ফি লাগে?,khatian_correction_fee,khatian_correction_fee,0.7012,✓
+পর্চা অনলাইনে সংশোধন করতে কত টাকা দিতে হয়?,khatian_correction_fee,khatian_correction_fee,0.7054,✓
+অনলাইনে পর্চা সংশোধনের ফি কত পড়বে?,khatian_correction_fee,khatian_correction_fee,0.6846,✓
+অনলাইনে রেকর্ড সংশোধন করতে সার্ভিস ফি কত পড়ে?,khatian_correction_fee,khatian_correction_fee,0.6322,✓
+ভূমি মন্ত্রণালয়ের অনলাইন সেবায় খতিয়ান সংশোধন করতে কত টাকা দিতে হয়?,khatian_correction_fee,khatian_correction_fee,0.7080,✓
+ভূমি উন্নয়ন কর ঠিক কী বিষয়?,ldt_definition,ldt_definition,0.7311,✓
+সহজ কথায় ভূমি উন্নয়ন করটা কী?,ldt_definition,ldt_definition,0.7425,✓
+ভূমি উন্নয়ন করের সহজ ভাষায় অর্থ কী?,ldt_definition,ldt_definition,0.7517,✓
+ভূমি উন্নয়ন কর ঠিক কী ধরনের কর?,ldt_definition,ldt_definition,0.7434,✓
+ভূমি উন্নয়ন কর কোন ধরনের কর?,ldt_definition,ldt_definition,0.7410,✓
+ভূমি মন্ত্রণালয়ের মতে ভূমি উন্নয়ন কর কী?,ldt_definition,ldt_definition,0.7809,✓
+ভূমি উন্নয়ন কর কী জিনিস?,ldt_definition,ldt_definition,0.7549,✓
+ভূমি মন্ত্রণালয়ের হিসেবে ভূমি উন্নয়ন কর কী?,ldt_definition,ldt_definition,0.7541,✓
+ভূমি খাজনা মানে কি?,ldt_definition,ldt_definition,0.7178,✓
+খাজনা মানে কি জমির কর?,ldt_definition,ldt_definition,0.6899,✓
+ভূমি অধিগ্রহণের ক্ষতিপূরণে চেক কাটা মানে আসলে কী?,ldt_payment_procedure,ldt_definition,0.6730,✗
+জমি অধিগ্রহণের টাকা ছাড়ার সময় চেক কাটা মানে কী?,ldt_definition,ldt_definition,0.6380,✓
+ভূমি মন্ত্রণালয়ের হিসেবে ভূমি কর কী?,ldt_definition,ldt_definition,0.7442,✓
+জমির কর মানে কী?,ldt_definition,ldt_definition,0.6864,✓
+ভূমি কর মানে কী?,ldt_definition,ldt_definition,0.7178,✓
+ভূমি করটা আসলে কী?,ldt_definition,ldt_definition,0.7409,✓
+জমির কর কাকে বলে?,ldt_definition,ldt_definition,0.6927,✓
+জমির কর বলতে কী বোঝায়?,ldt_definition,ldt_definition,0.6859,✓
+অনলাইনে ভূমি উন্নয়ন কর জমা দেওয়ার প্রক্রিয়াটা কী?,ldt_paid_dakhila_receive_time,ldt_payment_procedure,0.7057,✗
+ভূমি উন্নয়ন কর অনলাইনে দেওয়ার সহজ উপায় কী?,ldt_dakhila_online_download,ldt_payment_procedure,0.6807,✗
+ভূমি উন্নয়ন কর অনলাইনে পরিশোধের নিয়মটা কী?,ldt_paid_dakhila_receive_time,ldt_payment_procedure,0.7000,✗
+অনলাইনে খাজনা কীভাবে দেব?,ldt_dakhila_online_download,ldt_payment_procedure,0.6528,✗
+"ভূমি উন্নয়ন কর দেওয়ার প্রক্রিয়ায় কি অফিসে যেতে হয়, নাকি মোবাইল ব্যাংকিংয়ে দেওয়া যায়?",ldt_payment_procedure,ldt_payment_procedure,0.6422,✓
+ভূমি উন্নয়ন কর দিতে কি বাধ্যতামূলকভাবে ভূমি অফিসে যেতে হয়?,ldt_payment_procedure,ldt_payment_procedure,0.6805,✓
+ভূমি কর অনলাইনে দিতে হলে কী কী করতে হয়?,ldt_paid_dakhila_receive_time,ldt_payment_procedure,0.6928,✗
+অনলাইনে জমির খাজনা কিভাবে দেব?,ldt_payment_website,ldt_payment_procedure,0.6622,✗
+জমির খাজনা সম্পর্কে গাইডলাইন দিতে পারবেন?,ldt_definition,ldt_payment_procedure,0.6533,✗
+জমির খাজনা সম্পর্কে একটু জানাবেন?,ldt_definition,ldt_payment_procedure,0.6937,✗
+জমির খাজনা বা ভূমি কর সম্পর্কে জানতে পারি?,ldt_definition,ldt_payment_procedure,0.7369,✗
+বাংলাদেশের ভূমি কর নিয়ে সংক্ষেপে জানাবেন?,ldt_definition,ldt_payment_procedure,0.6732,✗
+জমির খাজনা জমা দেওয়ার নিয়মটা জানতে চাই?,ldt_definition,ldt_payment_procedure,0.6689,✗
+জমির খাজনা অনলাইনে দেওয়া যায় কি জানাবেন?,ldt_payment_website,ldt_payment_procedure,0.6814,✗
+ভূমি মন্ত্রণালয়ের পেমেন্টের চেক কাটা হয় কীভাবে?,ldt_definition,ldt_payment_procedure,0.6653,✗
+ভূমি অফিসে ট্রেজারি চেক কাটার নিয়ম কী?,ldt_definition,ldt_payment_procedure,0.6354,✗
+ভূমি অফিসের ফি অনলাইনে চেক দিয়ে দিতে পারব?,ldt_payment_procedure,ldt_payment_procedure,0.6520,✓
+ভূমি মন্ত্রণালয়ের অনলাইন পেমেন্টে কি চেক কেটে দেওয়া যায়?,ldt_payment_procedure,ldt_payment_procedure,0.6681,✓
+আমি জমির কর দিতে চাচ্ছি। কি অনলাইনে দেয়া সম্ভব?,ldt_payment_procedure,ldt_payment_procedure,0.7259,✓
+আমি ভূমি উন্নয়ন কর দিতে চাই। অনলাইনে পেমেন্ট করা যাবে?,ldt_payment_website,ldt_payment_procedure,0.7298,✗
+ভূমি অফিসে চেক কাটা কীভাবে হয় জানাবেন?,ldt_payment_procedure,ldt_payment_procedure,0.6897,✓
+উপজেলা ভূমি অফিসে চেক কাটা কোথায় এবং কীভাবে করি?,ldt_payment_procedure,ldt_payment_procedure,0.6719,✓
+অনলাইনে খাজনা কীভাবে দেব?,ldt_dakhila_online_download,ldt_payment_procedure,0.6528,✗
+খাজনা অনলাইনে পরিশোধ করার ধাপগুলো কী?,ldt_payment_procedure,ldt_payment_procedure,0.6718,✓
+ভূমি উন্নয়ন কর কিভাবে দিতে পারি?,ldt_definition,ldt_payment_procedure,0.6942,✗
+ভূমি উন্নয়ন কর পরিশোধের ধাপগুলো কী?,ldt_payment_procedure,ldt_payment_procedure,0.6921,✓
+চেক প্রসেস করতে কি উপজেলা ভূমি অফিসে যেতে হবে?,ldt_hloding_approval,ldt_payment_procedure,0.6001,✗
+ভূমি মন্ত্রণালয়ের চেক ইস্যুর জন্য কি অফিসে যেতে হয়?,ldt_definition,ldt_payment_procedure,0.7005,✗
+অফিসে না গিয়ে জমির খাজনা পরিশোধের সহজ উপায় কী?,ldt_payment_website,ldt_payment_procedure,0.6282,✗
+"লাইনে দাঁড়াতে চাই না, ভূমির খাজনা পেমেন্টের বিকল্প পদ্ধতি কী?",ldt_payment_website,ldt_payment_procedure,0.5364,✗
+ভূমি অফিসে যোগাযোগ না করে খাজনা পেমেন্ট কীভাবে করবো?,ldt_payment_procedure,ldt_payment_procedure,0.6395,✓
+ভূমি অফিসে যাওয়া ছাড়া খাজনা পরিশোধের নিয়মটা কী?,ldt_heir_khajna_payment_frequency,ldt_payment_procedure,0.6510,✗
+"ভূমি উন্নয়ন কর এখন কি অনলাইনে দেওয়া যায়, নাকি যেতে হবে উপজেলা ভূমি অফিসে?",ldt_paid_dakhila_receive_time,ldt_payment_procedure,0.6909,✗
+"খাজনা কি সরাসরি ভূমি অফিসেই দিতে হয়, নাকি অনলাইনে দেওয়ার ব্যবস্থা আছে?",ldt_dakhila_online_download,ldt_payment_procedure,0.6127,✗
+ভূমি মন্ত্রণালয়ের হিসেবে হোল্ডিং কাকে বলে?,ldt_holding_definition,ldt_holding_definition,0.7059,✓
+জমির কাগজপত্রে হোল্ডিং ঠিক কী?,ldt_holding_definition,ldt_holding_definition,0.7246,✓
+ভূমি রেকর্ডে হোল্ডিং নম্বর আসলে কী?,ldt_holding_definition,ldt_holding_definition,0.7465,✓
+মৌজা রেকর্ডে হোল্ডিং নম্বরটা কী?,ldt_holding_definition,ldt_holding_definition,0.5976,✓
+জোত নম্বর চেক করার সহজ উপায় কী?,ldt_hloding_approval,ldt_holding_definition,0.5963,✗
+আমার জমির জোত নম্বর কীভাবে খুঁজে পাব?,ldt_holding_definition,ldt_holding_definition,0.6466,✓
+ভূমি মন্ত্রণালয়ের হিসাবে জোত নম্বর আর হোল্ডিং নম্বর কি একই?,ldt_holding_definition,ldt_holding_definition,0.7139,✓
+ভূমি দপ্তরে হোল্ডিং নম্বরকে কি জোত নম্বরই বলা হয়?,ldt_holding_definition,ldt_holding_definition,0.7127,✓
+জোত নম্বর বলতে কী বোঝায়?,ldt_holding_definition,ldt_holding_definition,0.6996,✓
+জোত নম্বরের মানে কী?,ldt_holding_definition,ldt_holding_definition,0.7128,✓
+"হোল্ডিং অনুমোদন কি অনলাইন সেবায় হয়, নাকি ভূমি অফিসে গিয়ে করতে হবে?",ldt_hloding_approval,ldt_hloding_approval,0.7037,✓
+হোল্ডিং নম্বর অনুমোদন পেতে কি শারীরিকভাবে ভূমি অফিসে উপস্থিত হতে হবে?,ldt_hloding_approval,ldt_hloding_approval,0.6898,✓
+হোল্ডিং তৈরি করাতে উপজেলা ভূমি অফিসে যাব নাকি ইউনিয়ন ভূমি অফিসে?,ldt_hloding_approval,ldt_hloding_approval,0.7205,✓
+জমির হোল্ডিং খুলতে কোথায় যেতে হয়?,ldt_holding_approval_time,ldt_hloding_approval,0.6550,✗
+অনলাইনে হোল্ডিং কোথা থেকে পাবো?,ldt_hloding_approval,ldt_hloding_approval,0.6737,✓
+হোল্ডিং নিতে কোন অফিসে যেতে হবে?,ldt_hloding_approval,ldt_hloding_approval,0.6459,✓
+"হোল্ডিং অনুমোদন কি ঘরে বসে করা যাবে, নাকি ভূমি অফিসে যেতে হবে?",ldt_hloding_approval,ldt_hloding_approval,0.6623,✓
+হোল্ডিং অনুমোদন করতে কি ভূমি অফিসে গিয়ে কাগজ জমা দিতে হবে?,ldt_hloding_approval,ldt_hloding_approval,0.7177,✓
+ভূমি অফিসে হোল্ডিং খোলার জন্য কী কী লাগবে?,ldt_hloding_approval,ldt_hloding_approval,0.7192,✓
+অনলাইনে ভূমি হোল্ডিং খুলতে কী কী প্রয়োজন?,ldt_hloding_approval,ldt_hloding_approval,0.6576,✓
+"জোত নম্বরের অনুমোদন নিতে কি জেলা ভূমি অফিসে যেতে হবে, নাকি স্থানীয় অফিসেই হয়?",ldt_hloding_approval,ldt_hloding_approval,0.7333,✓
+জোত নম্বর পেতে কি উপজেলা ভূমি অফিসে যাওয়া বাধ্যতামূলক?,ldt_hloding_approval,ldt_hloding_approval,0.6946,✓
+অনলাইনে হোল্ডিং অনুমোদন করতে কী করতে হবে?,ldt_hloding_approval,ldt_hloding_approval,0.7038,✓
+অনলাইনে হোল্ডিং নম্বর অনুমোদন কিভাবে করা যায়?,ldt_hloding_approval,ldt_hloding_approval,0.6748,✓
+জোত নম্বর অনুমোদন কিভাবে করা যায়?,ldt_hloding_approval,ldt_hloding_approval,0.7024,✓
+জোত নম্বর অনুমোদনের জন্য কী কী ধাপ আছে?,ldt_hloding_approval,ldt_hloding_approval,0.6982,✓
+চেক ভেরিফিকেশনের জন্য কি জেলা ভূমি অফিসে যাওয়া জরুরি?,ldt_definition,ldt_hloding_approval,0.6081,✗
+চেকের অনুমোদন নিতে কি সরাসরি ভূমি অফিসে দেখা করা প্রয়োজন?,ldt_hloding_approval,ldt_hloding_approval,0.7069,✓
+সব কাগজ ঠিক থাকলে হোল্ডিং অনুমোদন কতদিনে হয়ে যায়?,ldt_holding_approval_time,ldt_holding_approval_time,0.5576,✓
+হোল্ডিং অনুমোদন দিতে সাধারণত কতদিন সময় লাগে?,ldt_holding_approval_time,ldt_holding_approval_time,0.7106,✓
+ভূমি হোল্ডিং কতদিন পর্যন্ত প্রযোজ্য?,ldt_holding_approval_time,ldt_holding_approval_time,0.7069,✓
+ভূমি হোল্ডিংয়ের বৈধতার সময়সীমা কতোদিন?,ldt_holding_approval_time,ldt_holding_approval_time,0.6869,✓
+ভূমি মন্ত্রণালয়ে হোল্ডিং সমন্বয় হতে সাধারণত কয় দিন লাগে?,ldt_holding_approval_time,ldt_holding_approval_time,0.6881,✓
+হোল্ডিং সমন্বয় সম্পন্ন হতে কত দিন লাগে?,ldt_holding_approval_time,ldt_holding_approval_time,0.6768,✓
+অনলাইনে জোত নম্বর অনুমোদন হতে কত কর্মদিবস লাগে?,ldt_hloding_approval,ldt_holding_approval_time,0.6526,✗
+আবেদন করার পর জোত নম্বরের অনুমোদন পেতে কত কার্যদিবস লাগে?,ldt_holding_approval_time,ldt_holding_approval_time,0.6603,✓
+খতিয়ান লিংক হলে কতদিন পর খাজনা দেওয়া যাবে?,ldt_holding_approval_time,ldt_holding_approval_time,0.6696,✓
+খতিয়ান সংযুক্ত হওয়ার পর কতদিনে খাজনা দিতে পারি?,ldt_holding_approval_time,ldt_holding_approval_time,0.6763,✓
+আবেদন করার পর জোত নম্বর কবে পাওয়া যায়?,ldt_hloding_approval,ldt_holding_approval_time,0.6245,✗
+ভূমি মন্ত্রণালয়ে জোত নম্বর দেওয়ার সময়সীমা কত?,ldt_hloding_approval,ldt_holding_approval_time,0.6719,✗
+ভূমি অফিসে হোল্ডিং অনুমোদন শেষ হতে কত দিন লাগে?,ldt_holding_approval_time,ldt_holding_approval_time,0.7249,✓
+হোল্ডিং অনুমোদন প্রসেসিং টাইম কত দিন?,ldt_holding_approval_time,ldt_holding_approval_time,0.6619,✓
+ভূমি অফিসে হোল্ডিং সংশোধন আবেদন কীভাবে করব?,ldt_holding_correction,ldt_holding_correction,0.6998,✓
+ভূমি উন্নয়ন করের হোল্ডিং কেমনে সংশোধন করব?,ldt_holding_correction,ldt_holding_correction,0.7086,✓
+হোল্ডিং রেকর্ডে মালিকের নাম ভুল হলে কোথায় যোগাযোগ করব?,ldt_holding_correction,ldt_holding_correction,0.6693,✓
+হোল্ডিং রেকর্ডে মালিকের নাম ভুল হলে কী করতে হবে?,ldt_holding_correction,ldt_holding_correction,0.6849,✓
+হোল্ডিংয়ে কোনো তথ্য ভুল হলে কি সেটি ঠিক করা যাবে?,ldt_holding_correction,ldt_holding_correction,0.6971,✓
+ভূমি রেকর্ডের হোল্ডিংয়ে ভুল থাকলে কি সংশোধন করা যাবে?,ldt_holding_correction,ldt_holding_correction,0.6899,✓
+হোল্ডিং নথিতে জমির পরিমাণ ভুল ধরা পড়েছে করণীয় কী?,ldt_holding_correction,ldt_holding_correction,0.7101,✓
+হোল্ডিং রেকর্ডে জমির ক্ষেত্রফল ভুল দেখা যাচ্ছে কী করব?,ldt_holding_correction,ldt_holding_correction,0.7010,✓
+"আমার হোল্ডিং রেকর্ডে জমির আয়তন কম দেখানো হয়েছে, করণীয় কী?",ldt_holding_correction,ldt_holding_correction,0.6958,✓
+"হোল্ডিং খতিয়ানে জমির পরিমাণ কম দেখছি, কীভাবে সংশোধন সম্ভব?",ldt_holding_correction,ldt_holding_correction,0.6642,✓
+ভূমি উন্নয়ন কর অনলাইনে দিলে দাখিলা কখন পাব?,ldt_paid_dakhila_receive_time,ldt_paid_dakhila_receive_time,0.7097,✓
+ভূমি উন্নয়ন কর জমা দেওয়ার পর দাখিলা কবে পাওয়া যায়?,ldt_paid_dakhila_receive_time,ldt_paid_dakhila_receive_time,0.7179,✓
+দাখিলা প্রক্রিয়াকরণে কতদিন লাগে?,ldt_paid_dakhila_receive_time,ldt_paid_dakhila_receive_time,0.6796,✓
+দাখিলা পাওয়ার জন্য কতদিন অপেক্ষা করতে হয়?,ldt_paid_dakhila_receive_time,ldt_paid_dakhila_receive_time,0.6697,✓
+কর পরিশোধ করলেই কি দাখিলার কপি সাথে সাথে পাওয়া যায়?,ldt_paid_dakhila_receive_time,ldt_paid_dakhila_receive_time,0.6614,✓
+কর দেওয়ার পরপরই কি দাখিলা দেখা বা প্রিন্ট করা যাবে?,ldt_paid_dakhila_receive_time,ldt_paid_dakhila_receive_time,0.6154,✓
+ভূমি উন্নয়ন কর জমার রশিদ কতদিন পরে ইস্যু হয়?,ldt_paid_dakhila_receive_time,ldt_paid_dakhila_receive_time,0.6822,✓
+ভূমি উন্নয়ন কর পরিশোধের পর রশিদ কবে হাতে পাওয়া যায়?,ldt_paid_dakhila_receive_time,ldt_paid_dakhila_receive_time,0.7219,✓
+ভূমি কর পরিশোধের পর দাখিলা কি সাথে সাথে ইস্যু হয়?,ldt_paid_dakhila_receive_time,ldt_paid_dakhila_receive_time,0.7159,✓
+পেমেন্ট কনফার্ম হলেই দাখিলা কি তখনই ইস্যু হয়?,ldt_payment_reconciliation_no_receipt_troubleshoot,ldt_paid_dakhila_receive_time,0.5503,✗
+দাখিলা না পাওয়া পর্যন্ত পরের ধাপে যাওয়া যাবে?,ldt_dakhila_not_received,ldt_dakhila_not_received,0.6937,✓
+খাজনা দেওয়ার পর দাখিলা না পেলে কী করব?,ldt_dakhila_not_received,ldt_dakhila_not_received,0.6329,✓
+"ভূমি সেবার ওয়েবসাইটে খাজনা দেওয়ার পর দাখিলা দেখা যাচ্ছে না, কেন হচ্ছে?",ldt_dakhila_online_download,ldt_dakhila_not_received,0.6124,✗
+"খাজনা পরিশোধের পর দাখিলা কত দিনে মেলে, আমারটা এখনো আসেনি?",ldt_dakhila_not_received,ldt_dakhila_not_received,0.6584,✓
+"অনলাইনে ভূমি উন্নয়ন কর দিয়েছি রশিদ আসেনি, পরবর্তী করণীয় কী?",ldt_paid_dakhila_receive_time,ldt_dakhila_not_received,0.7075,✗
+"অনলাইন পেমেন্টে ভূমি কর দিয়েছি রশিদ ইস্যু হয়নি, এখন কী করতে হবে?",ldt_dakhila_not_received,ldt_dakhila_not_received,0.6624,✓
+"একটু আগে খাজনা পেমেন্ট করেছি, দাখিলা পাওয়া কি সময় নেয়?",ldt_advance_khajna_payment_procedure,ldt_dakhila_not_received,0.6003,✗
+"অনলাইনে খাজনা পরিশোধ করলাম, দাখিলা আসতে কতক্ষণ লাগে?",ldt_dakhila_not_received,ldt_dakhila_not_received,0.6609,✓
+কর দেওয়ার পর সাথে সাথে দাখিলা নামাতে পারিনি কীভাবে সমাধান করব,ldt_dakhila_online_download,ldt_dakhila_not_received,0.6079,✗
+কর পরিশোধ শেষে তাৎক্ষণিক দাখিলা ডাউনলোডে সমস্যা হলে কী করণীয়,ldt_dakhila_not_received,ldt_dakhila_not_received,0.6384,✓
+আপত্তি দাখিলের পর সংশোধন করতে কত দিন সময় পাওয়া যায়?,ldt_objection_submitted_correction_timeline,ldt_objection_submitted_correction_timeline,0.6957,✓
+আপত্তি জমার পর ভুল ঠিক করার সময়সীমা কয় দিন?,ldt_objection_submitted_correction_timeline,ldt_objection_submitted_correction_timeline,0.6169,✓
+"ভূমি মন্ত্রণালয়ের নিবন্ধিত প্রোফাইল থেকে আপত্তি দিয়েছি ২ দিন আগে, এখনও সমাধান হয়নি, এখন কী করব?",ldt_objection_submitted_correction_timeline,ldt_objection_submitted_correction_timeline,0.7347,✓
+"আমার ভূমি মন্ত্রণালয়ের প্রোফাইল থেকে আপত্তি জমা দিয়েছি দুই দিন হয়েছে, স্ট্যাটাস চেক করার উপায় কী?",ldt_objection_submitted_correction_timeline,ldt_objection_submitted_correction_timeline,0.6600,✓
+আপত্তি করেছি নাম ভুল ঠিক করার বিষয়ে স্ট্যাটাস দেখছি বদল নেই কবে শেষ হবে?,ldt_objection_submitted_correction_timeline,ldt_objection_submitted_correction_timeline,0.6068,✓
+নাম ভুলের আপত্তি জমা দেওয়ার পর কত দিনে রেকর্ড আপডেট হয়?,ldt_objection_submitted_correction_timeline,ldt_objection_submitted_correction_timeline,0.5954,✓
+"আমি ২০২৫ অর্থবছর পর্যন্ত কর পরিশোধ করেছি, প্রোফাইলে আবারও ৩ বছরের দাবি দেখছি। আপত্তি জমা দিয়েছি। প্রসেসিং টাইম কত?",ldt_objection_submitted_correction_timeline,ldt_objection_submitted_correction_timeline,0.7042,✓
+"আমি ২০২৫ অর্থবছর পর্যন্ত খাজনা পরিশোধ করেছি, কিন্তু প্রোফাইলে ৩ বছরের দাবি দেখাচ্ছে। আপত্তি দিয়েছি। সংশোধন হতে কত দিন লাগবে?",ldt_objection_submitted_correction_timeline,ldt_objection_submitted_correction_timeline,0.7513,✓
+আমার প্রোফাইলে হোল্ডিং দাবি বেশি দেখায় ক্লিক করে আপত্তি দিয়েছি ভূমি মন্ত্রণালয়ের হোল্ডিং অভিযোগ অপশনে। আপনারা কি কোনো নির্দিষ্ট সময়সীমা ধরে নিষ্পত্তি করেন?,ldt_objection_submitted_correction_timeline,ldt_objection_submitted_correction_timeline,0.6979,✓
+ভূমি মন্ত্রণালয়ের পোর্টালের প্রোফাইলে হোল্ডিংয়ে অতিরিক্ত দাবি দেখায় আমি হোল্ডিং অভিযোগ অপশনে আপত্তি দিয়েছি। এটা সমাধান করতে কি নির্দিষ্ট সময়সীমা আছে?,ldt_objection_submitted_correction_timeline,ldt_objection_submitted_correction_timeline,0.7097,✓
+অনলাইনে ভূমি উন্নয়ন কর দিতে কোন ওয়েবসাইটে যাব?,ldt_paid_dakhila_receive_time,ldt_payment_website,0.6966,✗
+ভূমি মন্ত্রণালয়ের অফিশিয়াল সাইটে ভূমি উন্নয়ন কর কোথায় দিই?,ldt_definition,ldt_payment_website,0.7103,✗
+খাজনা দিতে হবে। কোন পোর্টালের মাধ্যমে জমা দেব?,ldt_hloding_approval,ldt_payment_website,0.5741,✗
+খাজনা অনলাইনে দিতে চাই। কোন ওয়েবসাইটে পেমেন্ট করব?,ldt_payment_website,ldt_payment_website,0.6853,✓
+ভূমি কর অনলাইনে দেওয়ার জন্য কোনো অফিসিয়াল ওয়েবসাইট আছে কি?,ldt_payment_procedure,ldt_payment_website,0.6748,✗
+জমির কর দিতে কি মন্ত্রণালয়ের আলাদা কোনো ওয়েবসাইট আছে?,ldt_payment_website,ldt_payment_website,0.6701,✓
+অনলাইনে ভূমি কর দেওয়ার ব্যবস্থা আছে? কোন পোর্টালের নামটা বলবেন?,ldt_payment_procedure,ldt_payment_website,0.6790,✗
+ভূমি উন্নয়ন কর কি অনলাইনে পরিশোধ করা যায়? সাইটের ঠিকানা কী?,ldt_payment_website,ldt_payment_website,0.6996,✓
+"আমি নিজে অনলাইনে ভূমি কর জমা দিতে চাই, ভূমি অফিসে না গিয়ে অফিসিয়াল সাইটের নামটা জানাবেন?",ldt_payment_procedure,ldt_payment_website,0.6938,✗
+"আমি বাড়ি থেকে খাজনা দিতে চাই, অফিসে না গিয়ে আপনাদের অনলাইন পোর্টালের নাম কী?",ldt_payment_website,ldt_payment_website,0.6250,✓
+কৃষি জমিতে প্রতি একরে খাজনা কত?,ldt_khajna_rate_for_farming,ldt_khajna_rate_for_farming,0.6779,✓
+বাংলাদেশে কৃষি জমির খাজনা কত?,ldt_khajna_rate_for_farming,ldt_khajna_rate_for_farming,0.6597,✓
+পঁচিশ বিঘার কম জমির খাজনা কত নিতে হয়?,ldt_khajna_rate_for_farming,ldt_khajna_rate_for_farming,0.6018,✓
+বাংলাদেশের ভূমি মন্ত্রণালয় অনুযায়ী ২৫ বিঘার কম জমির খাজনা কত?,ldt_khajna_rate_for_farming,ldt_khajna_rate_for_farming,0.6187,✓
+৮.২৫ একর কৃষি জমির খাজনা কত দিতে হবে?,ldt_khajna_rate_for_farming,ldt_khajna_rate_for_farming,0.7529,✓
+৮ দশমিক ২৫ একর জমির বার্ষিক খাজনা কত ধরতে হবে?,ldt_khajna_rate_for_farming,ldt_khajna_rate_for_farming,0.7136,✓
+কৃষি জমির খাজনা কি এখনও দিতে হয়?,ldt_khajna_rate_for_farming,ldt_khajna_rate_for_farming,0.6422,✓
+কৃষি জমির খাজনা কি চালু আছে নাকি বন্ধ?,ldt_khajna_rate_for_farming,ldt_khajna_rate_for_farming,0.6072,✓
+কৃষি জমির ভূমি উন্নয়ন কর কত?,ldt_definition,ldt_khajna_rate_for_farming,0.6773,✗
+ভূমি অফিসে কৃষি জমির খাজনা কত ধরে?,ldt_definition,ldt_khajna_rate_for_farming,0.7006,✗
+অনলাইনে নাগরিক প্রোফাইল দিয়ে খাজনা আংশিক পরিশোধ কিভাবে করব?,ldt_dakhila_online_download,ldt_partial_khajna_payment_procedure,0.5739,✗
+নাগরিক পোর্টালে আংশিক খাজনা পরিশোধের নিয়মটা কী?,ldt_partial_khajna_payment_procedure,ldt_partial_khajna_payment_procedure,0.5816,✓
+বকেয়া ভূমি কর আংশিক পরিশোধ করা যাবে নাকি?,ldt_partial_khajna_payment_procedure,ldt_partial_khajna_payment_procedure,0.5883,✓
+জমির খাজনা কি ভাগে ভাগে দেওয়া সম্ভব?,ldt_definition,ldt_partial_khajna_payment_procedure,0.6276,✗
+"একই খতিয়ানে সহমালিক থাকলে আমার অংশের ভূমি উন্নয়ন কর আলাদা করে দিতে পারব কি, কীভাবে?",ldt_partial_khajna_payment_procedure,ldt_partial_khajna_payment_procedure,0.6589,✓
+"আমার খতিয়ানে কয়েকজন মালিক, আমি কি শুধু আমার অংশের খাজনা আলাদা দিতে পারি, কীভাবে দেব?",ldt_partial_khajna_payment_procedure,ldt_partial_khajna_payment_procedure,0.7441,✓
+দাগ ধরে ধরে ভূমি উন্নয়ন কর দেওয়া যাবে কি,ldt_definition,ldt_partial_khajna_payment_procedure,0.6503,✗
+একেকটা দাগের কর আলাদা করে দিতে পারি কি,ldt_partial_khajna_payment_procedure,ldt_partial_khajna_payment_procedure,0.5875,✓
+খতিয়ানে কয়েকজন শরিক আছি। মোট খাজনা অস্বাভাবিক বেশি। আমি কি আমার শেয়ারের ভূমি উন্নয়ন কর আলাদা করে জমা দিতে পারি?,ldt_partial_khajna_payment_procedure,ldt_partial_khajna_payment_procedure,0.6239,✓
+যৌথ খতিয়ান আছে। রেকর্ডে খাজনার পরিমাণ অনেক বেশি দেখাচ্ছে। আমি কি শুধু আমার মালিকানার অংশের খাজনা দিতে পারবো?,ldt_partial_khajna_payment_procedure,ldt_partial_khajna_payment_procedure,0.6947,✓
+ভূমি মন্ত্রণালয়ের নিয়মে খাজনা আগাম সর্বোচ্চ কত বছর দেওয়া যায়?,ldt_definition,ldt_advance_khajna_payment_procedure,0.6833,✗
+অগ্রিম খাজনা দেওয়ার সীমা কত বছর?,ldt_advance_khajna_payment_procedure,ldt_advance_khajna_payment_procedure,0.6384,✓
+৩ বছরের ওপরে খাজনা অগ্রিম দেওয়া সম্ভব কি?,ldt_advance_khajna_payment_procedure,ldt_advance_khajna_payment_procedure,0.7091,✓
+তিন বছরের বেশি আগেভাগে খাজনা পরিশোধ করা যাবে কি?,ldt_advance_khajna_payment_procedure,ldt_advance_khajna_payment_procedure,0.6833,✓
+"এই সন পর্যন্ত ভূমি কর পরিশোধ করেছি। এখন আগাম জমা দিতে চাই, কোথায় এবং কীভাবে দেব?",ldt_advance_khajna_payment_procedure,ldt_advance_khajna_payment_procedure,0.6963,✓
+"আমি চলতি সন পর্যন্ত ভূমি উন্নয়ন কর দিয়ে ফেলেছি। এখন আগাম পরিশোধ দিতে চাই, কীভাবে দেব?",ldt_advance_khajna_payment_procedure,ldt_advance_khajna_payment_procedure,0.7730,✓
+ভূমি উন্নয়ন কর আগাম পরিশোধ করতে কি নির্দিষ্ট সময়সীমা মানতে হয়?,ldt_paid_dakhila_receive_time,ldt_advance_khajna_payment_procedure,0.6953,✗
+আগাম ভূমি উন্নয়ন কর জমা দিতে শেষ সময়টা কবে পর্যন্ত?,ldt_advance_khajna_payment_procedure,ldt_advance_khajna_payment_procedure,0.6780,✓
+আমি কি অগ্রিম ভূমি উন্নয়ন কর দিতে পারি?,ldt_advance_khajna_payment_procedure,ldt_advance_khajna_payment_procedure,0.6780,✓
+অগ্রিম খাজনা পরিশোধ করা যাবে কি?,ldt_advance_khajna_payment_procedure,ldt_advance_khajna_payment_procedure,0.6475,✓
+উত্তরাধিকারী হিসেবে খাজনা কতবার দিতে পারি?,ldt_heir_khajna_payment_frequency,ldt_heir_khajna_payment_frequency,0.6727,✓
+উত্তরাধিকার হিসেবে বছরে কয়বার খাজনা পরিশোধ করা যাবে?,ldt_heir_khajna_payment_frequency,ldt_heir_khajna_payment_frequency,0.6172,✓
+ওয়ারিশ হিসেবে ভূমি উন্নয়ন কর পরিশোধের সংখ্যায় কি কোনো লিমিট আছে?,ldt_heir_khajna_payment_frequency,ldt_heir_khajna_payment_frequency,0.6481,✓
+ওয়ারিশের ক্ষেত্রে কি একই বছরে বারবার ভূমি উন্নয়ন কর দেওয়া সম্ভব?,ldt_heir_khajna_payment_frequency,ldt_heir_khajna_payment_frequency,0.6457,✓
+"শুনেছি উত্তরাধিকার হিসেবে একবারের বেশি খাজনা দেওয়া যায় না, আসলে নিয়মটা কী?",ldt_heir_khajna_payment_frequency,ldt_heir_khajna_payment_frequency,0.6338,✓
+"জমির খাজনা উত্তরাধিকার হিসেবে কি একবারের বেশি পরিশোধ করা নিষেধ, নিয়ম কী বলে?",ldt_heir_khajna_payment_frequency,ldt_heir_khajna_payment_frequency,0.6388,✓
+বাবা নেই আমি ওয়ারিশ হিসাবে জমির কর কতবার দিতে পারি?,ldt_heir_khajna_payment_frequency,ldt_heir_khajna_payment_frequency,0.6611,✓
+বাবা মারা গেছে ওয়ারিশ হিসেবে আমি জমির কর কয়বার দিতে পারি?,ldt_heir_khajna_payment_frequency,ldt_heir_khajna_payment_frequency,0.7208,✓
+"আমি ওয়ারিশ হিসেবে একবার খাজনা পরিশোধ করেছি কর্মকর্তা বলছেন আগে নামজারি করে নিজের নামে কর দিন, এখন আমার করণীয় কি?",ldt_heir_khajna_payment_frequency,ldt_heir_khajna_payment_frequency,0.6621,✓
+"নামজারি করে নিজের নামে কর দিতে বলেছে ভূমি কর্মকর্তা কারণ একবার ওয়ারিশ হিসেবে দিয়েছি, এখন পরবর্তী ধাপ কি?",ldt_heir_khajna_payment_frequency,ldt_heir_khajna_payment_frequency,0.6397,✓
+কর পরিশোধের পর কি দাখিলার কপি অনলাইনে নামাতে পারি?,ldt_dakhila_online_download,ldt_dakhila_online_download,0.6671,✓
+পেমেন্ট করার পর দাখিলা অনলাইনে ডাউনলোডের সুবিধা আছে কি?,ldt_paid_dakhila_receive_time,ldt_dakhila_online_download,0.5973,✗
+"আমি অনলাইনে খাজনা পরিশোধ করেছি, এখন কি দাখিলা নিতে ইউনিয়ন ভূমি অফিসে যেতে হবে?",ldt_dakhila_online_download,ldt_dakhila_online_download,0.7000,✓
+"আমি অনলাইনে ভূমি উন্নয়ন কর পরিশোধ করেছি, দাখিলা কি ইউনিয়ন ভূমি অফিসে গিয়ে সংগ্রহ করতে হবে?",ldt_payment_website,ldt_dakhila_online_download,0.7276,✗
+ভূমি দাখিলা কি অনলাইনে ডাউনলোড করা যাবে?,ldt_paid_dakhila_receive_time,ldt_dakhila_online_download,0.6919,✗
+ভূমি মন্ত্রণালয়ের ওয়েবসাইটে দাখিলা কি পাওয়া যায়?,ldt_definition,ldt_dakhila_online_download,0.6731,✗
+"প্রোফাইলে লগইন করে খাজনা পরিশোধ করেছি, দাখিলা কোথায় থেকে নেব?",ldt_dakhila_online_download,ldt_dakhila_online_download,0.7123,✓
+"পোর্টালে খাজনা পেমেন্ট হয়েছে, দাখিলা প্রিন্ট করব কীভাবে?",ldt_paid_dakhila_receive_time,ldt_dakhila_online_download,0.5080,✗
+দাখিলা নিতে কোথায় যেতে হবে?,ldt_dakhila_online_download,ldt_dakhila_online_download,0.6685,✓
+দাখিলা কোথায় পাওয়া যাবে?,ldt_dakhila_online_download,ldt_dakhila_online_download,0.6762,✓
+ভূমি উন্নয়ন কর প্রোফাইলে ডুপ্লিকেট খতিয়ান এন্ট্রি নেওয়ার সীমা কী?,ldt_profile_khatian_attach_limit,ldt_profile_khatian_attach_limit,0.6450,✓
+প্রোফাইলে একই খতিয়ানের তথ্য কয়বার পর্যন্ত লিংক করা অনুমোদিত?,ldt_profile_khatian_attach_limit,ldt_profile_khatian_attach_limit,0.6481,✓
+একই খতিয়ানের তথ্য ৫ বার পরে কি আর দেয়া সম্ভব না?,ldt_profile_khatian_attach_limit,ldt_profile_khatian_attach_limit,0.6675,✓
+খতিয়ানের তথ্য কি পাঁচবারের পর আর ইনপুট নেয় না?,ldt_profile_khatian_attach_limit,ldt_profile_khatian_attach_limit,0.6680,✓
+"খতিয়ানের সংযুক্তি বারবার রিজেক্ট হচ্ছে, এখন কি নতুন করে সাবমিট করার অপশন বন্ধ?",ldt_profile_khatian_attach_limit,ldt_profile_khatian_attach_limit,0.6377,✓
+"খতিয়ানের ডকুমেন্ট ৫ বার জমা দিয়েও সব বাতিল, আবার জমা দেওয়ার উপায় কী?",ldt_profile_khatian_attach_limit,ldt_profile_khatian_attach_limit,0.6284,✓
+খতিয়ানের ডেটা এন্ট্রির জন্য কোনো এসওপি বা নির্দেশিকা দেওয়া আছে কি?,ldt_profile_khatian_attach_limit,ldt_profile_khatian_attach_limit,0.5648,✓
+খতিয়ানের ডেটা এন্ট্রি করার জন্য ভূমি মন্ত্রণালয়ের কোনো নির্দেশিকা আছে কি?,ldt_profile_khatian_attach_limit,ldt_profile_khatian_attach_limit,0.6034,✓
+একই খতিয়ানের স্ক্যান কপি কি বারবার আপলোড করা ঠিক হবে?,ldt_profile_khatian_attach_limit,ldt_profile_khatian_attach_limit,0.6750,✓
+একই খতিয়ানের তথ্য বারবার সংযুক্ত করতে কোনো সীমাবদ্ধতা আছে?,ldt_profile_khatian_attach_limit,ldt_profile_khatian_attach_limit,0.7106,✓
+"হোল্ডিং না থাকলে কি ভূমি উন্নয়ন কর দেওয়া যায়, কোনো বিকল্প আছে?",ldt_payment_without_holding,ldt_payment_without_holding,0.6832,✓
+হোল্ডিং না থাকলে কি জমির খাজনা বা ভূমি উন্নয়ন কর জমা দিতে পারি?,ldt_payment_without_holding,ldt_payment_without_holding,0.6847,✓
+"জোত নম্বর নেই, খাজনা মিটাতে কী করতে হবে?",ldt_payment_without_holding,ldt_payment_without_holding,0.7005,✓
+"জোত নম্বর জানি না, তাহলে খাজনা কীভাবে পরিশোধ করব?",ldt_payment_without_holding,ldt_payment_without_holding,0.6858,✓
+"খতিয়ান অ্যাড করার পর হোল্ডিং আইডি পাইনি, এই অবস্থায় কীভাবে খাজনা দেব?",ldt_payment_without_holding,ldt_payment_without_holding,0.6103,✓
+খতিয়ান আপলোডের পর হোল্ডিং কোড না এলে কি অনলাইনে খাজনা দেওয়া সম্ভব?,ldt_payment_without_holding,ldt_payment_without_holding,0.5507,✓
+"প্রোফাইলে খতিয়ান সংযোগের পরে জোত নম্বর শো করছে না, কী করণীয়?",ldt_payment_without_holding,ldt_payment_without_holding,0.6498,✓
+"অ্যাকাউন্টে খতিয়ান লিংক দেওয়ার পর জোত নম্বর দেখা যাচ্ছে না, করণীয় কী?",ldt_payment_without_holding,ldt_payment_without_holding,0.5671,✓
+"খতিয়ান এন্ট্রি করেছি বেশ কিছুদিন হলো, হোল্ডিং তালিকা পাতায় ফাঁকা দেখায়, কী করণীয়?",ldt_payment_without_holding,ldt_payment_without_holding,0.6650,✓
+"কিছুদিন আগে খতিয়ান এন্ট্রি দিয়েছিলাম, হোল্ডিং তালিকায় কিছুই দেখাচ্ছে না, এখন কী করব?",ldt_payment_without_holding,ldt_payment_without_holding,0.6713,✓
+ভূমি উন্নয়ন কর দিয়ে দাখিলা পাওয়া যায়নি পেমেন্ট রিকনসিলেশনও সম্পন্ন করেছি করণীয় কী?,ldt_payment_reconciliation_no_receipt_troubleshoot,ldt_payment_reconciliation_no_receipt_troubleshoot,0.7178,✓
+ভূমি উন্নয়ন কর পরিশোধের পর দাখিলা পাইনি পেমেন্ট রিকনসাইলও করেছি এখন কী করব?,ldt_payment_reconciliation_no_receipt_troubleshoot,ldt_payment_reconciliation_no_receipt_troubleshoot,0.7639,✓
+ভূমি উন্নয়ন করের টাকা মিললেও রশিদ না এলে কীভাবে রিসিট সংগ্রহ করব?,ldt_definition,ldt_payment_reconciliation_no_receipt_troubleshoot,0.6472,✗
+ভূমি মন্ত্রণালয়ের ফি সমন্বয়ের পর রসিদ না এলে করণীয় কী?,ldt_definition,ldt_payment_reconciliation_no_receipt_troubleshoot,0.6593,✗
+পেমেন্ট সমন্বয় শেষ হলে দাখিলা ইস্যু হতে কি কোনো সময়সীমা থাকে?,ldt_paid_dakhila_receive_time,ldt_payment_reconciliation_no_receipt_troubleshoot,0.5645,✗
+ট্রেজারি পেমেন্ট রিকনসাইলের পর অনলাইন দাখিলা কবে পাওয়া যাবে?,ldt_payment_reconciliation_no_receipt_troubleshoot,ldt_payment_reconciliation_no_receipt_troubleshoot,0.5205,✓
+ট্রানজ্যাকশন রিকনসাইল হওয়ার পর প্রোফাইল থেকে দাখিলা কবে নামাতে পারব?,ldt_payment_reconciliation_no_receipt_troubleshoot,ldt_payment_reconciliation_no_receipt_troubleshoot,0.4781,✓
+পেমেন্ট ভেরিফাই হওয়ার পর দাখিলা প্রোফাইলে কখন থেকে ডাউনলোড করা যাবে?,ldt_payment_reconciliation_no_receipt_troubleshoot,ldt_payment_reconciliation_no_receipt_troubleshoot,0.5942,✓
+"ইচালান পেমেন্ট ক্লিয়ার হলেও দাখিলা ডাউনলোড করতে পারছি না, কীভাবে পাব?",ldt_dakhila_online_download,ldt_payment_reconciliation_no_receipt_troubleshoot,0.5509,✗
+"সিস্টেমে রিকনসিলিয়েশন সফল দেখাচ্ছে, তবু দাখিলা নেই, এখন কী করা উচিত?",lsg_profile_nid_update_procedure,ldt_payment_reconciliation_no_receipt_troubleshoot,0.4066,✗
+আমার খাজনার দাখিলা সঠিক কিনা কিভাবে যাচাই করব?,ldt_dakhila_authenticity_check,ldt_dakhila_authenticity_check,0.6537,✓
+ভূমি অফিসে দাখিলা সঠিক কিনা কীভাবে নিশ্চিত করব?,ldt_dakhila_authenticity_check,ldt_dakhila_authenticity_check,0.6631,✓
+আমার খাজনা রশিদটা আসল নাকি জাল বুঝব কীভাবে?,ldt_dakhila_authenticity_check,ldt_dakhila_authenticity_check,0.6179,✓
+নামজারি ফি রশিদ আসল কিনা কোথায় চেক করব?,ldt_payment_procedure,ldt_dakhila_authenticity_check,0.6327,✗
+"ভূমি উন্নয়ন কর রশিদে যে লিংক দেখা যাচ্ছে, এটি কি বিশ্বাসযোগ্য?",ldt_dakhila_authenticity_check,ldt_dakhila_authenticity_check,0.7056,✓
+"ভূমি উন্নয়ন করের রশিদ ডাউনলোডের পর যে লিংক দেখায়, সেটি কি আসল?",ldt_dakhila_authenticity_check,ldt_dakhila_authenticity_check,0.7457,✓
+"আমি অন্যের মাধ্যমে ভূমি খাজনা দিয়েছি, সরকারি রেকর্ডে উঠেছে কিনা কিভাবে চেক করব?",ldt_dakhila_authenticity_check,ldt_dakhila_authenticity_check,0.6389,✓
+"আমি এজেন্ট দিয়ে খাজনা দিয়েছি, অনলাইনে পেমেন্ট ঠিক আছে কিনা দেখব কীভাবে?",ldt_payment_procedure,ldt_dakhila_authenticity_check,0.6308,✗
+দাখিলার রশিদের উল্লেখিত ভূমি অফিসে যাচাই করে জানলাম রশিদটা জাল বলছে। এখন আসল না নকল তা নিশ্চিত করার উপায় কী?,ldt_dakhila_authenticity_check,ldt_dakhila_authenticity_check,0.7692,✓
+দাখিলার রশিদে উল্লেখিত উপজেলা ভূমি অফিস জানাচ্ছে রশিদটি ভুয়া। সেক্ষেত্রে প্রামাণিকতা নিশ্চিত করার সঠিক প্রক্রিয়া কী?,ldt_dakhila_authenticity_check,ldt_dakhila_authenticity_check,0.7636,✓
+land.gov.bd ওয়েবসাইটে নাগরিক প্রোফাইল কীভাবে রেজিস্টার করব?,lsg_citizen_profile_registration,lsg_citizen_profile_registration,0.7447,✓
+land.gov.bd সাইটে নাগরিক অ্যাকাউন্ট তৈরি করার নিয়মটা কী?,lsg_citizen_profile_registration,lsg_citizen_profile_registration,0.7072,✓
+এলএসজি প্রোফাইল রেজিস্ট্রেশন কীভাবে করব?,lsg_citizen_profile_registration,lsg_citizen_profile_registration,0.6829,✓
+এলএসজি প্রোফাইল কীভাবে রেজিস্টার করতে হবে?,lsg_citizen_profile_registration,lsg_citizen_profile_registration,0.6797,✓
+ভূমি সেবা পোর্টালে মোবাইল নম্বর দিয়ে প্রোফাইল রেজিস্ট্রেশন করতে কোন কোন তথ্য লাগবে আর কীভাবে করব?,lsg_citizen_profile_registration,lsg_citizen_profile_registration,0.6693,✓
+ভূমি মন্ত্রণালয়ের সাইটে মোবাইল দিয়ে অ্যাকাউন্ট খুলতে কী তথ্য দিতে হবে এবং ধাপগুলো কী?,lsg_citizen_profile_registration,lsg_citizen_profile_registration,0.7143,✓
+মোবাইল নম্বর ব্যবহার করে ভূমি সেবায় প্রোফাইল তৈরি করার নিয়ম কী এবং কোন তথ্য আবশ্যক?,lsg_citizen_profile_registration,lsg_citizen_profile_registration,0.6420,✓
+আমি কীভাবে ভূমি কর প্রোফাইল রেজিস্ট্রেশন করবো?,lsg_citizen_profile_registration,lsg_citizen_profile_registration,0.7413,✓
+অনলাইনে ভূমি কর প্রোফাইল নিবন্ধন করার উপায় কী?,lsg_organization_profile_registration,lsg_citizen_profile_registration,0.5867,✗
+land.gov.bd তে ভূমি সেবার জন্য অ্যাকাউন্ট কীভাবে খুলব?,lsg_citizen_profile_registration,lsg_citizen_profile_registration,0.6947,✓
+ভূমি মন্ত্রণালয়ের পোর্টালে সেবা নিতে রেজিস্ট্রেশন করার নিয়ম কী?,lsg_citizen_profile_registration,lsg_citizen_profile_registration,0.6422,✓
+"আমি শুনেছি ভূমি মন্ত্রণালয়ের সার্ভারে কাজ করতে আগে নিবন্ধন করতে হয়, এটা কীভাবে করব?",lsg_citizen_profile_registration,lsg_citizen_profile_registration,0.6543,✓
+"আপনাদের পোর্টালে কাজ করতে নাকি রেজিস্ট্রেশন লাগে, রেজিস্ট্রেশনটা কীভাবে করব?",lsg_citizen_profile_registration,lsg_citizen_profile_registration,0.6993,✓
+"আপনারা কি সব ভূমি মন্ত্রণালয়ের সেবা শুধু ওয়েবসাইটেই দেন? আমার প্রোফাইল নেই, তখন কীভাবে শুরু করব?",lsg_citizen_profile_registration,lsg_citizen_profile_registration,0.7322,✓
+ভূমি মন্ত্রণালয়ের সেবাগুলো কি একমাত্র অনলাইন পোর্টালেই পাওয়া যায়? প্রোফাইল না থাকলে রেজিস্ট্রেশন কোথায় করব?,lsg_citizen_profile_registration,lsg_citizen_profile_registration,0.6937,✓
+land.gov.bd সাইটে প্রতিষ্ঠানের প্রোফাইল কীভাবে রেজিস্টার করব?,lsg_organization_profile_registration,lsg_organization_profile_registration,0.7229,✓
+land.gov.bd এ সংস্থার প্রোফাইল রেজিস্ট্রেশনের ধাপগুলো কী?,lsg_organization_profile_registration,lsg_organization_profile_registration,0.6967,✓
+আমি প্রতিষ্ঠানের ভূমি উন্নয়ন কর পরিশোধের জন্য অনলাইনে প্রোফাইল রেজিস্ট্রেশন কীভাবে করব?,lsg_organization_profile_registration,lsg_organization_profile_registration,0.7121,✓
+আমাদের সংস্থার ভূমি উন্নয়ন কর দিতে অ্যাকাউন্ট তৈরি করতে হলে কী করতে হবে?,lsg_organization_profile_registration,lsg_organization_profile_registration,0.7001,✓
+ভূমি মন্ত্রণালয়ের অনলাইন সেবায় সংস্থার নামে প্রোফাইল নিবন্ধন করতে কী কী তথ্য বা কাগজপত্র লাগবে এবং কোন ওয়েবসাইটে গিয়ে কীভাবে করব?,lsg_organization_profile_registration,lsg_organization_profile_registration,0.7107,✓
+ভূমি সেবা পোর্টালে প্রতিষ্ঠানের প্রোফাইল রেজিস্টার করতে কোন কোন তথ্য প্রয়োজন এবং কোথায় গিয়ে ধাপে ধাপে নিবন্ধন করব?,lsg_organization_profile_registration,lsg_organization_profile_registration,0.7380,✓
+ভূমি মন্ত্রণালয়ের পোর্টালে সংস্থার প্রোফাইল কিভাবে করব?,lsg_organization_profile_registration,lsg_organization_profile_registration,0.7197,✓
+ভূমি সেবা পোর্টালে সংস্থার প্রোফাইল কীভাবে তৈরি করব?,lsg_organization_profile_registration,lsg_organization_profile_registration,0.6831,✓
+ভূমি মন্ত্রণালয়ে সংস্থার রেজিস্ট্রেশন কীভাবে করব?,lsg_organization_profile_registration,lsg_organization_profile_registration,0.7064,✓
+ভূমি মন্ত্রণালয়ের ই সেবা পোর্টালে প্রতিষ্ঠান নিবন্ধন কিভাবে করা যায়?,lsg_organization_profile_registration,lsg_organization_profile_registration,0.6400,✓
+আমার একটি প্রতিষ্ঠান আছে। জমি কিনলে কি প্রতিষ্ঠানের নামে নিবন্ধন করতে হবে?,lsg_organization_profile_registration,lsg_organization_profile_registration,0.7940,✓
+আমার একটি প্রতিষ্ঠান আছে। জমির দলিল কি প্রতিষ্ঠানের নামে রেজিস্ট্রি করতে হবে?,lsg_organization_profile_registration,lsg_organization_profile_registration,0.7782,✓
+ভূমি মন্ত্রণালয়ে প্রতিষ্ঠানের নিবন্ধনের জন্য কী কী তথ্য দরকার?,lsg_organization_profile_registration,lsg_organization_profile_registration,0.7338,✓
+ভূমি অফিসে প্রতিষ্ঠানের নিবন্ধন করতে কোন কোন তথ্য লাগবে?,lsg_organization_profile_registration,lsg_organization_profile_registration,0.7369,✓
+land.gov.bd প্রোফাইলে জাতীয় পরিচয়পত্রের তথ্য কীভাবে আপডেট করব?,lsg_profile_nid_update_procedure,lsg_profile_nid_update_procedure,0.7586,✓
+land.gov.bd অ্যাকাউন্টে NID তথ্য পরিবর্তন করার নিয়ম কী?,lsg_profile_nid_update_procedure,lsg_profile_nid_update_procedure,0.6659,✓
+"ভূমি সেবা পোর্টালে নিবন্ধিত প্রোফাইল থেকে কোনো সেবা নিতে পারছি না, জাতীয় পরিচয়পত্রের তথ্য আপডেট করতে বলছে, করণীয় কী?",lsg_profile_nid_update_procedure,lsg_profile_nid_update_procedure,0.6857,✓
+"ভূমি মন্ত্রণালয়ের অনলাইন সেবায় আমার রেজিস্টার্ড প্রোফাইল কাজ করছে না, এনআইডির তথ্য হালনাগাদ চাইছে, এখন কী করব?",lsg_registered_profile_update_times,lsg_profile_nid_update_procedure,0.7414,✗
+ভূমি মন্ত্রণালয়ের এলএসজি প্রোফাইলে এনআইডি আপডেট করতে কোন কোন তথ্য লাগবে আর ধাপে ধাপে কীভাবে করব?,lsg_profile_nid_update_procedure,lsg_profile_nid_update_procedure,0.7208,✓
+এলএসজি প্রোফাইলে আমার জাতীয় পরিচয়পত্র আপডেটের জন্য কোন নথি দরকার এবং প্রক্রিয়াটি কী?,lsg_profile_nid_update_procedure,lsg_profile_nid_update_procedure,0.7577,✓
+land.gov.bd এর প্রোফাইলে জাতীয় পরিচয়পত্র কীভাবে ভেরিফাই করব?,lsg_profile_nid_update_procedure,lsg_profile_nid_update_procedure,0.7600,✓
+land.gov.bd অ্যাকাউন্টে NID যাচাই করতে হলে কী করতে হবে?,lsg_profile_nid_update_procedure,lsg_profile_nid_update_procedure,0.6758,✓
+"আমি ভূমি মন্ত্রণালয়ের পোর্টালে প্রোফাইল রেজিস্ট্রেশন করেছি, এখন NID যাচাই করব কীভাবে?",lsg_citizen_profile_registration,lsg_profile_nid_update_procedure,0.6471,✗
+"ভূমি সেবা পোর্টালে প্রোফাইল তৈরি করেছি, জাতীয় পরিচয়পত্র ভেরিফিকেশন কোথা থেকে করব?",lsg_profile_nid_update_procedure,lsg_profile_nid_update_procedure,0.6929,✓
+ভূমি সেবা পোর্টালে জাতীয় পরিচয়পত্র দিয়ে কি প্রোফাইল ভেরিফাই করা যায়?,lsg_profile_nid_update_procedure,lsg_profile_nid_update_procedure,0.7173,✓
+ভূমি মন্ত্রণালয়ের অ্যাপে প্রোফাইল কি এনআইডি দিয়ে ভেরিফাই করা যাবে?,lsg_profile_nid_update_procedure,lsg_profile_nid_update_procedure,0.6192,✓
+"এলএসজি প্রোফাইলে কোন মোবাইল নম্বর আছে মনে নেই, করণীয় কী?",lsg_profile_number_recovery,lsg_profile_number_recovery,0.7063,✓
+"এলএসজি অ্যাকাউন্টের মোবাইল নম্বর জানি না, এখন কী করতে হবে?",lsg_profile_number_recovery,lsg_profile_number_recovery,0.6444,✓
+"নিবন্ধিত প্রোফাইলে এনআইডি ভেরিফাই করতে গেলে ‘এনআইডি ইতিমধ্যে বিদ্যমান রয়েছে’ দেখায়, এখন কী করব?",lsg_profile_number_recovery,lsg_profile_number_recovery,0.6525,✓
+"ভূমি সেবা পোর্টালে প্রোফাইলের জাতীয় পরিচয়পত্র যাচাই দিতে গিয়ে NID already exists দেখাচ্ছে, করণীয় কী?",lsg_profile_nid_update_procedure,lsg_profile_number_recovery,0.6880,✗
+"ভূমি সেবা পোর্টালে আমার প্রোফাইলে লগইন করে দেখি আগে থেকেই আছে, এখন কী করব?",lsg_profile_number_recovery,lsg_profile_number_recovery,0.6845,✓
+"ভূমি মন্ত্রণালয়ের পোর্টালে প্রোফাইলে ঢুকে দেখছি ইতিমধ্যে আছে, কী করা উচিত?",lsg_profile_number_recovery,lsg_profile_number_recovery,0.6547,✓
+"আমার জমির প্রোফাইল নম্বর জানি না, কী করা উচিত?",lsg_profile_number_recovery,lsg_profile_number_recovery,0.7130,✓
+"জমির প্রোফাইল নম্বর পাই না, কী করব?",lsg_profile_number_recovery,lsg_profile_number_recovery,0.6229,✓
+"ভূমি মন্ত্রণালয়ের চেক কাটার জন্য আগে যে প্রোফাইল করেছিলাম তার নম্বর এখন মনে নেই, কী করব?",lsg_profile_number_recovery,lsg_profile_number_recovery,0.7059,✓
+"ভূমি মন্ত্রণালয়ে চেক কাটতে পুরনো প্রোফাইলের নম্বর হারিয়ে ফেলেছি, আবার কীভাবে পাব?",lsg_profile_number_recovery,lsg_profile_number_recovery,0.7047,✓
+"ভূমি অফিসে আগে প্রোফাইল খুলেছিলাম, এখন প্রোফাইল নম্বরটা মনে নেই। কী করতে হবে?",lsg_profile_number_recovery,lsg_profile_number_recovery,0.6443,✓
+"ভূমি মন্ত্রণালয়ের সিস্টেমে করা প্রোফাইলের নম্বর হারিয়ে ফেলেছি, এখন কীভাবে উদ্ধার করব?",lsg_profile_number_recovery,lsg_profile_number_recovery,0.6404,✓
+ভূমি সেবা প্রোফাইলের মোবাইল নম্বর কীভাবে পরিবর্তন করব?,lsg_profile_phone_number_update,lsg_profile_phone_number_update,0.6475,✓
+ভূমি মন্ত্রণালয়ের পোর্টালে প্রোফাইলের মোবাইল নম্বর বদলাতে কী করতে হবে?,lsg_profile_phone_number_update,lsg_profile_phone_number_update,0.6484,✓
+land.gov.bd এ প্রোফাইলের নম্বর কীভাবে বদলাবো?,lsg_profile_phone_number_update,lsg_profile_phone_number_update,0.7159,✓
+land.gov.bd এর প্রোফাইলে মোবাইল নম্বর আপডেট করবো কীভাবে?,lsg_profile_phone_number_update,lsg_profile_phone_number_update,0.6941,✓
+"বাংলাদেশ ভূমি মন্ত্রণালয়ের প্রোফাইলের নম্বর হারিয়েছি, এখন কি নম্বর বদলানো যাবে?",lsg_profile_phone_number_update,lsg_profile_phone_number_update,0.6757,✓
+"ভূমি সেবা প্রোফাইলের পুরনো নম্বর আর নেই, এখন কি নতুন নম্বর আপডেট করা যাবে?",lsg_profile_phone_number_update,lsg_profile_phone_number_update,0.6285,✓
+"ভূমি মন্ত্রণালয়ের চেক কাটার জন্য আগে প্রোফাইল করেছিলাম, রেজিস্টার্ড নম্বরটা মনে নেই। নম্বরটা বদলাতে হলে কী করব?",lsg_profile_phone_number_update,lsg_profile_phone_number_update,0.6886,✓
+"ভূমি সেবায় চেক ইস্যুর প্রোফাইল আগে বানানো ছিল, এখন কোন নম্বর ছিল জানি না। নম্বর পরিবর্তনের উপায় কী?",lsg_profile_number_recovery,lsg_profile_phone_number_update,0.6775,✗
+"ভূমি অফিসে প্রোফাইল করেছিলাম, প্রোফাইল নম্বরটা মনে নেই। এখন কি নম্বরটা বদলানো যাবে?",lsg_profile_phone_number_update,lsg_profile_phone_number_update,0.6681,✓
+ভূমি সেবা অনলাইনে করা প্রোফাইলের নম্বর ভুলে গেছি। এই নম্বর কি এখন পরিবর্তন করা সম্ভব?,lsg_profile_phone_number_update,lsg_profile_phone_number_update,0.6738,✓
+ভূমি সেবা পোর্টালের নিবন্ধিত প্রোফাইলে পাসওয়ার্ড পরিবর্তন করব কীভাবে?,lsg_registered_profile_update_times,lsg_profile_password_recovery,0.6697,✗
+ভূমি মন্ত্রণালয়ের রেজিস্টার্ড প্রোফাইলে পাসওয়ার্ড কীভাবে বদলাবো?,lsg_citizen_profile_registration,lsg_profile_password_recovery,0.6602,✗
+"ভূমি সেবা পোর্টালের প্রোফাইলের পাসওয়ার্ড মনে নেই, এখন কী করব?",lsg_profile_number_recovery,lsg_profile_password_recovery,0.6594,✗
+"ভূমি মন্ত্রণালয়ের অনলাইন প্রোফাইলের পাসওয়ার্ড ভুলে গেছি, রিসেট করার নিয়ম কী?",lsg_profile_password_recovery,lsg_profile_password_recovery,0.7289,✓
+ভূমি মন্ত্রণালয়ের পোর্টালে প্রোফাইলের পাসওয়ার্ড কীভাবে রিসেট করব?,lsg_profile_password_recovery,lsg_profile_password_recovery,0.6674,✓
+ভূমিসেবা পোর্টালের প্রোফাইল পাসওয়ার্ড ভুলে গেলে কী করতে হবে?,lsg_profile_password_recovery,lsg_profile_password_recovery,0.6346,✓
+ভূমি মন্ত্রণালয়ের প্রোফাইলের পাসওয়ার্ড ভুলে গেলে রিসেট করা যাবে কি?,lsg_profile_password_recovery,lsg_profile_password_recovery,0.6932,✓
+ল্যান্ড পোর্টালের অ্যাকাউন্টের পাসওয়ার্ড ভুলে গেলে কি রিসেট করা যায়?,lsg_profile_password_recovery,lsg_profile_password_recovery,0.6340,✓
+ভূমি মন্ত্রণালয়ের চেক কাটা প্রোফাইলে লগইন করতে পারছি না?,lsg_profile_password_recovery,lsg_profile_password_recovery,0.7270,✓
+ভূমি মন্ত্রণালয়ের চেক ইস্যু প্রোফাইলে সাইন ইন হচ্ছে না?,lsg_profile_password_recovery,lsg_profile_password_recovery,0.6862,✓
+"ভূমি সেবা পোর্টালের আগের পাসওয়ার্ডটা মনে নেই, এখন কিভাবে পুনরুদ্ধার করব?",lsg_profile_password_recovery,lsg_profile_password_recovery,0.6487,✓
+"ভূমি মন্ত্রণালয়ের ওয়েবসাইটের পাসওয়ার্ডটা ভুলে গেছি, এখন রিসেট করার উপায় কী?",lsg_profile_password_recovery,lsg_profile_password_recovery,0.6775,✓
+"জাতীয় পরিচয়পত্রে নাম ঠিক করেছি, এখন কি ভূমি মন্ত্রণালয়ের পোর্টালের নিবন্ধিত প্রোফাইল আপডেট করা যাবে?",lsg_info_update_on_nid_name_update,lsg_info_update_on_nid_name_update,0.7549,✓
+"এনআইডিতে নামের বানান সংশোধন করেছি, ভূমি সেবার অ্যাকাউন্টে এখন কি নাম হালনাগাদ করতে পারি?",lsg_info_update_on_nid_name_update,lsg_info_update_on_nid_name_update,0.6655,✓
+ভূমি সেবা প্রোফাইল থেকে আমার নাম সংশোধন হবে কি?,lsg_info_update_on_nid_name_update,lsg_info_update_on_nid_name_update,0.6212,✓
+ভূমি মন্ত্রণালয়ের পোর্টালের নিবন্ধিত প্রোফাইল থেকে আমার নাম কি ঠিক করা যাবে?,lsg_organization_profile_registration,lsg_info_update_on_nid_name_update,0.6530,✗
+ভূমি সেবা পোর্টালের নিবন্ধিত প্রোফাইলে একবার এনআইডি আপডেট করেছি। আবার কি আপডেট করা যাবে?,lsg_registered_profile_update_times,lsg_registered_profile_update_times,0.7162,✓
+ভূমি মন্ত্রণালয়ের অনলাইন প্রোফাইলে আগে একবার জাতীয় পরিচয়পত্রের তথ্য বদলেছি। দ্বিতীয়বার কি বদলানোর সুযোগ আছে?,lsg_info_update_on_nid_name_update,lsg_registered_profile_update_times,0.6754,✗
+আমি কতবার জমির খতিয়ান হালনাগাদ করতে পারবো?,lsg_registered_profile_update_times,lsg_registered_profile_update_times,0.7363,✓
+আমি কতবার অনলাইনে নামজারির তথ্য আপডেট করতে পারি?,lsg_registered_profile_update_times,lsg_registered_profile_update_times,0.6121,✓
+অনলাইন নামজারি করতে গিয়ে একটা তথ্য দিইনি। আমি কি আবার হালনাগাদ করতে পারব?,mutation_online_application_availability,lsg_registered_profile_update_times,0.7078,✗
+ভূমি উন্নয়ন কর প্রোফাইল হালনাগাদ করার সময় একটি তথ্য বাদ গেছে। এখন কি পুনরায় আপডেট করা যাবে?,lsg_registered_profile_update_times,lsg_registered_profile_update_times,0.6089,✓
+একবার ভূমি উন্নয়ন কর প্রোফাইল হালনাগাদ করেছি। পরের আপডেট কবে করতে পারবো?,lsg_registered_profile_update_times,lsg_registered_profile_update_times,0.6605,✓
+একবার নামজারি রেকর্ড হালনাগাদ করেছি। আবার কবে আপডেট করা যাবে?,lsg_registered_profile_update_times,lsg_registered_profile_update_times,0.6490,✓
+নামজারি করতে অফিসে কত টাকা জমা দিতে হয়?,mutation_office_visit_requirement_after_online,mutation_fee,0.6380,✗
+নামজারি মিউটেশন করতে মোট কত টাকা লাগে?,mutation_fee,mutation_fee,0.7067,✓
+ভূমি মন্ত্রণালয় অনুযায়ী মিউটেশন ফি কত?,mutation_fee,mutation_fee,0.6649,✓
+খতিয়ান নামজারি করতে কত টাকা লাগে?,khatian_certified_copy_fee,mutation_fee,0.6112,✗
+ইমিউটেশন ফি কত টাকা দেয়ার কথা?,mutation_fee,mutation_fee,0.6574,✓
+ই মিউটেশন করতে ন্যূনতম কত টাকা দরকার?,mutation_fee,mutation_fee,0.6713,✓
+জমাভাগ করতে সরকার নির্ধারিত মোট ফি কত?,mutation_fee,mutation_fee,0.6181,✓
+জমি ভাগ করতে পুরোটা মিলিয়ে কত টাকা ধরতে হবে?,mutation_fee,mutation_fee,0.6290,✓
+নামজারি খারিজের চার্জ কত দিতে হয়?,mutation_fee,mutation_fee,0.6865,✓
+খারিজের টাকা কত পরিশোধ করতে হবে?,mutation_fee,mutation_fee,0.6465,✓
+সরকারি নিয়মে নামজারি খারিজের খরচ কত?,mutation_fee,mutation_fee,0.6535,✓
+ভূমি মন্ত্রণালয়ের নিয়মে খারিজ করতে কত টাকা লাগে?,mutation_fee,mutation_fee,0.6508,✓
+ভূমি মন্ত্রণালয়ের জমা একত্রীকরণে সরকারি ফি কত?,mutation_fee,mutation_fee,0.6922,✓
+জমা একত্রিকরণ সম্পন্ন করতে মোট খরচ কত?,mutation_fee,mutation_fee,0.6309,✓
+নাম কর্তন শেষ করতে মোট কত টাকা লাগবে?,mutation_fee,mutation_fee,0.6969,✓
+নাম কর্তনের সব খরচ মিলিয়ে কত দিতে হবে?,mutation_fee,mutation_fee,0.7272,✓
+বর্তমান নামজারি ফি কত টাকা?,mutation_fee,mutation_fee,0.6564,✓
+ফি তালিকা অনুযায়ী নামজারির সরকারি ফি কত?,mutation_fee,mutation_fee,0.6538,✓
+অনলাইনে নামজারির ফি ঠিক কত?,mutation_fee_payment_online,mutation_fee,0.6860,✗
+নামজারি অনলাইনে করতে ফি কত পড়ে?,mutation_online_application_availability,mutation_fee,0.7012,✗
+নামজারি করতে কী কী কাগজ লাগবে বলবেন?,mutation_documents_submission_in_land_ministry,mutation_documents,0.7044,✗
+জমির নামজারির জন্য কোন কোন ডকুমেন্ট লাগে?,mutation_documents,mutation_documents,0.6880,✓
+মিউটেশন করতে প্রয়োজনীয় কাগজপত্রগুলো কী কী?,mutation_documents,mutation_documents,0.7118,✓
+জমির মিউটেশন করতে কী কী ডকুমেন্ট লাগবে?,mutation_documents,mutation_documents,0.7092,✓
+নামজারি করতে কোন কোন কাগজ চায়?,mutation_documents_submission_in_land_ministry,mutation_documents_submission_in_land_ministry,0.6982,✓
+ভূমি অফিসে খারিজ করতে কী কী কাগজ দরকার?,mutation_documents,mutation_documents_submission_in_land_ministry,0.7256,✗
+জমা খারিজের প্রয়োজনীয় কাগজপত্র কী কী?,mutation_documents,mutation_documents,0.6614,✓
+জমা খারিজ করতে কী কী নথিপত্র দরকার?,mutation_documents,mutation_documents,0.6789,✓
+জমা একত্রীকরণের আবেদনে কোন কোন কাগজ সংযুক্ত করতে হবে?,mutation_documents,mutation_documents,0.6789,✓
+উপজেলা ভূমি অফিসে জমা একত্রীকরণ করতে কী কী কাগজপত্র লাগবে?,mutation_documents,mutation_documents,0.6868,✓
+মিউটেশন করার জন্য কোন কোন কাগজ জমা দিতে হবে?,mutation_documents,mutation_documents,0.7006,✓
+ইমিউটেশন করতে কোন কোন কাগজ লাগে?,mutation_documents,mutation_documents,0.6467,✓
+নামজারি হবার সময়সীমা কতদিন?,mutation_processing_time,mutation_processing_time,0.7057,✓
+ভূমি মন্ত্রণালয়ের নামজারি করতে কতদিন লাগে?,mutation_processing_time,mutation_processing_time,0.7211,✓
+নামজারি করতে আনুমানিক কতদিন সময় ধরতে হবে?,mutation_processing_time,mutation_processing_time,0.7391,✓
+নামজারি শেষ হতে সাধারণত কত কর্মদিবস লাগে?,mutation_processing_time,mutation_processing_time,0.6918,✓
+মিউটেশন রেকর্ড আপডেট হতে কতদিন অপেক্ষা করতে হয়?,mutation_processing_time,mutation_processing_time,0.6153,✓
+ভূমি মন্ত্রণালয়ের মিউটেশন সেবা পেতে কত কর্মদিবস লাগে?,mutation_processing_time,mutation_processing_time,0.6462,✓
+খারিজ প্রক্রিয়া শেষ হতে কতটা সময় ধরতে হবে?,mutation_processing_time,mutation_processing_time,0.7085,✓
+জমির খতিয়ান খারিজ করতে মোট কত দিন লাগে?,mutation_processing_time,mutation_processing_time,0.6758,✓
+খারিজের কাজ শেষ হতে কত সময় লাগে?,mutation_processing_time,mutation_processing_time,0.7605,✓
+ইমিউটেশন সম্পন্ন হতে সাধারণত কতদিন সময় লাগে?,mutation_processing_time,mutation_processing_time,0.6772,✓
+জমাভাগের কাজ শেষ করতে কত কর্মদিবস ধরতে হয়?,mutation_processing_time,mutation_processing_time,0.6891,✓
+ভূমি মন্ত্রণালয়ের জমাভাগে আনুমানিক কত কর্মদিবস লাগে?,mutation_processing_time,mutation_processing_time,0.6948,✓
+অনলাইনে জমা একত্রীকরণ করলে কত দিন লাগে?,mutation_processing_time,mutation_processing_time,0.7086,✓
+জমা একত্রীকরণ কাজটা করতে কত দিন ধরতে হবে?,mutation_processing_time,mutation_processing_time,0.6712,✓
+ভূমি অফিসে নাম কর্তনের টাইমলাইনটা কয় কর্মদিবস?,mutation_processing_time,mutation_processing_time,0.7001,✓
+খতিয়ান থেকে নাম কর্তন করতে কত কর্মদিবস সময় লাগে?,mutation_processing_time,mutation_processing_time,0.6477,✓
+জমা খারিজ ফাইনাল হতে কতদিন সময় লাগে?,mutation_processing_time,mutation_processing_time,0.6570,✓
+জমা খারিজের ফলাফল পেতে কতদিন অপেক্ষা করতে হবে?,mutation_processing_time,mutation_processing_time,0.6371,✓
+খারিজ সেবার আনুমানিক সময় কত কর্মদিবস?,mutation_processing_time,mutation_processing_time,0.6746,✓
+আবেদন থেকে খারিজ ফাইনাল হতে কতদিন লাগে?,mutation_processing_time,mutation_processing_time,0.6676,✓
+ডিজিটালি নামজারি করা যাবে কি?,mutation_khatian_and_dcr_online,mutation_online_application_availability,0.6540,✗
+ভূমি সেবার অনলাইন মাধ্যমে নামজারি করা সম্ভব কি?,mutation_online_application_availability,mutation_online_application_availability,0.6676,✓
+অফিসে না গিয়ে ইন্টারনেটে খারিজ করা যাবে?,mutation_online_application_availability,mutation_online_application_availability,0.6294,✓
+মোবাইল থেকে অনলাইনে খারিজ করা সম্ভব?,mutation_online_application_availability,mutation_online_application_availability,0.6362,✓
+ঘরে বসে কি অনলাইনে মিউটেশন আবেদন করতে পারব?,mutation_online_application_availability,mutation_online_application_availability,0.7110,✓
+মোবাইল দিয়ে কি অনলাইনে নামজারি করা যাবে?,mutation_online_application_availability,mutation_online_application_availability,0.6601,✓
+ভূমি মন্ত্রণালয়ের ই সেবায় মিউটেশন করা যায় কি?,mutation_online_application_availability,mutation_online_application_availability,0.6741,✓
+অনলাইনে মিউটেশন করতে পারব?,mutation_online_application_availability,mutation_online_application_availability,0.7007,✓
+অনলাইন নামজারির মাধ্যমে খারিজ করা যায় কি?,mutation_online_application_availability,mutation_online_application_availability,0.6733,✓
+মোবাইল থেকে অনলাইনে খারিজ করা যাবে?,mutation_online_application_availability,mutation_online_application_availability,0.6356,✓
+নামজারি কি এখন অনলাইনে করা যায়?,mutation_online_application_availability,mutation_online_application_availability,0.7190,✓
+জমা খারিজের কাজটা কি অনলাইনে হয়?,mutation_online_application_availability,mutation_online_application_availability,0.6608,✓
+জমাভাগে অনলাইনে আবেদন নেওয়া হয় কি?,mutation_online_hearing_availability,mutation_online_application_availability,0.6979,✗
+মোবাইল থেকে জমা ভাগের আবেদন অনলাইনে করা যাবে কি?,mutation_online_application_availability,mutation_online_application_availability,0.6091,✓
+নাম কর্তনের কাজটা কি অনলাইনে হয়?,mutation_online_application_availability,mutation_online_application_availability,0.6744,✓
+অনলাইনে কি নাম কাটার আবেদন দেওয়া যায়?,mutation_multiple_applications_selection_procedure,mutation_online_application_availability,0.6696,✗
+খারিজের আবেদন কি এখন অনলাইনে দেওয়া যায়?,mutation_online_application_availability,mutation_online_application_availability,0.7308,✓
+ভূমি মন্ত্রণালয়ের ওয়েবসাইটে কি জমির খারিজের আবেদন করা যাবে?,mutation_online_application_availability,mutation_online_application_availability,0.7471,✓
+অনলাইনে জমার ভাগ করার ব্যবস্থা আছে কি?,mutation_online_hearing_availability,mutation_online_application_availability,0.6110,✗
+ভূমি সেবা পোর্টালে জমাভাগের আবেদন করা যায় কি?,mutation_online_application_availability,mutation_online_application_availability,0.6482,✓
+আমি কি নিজে অনলাইনে জমা একত্রীকরণ করতে পারব?,mutation_online_application_availability,mutation_online_application_availability,0.7124,✓
+অনলাইনে জমা একত্রীকরণের আবেদন দেওয়া যাবে কি?,mutation_online_application_availability,mutation_online_application_availability,0.7180,✓
+ভূমি মন্ত্রণালয়ের খারিজ কি এখন অনলাইনে হয়?,mutation_khatian_and_dcr_online,mutation_online_application_availability,0.6993,✗
+এখন অনলাইনে খারিজ করা যাবে নাকি?,mutation_online_application_availability,mutation_online_application_availability,0.7398,✓
+এখন কি ডিজিটালি মিউটেশন করা যাবে?,mutation_online_application_availability,mutation_online_application_availability,0.6076,✓
+এখন কি ভূমি সেবায় মিউটেশন অনলাইনে করা যায়?,mutation_online_application_availability,mutation_online_application_availability,0.7433,✓
+উত্তরাধিকার অনুযায়ী নামজারির জন্য কোন কোন দলিল লাগবে?,mutation_heir_documents_requirement,mutation_heir_documents_requirement,0.6799,✓
+ওয়ারিশি নামজারি আবেদনে কী কী কাগজ দিতে হবে?,mutation_heir_documents_requirement,mutation_heir_documents_requirement,0.7107,✓
+উত্তরাধিকার ভিত্তিতে জমির নামজারি করতে কোন কাগজ লাগবে?,mutation_heir_documents_requirement,mutation_heir_documents_requirement,0.7075,✓
+ওয়ারিশ হিসেবে নামজারি করতে প্রয়োজনীয় কাগজপত্র কী কী?,mutation_heir_documents_requirement,mutation_heir_documents_requirement,0.7123,✓
+বংশগত জমির নামজারি করতে কী কী কাগজ জমা দিতে হবে?,mutation_heir_documents_requirement,mutation_heir_documents_requirement,0.6590,✓
+পরিবার থেকে পাওয়া জমির নামজারি করতে দরকারি কাগজগুলো কী?,mutation_heir_documents_requirement,mutation_heir_documents_requirement,0.6721,✓
+বাবা মারা যাওয়ার পর তার জমির নামজারি আমার নামে করতে কোন কোন কাগজ দরকার?,mutation_heir_documents_requirement,mutation_heir_documents_requirement,0.7601,✓
+"বাবার মৃত্যু হয়েছে, তার সম্পত্তি আমার নামে নামজারি করতে কী কী ডকুমেন্ট লাগবে?",mutation_heir_documents_requirement,mutation_heir_documents_requirement,0.7596,✓
+মায়ের সম্পত্তি আমার নামে করতে নামজারি করতে কী কী পেপারস লাগবে?,mutation_heir_documents_requirement,mutation_heir_documents_requirement,0.7198,✓
+মায়ের মৃত্যু পরবর্তী জমির নামজারি আমার নামে করতে কোন কোন কাগজপত্র চাই?,mutation_heir_documents_requirement,mutation_heir_documents_requirement,0.7430,✓
+অনলাইনে কি ভূমি সেবা থেকে মিউটেশন খতিয়ান ও ডিসিআর পাওয়া যায়?,mutation_khatian_and_dcr_online,mutation_khatian_and_dcr_online,0.7120,✓
+নামজারি খতিয়ান আর ডিসিআর কি ভূমি মন্ত্রণালয়ের অনলাইন প্ল্যাটফর্মে পাওয়া যাবে?,mutation_khatian_and_dcr_online,mutation_khatian_and_dcr_online,0.6827,✓
+ভূমি সেবার অনলাইন পোর্টাল থেকে খারিজ খতিয়ান পাওয়া যাবে?,mutation_khatian_and_dcr_online,mutation_khatian_and_dcr_online,0.6495,✓
+অনলাইনে মিউটেশন খতিয়ানের কপি নেওয়া যাবে কি?,mutation_khatian_and_dcr_online,mutation_khatian_and_dcr_online,0.6895,✓
+অনলাইনে নামজারি খতিয়ান ও ডি সি আরের প্রিন্ট কপি পাওয়া যাবে কি?,mutation_khatian_and_dcr_online,mutation_khatian_and_dcr_online,0.7225,✓
+ভূমি অফিসের অনলাইন সেবায় কি নামজারি খতিয়ান ও ডি সি আর পাওয়া যায়?,mutation_online_application_availability,mutation_khatian_and_dcr_online,0.6411,✗
+ভূমিসেবা পোর্টালে নাম কর্তনের খতিয়ান কি চেক করা যায়?,ldt_definition,mutation_khatian_and_dcr_online,0.5858,✗
+অনলাইনে নাম কর্তনের খতিয়ান কিভাবে পাবো?,mutation_online_application_availability,mutation_khatian_and_dcr_online,0.7032,✗
+অনলাইনে নামজারি খতিয়ান কি সরাসরি ডাউনলোড দেওয়া হয়?,mutation_khatian_and_dcr_online,mutation_khatian_and_dcr_online,0.7437,✓
+ঘরে বসে কি নামজারি খতিয়ান অনলাইনে ডাউনলোড করা যায়?,mutation_online_application_availability,mutation_khatian_and_dcr_online,0.6777,✗
+"খতিয়ান কপি প্রিন্ট কি ডিজিটালভাবে করা যায়, নাকি ভূমি অফিসে যাওয়া লাগবে?",mutation_khatian_and_dcr_online,mutation_khatian_and_dcr_online,0.7028,✓
+খতিয়ান প্রিন্ট করতে কি যে কোনো ভূমি অফিসে যেতে হয়?,mutation_khatian_and_dcr_online,mutation_khatian_and_dcr_online,0.7493,✓
+ভূমি সেবা পোর্টালে কি নামজারির সব ফি অনলাইনে দেওয়া যায়?,mutation_fee_payment_online,mutation_fee_payment_online,0.6184,✓
+ঘরে বসে কি নামজারির সব ফি অনলাইনে দেওয়া যায়?,mutation_online_application_availability,mutation_fee_payment_online,0.6485,✗
+ট্রেজারি চালান অনলাইনে দিয়ে কি নামজারির সব ফি জমা দেয়া যাবে?,mutation_fee_payment_online,mutation_fee_payment_online,0.6195,✓
+ভূমি মন্ত্রণালয়ের নামজারির ফি কি পুরোটা ডিজিটালভাবে পরিশোধ করা যায়?,mutation_fee_payment_online,mutation_fee_payment_online,0.6848,✓
+অনলাইনের মাধ্যমে কি মিউটেশন ফি এখন জমা দেওয়া যাবে?,mutation_online_application_availability,mutation_fee_payment_online,0.6546,✗
+অনলাইনে কি মিউটেশন ফি এই মুহূর্তে পরিশোধ করা সম্ভব?,mutation_fee_payment_online,mutation_fee_payment_online,0.7304,✓
+নামজারির টাকা কি এখন শুধুই অনলাইনে নেওয়া হয়?,mutation_fee_payment_online,mutation_fee_payment_online,0.6539,✓
+মোবাইল থেকে কি নামজারির সব পেমেন্ট অনলাইনে সম্পূর্ণ করা যাবে?,mutation_online_application_availability,mutation_fee_payment_online,0.5726,✗
+একসাথে কি জমাভাগের সব ফি অনলাইনে জমা দিতে পারব?,mutation_fee_payment_online,mutation_fee_payment_online,0.6421,✓
+জমাভাগের পেমেন্টগুলো কি সম্পূর্ণ অনলাইনে করা যাবে?,mutation_fee_payment_online,mutation_fee_payment_online,0.5595,✓
+নাম কর্তনের ফি কি ঘরে বসে অনলাইনে পেমেন্ট করা যাবে?,mutation_fee_payment_online,mutation_fee_payment_online,0.6940,✓
+নাম কর্তন ফি কি ব্যাংকে না গিয়ে অনলাইনে পরিশোধ করা যায়?,mutation_fee_payment_online,mutation_fee_payment_online,0.7259,✓
+ব্যাংকে না গিয়ে বাড়ি থেকে কি খারিজ ফি বিকাশ বা নগদে দেওয়া যাবে?,mutation_fee_payment_online,mutation_fee_payment_online,0.6958,✓
+ব্যাংকে না গিয়ে ঘরে বসে কি মিউটেশনের ফি অনলাইন পেমেন্ট করা সম্ভব?,mutation_fee_payment_online,mutation_fee_payment_online,0.7138,✓
+নামজারি আবেদন সম্পন্নের পর কি স্ক্যান কপি যথেষ্ট নাকি অফিসে কাগজ জমা দিতে হবে?,mutation_documents_submission_in_land_ministry,mutation_documents_submission_in_land_ministry,0.7209,✓
+নামজারি সাবমিট করার পর কি উপজেলা ভূমি অফিসে কোনো মূলকপি জমা দেওয়া লাগবে নাকি?,mutation_documents_submission_in_land_ministry,mutation_documents_submission_in_land_ministry,0.7257,✓
+মিউটেশন আবেদনের পর কি চালানের কপি ভূমি অফিসে দিতে হয়?,mutation_documents_submission_in_land_ministry,mutation_documents_submission_in_land_ministry,0.7237,✓
+অনলাইন নামজারি করার পর কি আবেদন কপিটা ভূমি অফিসে জমা দেওয়া লাগবে?,mutation_documents_submission_in_land_ministry,mutation_documents_submission_in_land_ministry,0.7519,✓
+জমা খারিজের আবেদন দেওয়ার পরে কি আবার নথি নিয়ে অফিসে যেতে হবে?,mutation_documents_submission_in_land_ministry,mutation_documents_submission_in_land_ministry,0.7003,✓
+জমা খারিজ আবেদন করার পর কি কাগজপত্র পুনরায় জমা দেওয়া বাধ্যতামূলক?,mutation_documents_submission_in_land_ministry,mutation_documents_submission_in_land_ministry,0.6807,✓
+জমা ভাগ খারিজ আবেদন করার পর উপজেলা ভূমি অফিসে কোন কপি নিয়ে যেতে হবে?,mutation_documents_submission_in_land_ministry,mutation_documents_submission_in_land_ministry,0.7119,✓
+জমা ভাগ খারিজের আবেদনের পর এসি ল্যান্ড অফিসে কোন কপিটি জমা দেব?,mutation_documents_submission_in_land_ministry,mutation_documents_submission_in_land_ministry,0.6872,✓
+জমা একত্রীকরণ মিউটেশন আবেদন পরবর্তী সময়ে ভূমি অফিসে কোন কপি লাগবে?,mutation_documents_submission_in_land_ministry,mutation_documents_submission_in_land_ministry,0.7183,✓
+জমা একত্রীকরণ মিউটেশন আবেদন করার পর ভূমি অফিসে কোন স্বীকৃতি স্লিপের কপি দিতে হবে?,mutation_documents_submission_in_land_ministry,mutation_documents_submission_in_land_ministry,0.7193,✓
+খারিজ মিউটেশন অনলাইনে করার পর কি আবেদনপত্রের কপি আলাদা করে ভূমি অফিসে দিতে হবে?,mutation_office_visit_requirement_after_online,mutation_documents_submission_in_land_ministry,0.6954,✗
+নামজারি অনলাইনে করলে পরে কি কাগজের কপি ভূমি অফিসে জমা দিতে হবে?,mutation_documents_submission_in_land_ministry,mutation_documents_submission_in_land_ministry,0.6872,✓
+"নামজারি আবেদন করেছি, পরবর্তী ধাপে কি কাগজ অফিসে জমা দেওয়া বাধ্যতামূলক?",mutation_office_visit_requirement_after_online,mutation_documents_submission_in_land_ministry,0.7206,✗
+"ইমিউটেশন সাবমিট করেছি, এরপর কি কাগজপত্র এসি ল্যান্ড অফিসে দিতে হবে?",mutation_documents_submission_in_land_ministry,mutation_documents_submission_in_land_ministry,0.6514,✓
+নাম কর্তন আবেদন সাবমিট করার পর কি আবার হাতে কাগজপত্র জমা দিতে হবে ভূমি অফিসে?,mutation_documents_submission_in_land_ministry,mutation_documents_submission_in_land_ministry,0.7307,✓
+নাম কর্তন আবেদন করার পরে কি ভূমি মন্ত্রণালয়ের অধীন কোনো অফিসে অতিরিক্ত কাগজপত্র দিতে হবে?,mutation_documents_submission_in_land_ministry,mutation_documents_submission_in_land_ministry,0.7711,✓
+"মিউটেশন আবেদন করেছি, এখন কি ভূমি অফিসে কোনো কাগজ জমা দিতে হবে?",mutation_documents_submission_in_land_ministry,mutation_documents_submission_in_land_ministry,0.7963,✓
+"নামজারি দিয়েছি, এই ধাপে কি উপজেলা ভূমি অফিসে নথি জমা দেওয়া লাগবে?",mutation_documents_submission_in_land_ministry,mutation_documents_submission_in_land_ministry,0.6945,✓
+অনলাইন মিউটেশন আবেদনের পর কি শারীরিকভাবে কোনো কাগজ অফিসে জমা দিতে হবে?,mutation_office_visit_requirement_after_online,mutation_documents_submission_in_land_ministry,0.7534,✗
+অনলাইনে নামজারি করলাম এখন কি অফিসে কোনো কাগজ দিতে হবে নাকি?,mutation_office_visit_requirement_after_online,mutation_documents_submission_in_land_ministry,0.7427,✗
+অনলাইন আবেদন করার পর নামজারির জন্য কি আলাদা করে ভূমি অফিসে কাগজপত্র জমা দিতে হয়?,mutation_documents_submission_in_land_ministry,mutation_documents_submission_in_land_ministry,0.7363,✓
+অনলাইনে নামজারি হলে কি পরে ভূমি অফিসে কাগজপত্র নিয়ে যেতে হবে?,mutation_documents_submission_in_land_ministry,mutation_documents_submission_in_land_ministry,0.7459,✓
+আবেদন অনলাইনে শেষ করেছি এরপর কি অ্যাপয়েন্টমেন্ট পেলে অফিসে যেতে হবে?,mutation_online_hearing_availability,mutation_office_visit_requirement_after_online,0.6648,✗
+নামজারি অনলাইনে করেছি সবকিছু কি অনলাইনেই হবে নাকি অফিসে যেতে হবে?,mutation_online_application_availability,mutation_office_visit_requirement_after_online,0.6956,✗
+অনলাইনে নামজারির রিসিপ্ট থাকলে কি আর অফিসে যেতে হবে না?,mutation_office_visit_requirement_after_online,mutation_office_visit_requirement_after_online,0.6463,✓
+অনলাইন নামজারি করার পর কি ডাকা হলে তবেই অফিসে যেতে হবে?,mutation_office_visit_requirement_after_online,mutation_office_visit_requirement_after_online,0.7404,✓
+অনলাইন আবেদন দেওয়ার পর কি আর ভূমি অফিসে যাওয়ার দরকার আছে?,mutation_office_visit_requirement_after_online,mutation_office_visit_requirement_after_online,0.7382,✓
+নামজারি অনলাইনে সাবমিটের পরে কি ভেরিফিকেশনের জন্য ল্যান্ড অফিসে যেতে হয়?,mutation_documents_submission_in_land_ministry,mutation_office_visit_requirement_after_online,0.6882,✗
+"অনলাইন মিউটেশন করে ফেলেছি, এখন কি কোনো কাগজপত্র অফলাইনে জমা দিতে হবে এসি ল্যান্ড অফিসে?",mutation_documents_submission_in_land_ministry,mutation_office_visit_requirement_after_online,0.6921,✗
+"অনলাইনে জমা খারিজের ফরম পূরণ করেছি, কি কোনো কাগজপত্র অফিসে দিয়ে আসতে হবে?",mutation_online_hearing_availability,mutation_office_visit_requirement_after_online,0.6827,✗
+"অনলাইনে মিউটেশন রিকোয়েস্ট দিয়েছি, এখন কি ইউনিয়ন ভূমি অফিসে কাগজপত্র জমা দিতে হবে?",mutation_documents_submission_in_land_ministry,mutation_office_visit_requirement_after_online,0.7096,✗
+অনলাইনে মিউটেশন আবেদন করার পর কি ইউনিয়ন ভূমি অফিসে গিয়ে কোনো কপি দিতে হবে?,mutation_documents_submission_in_land_ministry,mutation_office_visit_requirement_after_online,0.7489,✗
+"অনলাইনে জমাভাগের আবেদন করেছি, কি আমাকে অফিসে গিয়ে কোনো কাগজ জমা দিতে হবে?",mutation_online_hearing_availability,mutation_office_visit_requirement_after_online,0.7567,✗
+অনলাইন সেবায় জমাভাগের আবেদন দেওয়ার পর কি ভূমি অফিসে অতিরিক্ত নথি জমা দিতে হয়?,mutation_office_visit_requirement_after_online,mutation_office_visit_requirement_after_online,0.6713,✓
+অনলাইনে আবেদন করার পর জমা একত্রীকরণের কাগজপত্র কি ভূমি অফিসে জমা দিতে হবে?,mutation_office_visit_requirement_after_online,mutation_office_visit_requirement_after_online,0.7375,✓
+অনলাইনে জমা একত্রীকরণ দিলে কি আর ভূমি অফিসে গিয়ে বলতে হবে?,mutation_office_visit_requirement_after_online,mutation_office_visit_requirement_after_online,0.7002,✓
+"নাম কর্তন কাল আবেদন করেছি, প্রতিনিধি পাঠালেই হবে নাকি আমাকে নিজে যেতে হবে?",mutation_office_visit_requirement_after_online,mutation_office_visit_requirement_after_online,0.7058,✓
+"আমি গতকাল খতিয়ান থেকে নাম কর্তনের আবেদন করেছি, এ ক্ষেত্রে কি সরাসরি ভূমি অফিসে যাওয়া বাধ্যতামূলক?",mutation_office_visit_requirement_after_online,mutation_office_visit_requirement_after_online,0.7801,✓
+নামজারি করার জন্য আবেদন করার পর কি আবার কাগজপত্র নিয়ে সরাসরি ভূমি অফিসে যেতে হবে নাকি?,mutation_documents_submission_in_land_ministry,mutation_office_visit_requirement_after_online,0.7559,✗
+মিউটেশন আবেদন দেওয়ার পর কি আরেকবার সব কাগজ নিয়ে ভূমি অফিসে দেখা করতে হয়?,mutation_office_visit_requirement_after_online,mutation_office_visit_requirement_after_online,0.7614,✓
+অনলাইন মিউটেশন করার পর কি ইউনিয়ন ভূমি অফিসে নায়েবকে কাগজ জমা দিতে হয়?,mutation_office_visit_requirement_after_online,mutation_office_visit_requirement_after_online,0.6744,✓
+অনলাইনে নামজারি সাবমিট করলে কি নায়েবের কাছে কপি জমা দিতে হবে?,mutation_documents_submission_in_land_ministry,mutation_office_visit_requirement_after_online,0.6567,✗
+"নামজারি করেছি, কাগজগুলো কি তহসিলদারের কাছে নিয়ে যাওয়া দরকার?",mutation_documents_submission_in_land_ministry,mutation_office_visit_requirement_after_online,0.6818,✗
+"নামজারি আবেদন করেছি, এখন কি তহসিলদারের ফোন বা এসএমএসের জন্য অপেক্ষা করব, নাকি নিজে কাগজপত্র নিয়ে যাব?",mutation_office_visit_requirement_after_online,mutation_office_visit_requirement_after_online,0.7064,✓
+"ভূমি সেবায় অনলাইন আবেদন দিয়েছি, শুনানি কি অনলাইনে নেওয়া হয়?",mutation_online_hearing_availability,mutation_online_hearing_availability,0.7055,✓
+"আমি অনলাইনে আবেদন করেছি, এখন কি ভিডিও শুনানিতে অংশ নিতে পারব?",mutation_online_hearing_availability,mutation_online_hearing_availability,0.7445,✓
+অনলাইনে নামজারি শুনানিতে এখন কি অংশ নেওয়া যায়?,mutation_online_hearing_availability,mutation_online_hearing_availability,0.7063,✓
+নামজারি শুনানি অনলাইনে এখন করা যায় তো?,mutation_online_hearing_availability,mutation_online_hearing_availability,0.6999,✓
+অনলাইনে খারিজের শুনানি করার অপশন আছে কি?,mutation_online_hearing_availability,mutation_online_hearing_availability,0.7146,✓
+খারিজের শুনানি কি অনলাইনে ভিডিও কলে হয়?,mutation_online_hearing_availability,mutation_online_hearing_availability,0.6569,✓
+"অনলাইন নামজারি আবেদনের শুনানি কি বাসা থেকে অনলাইনে দেওয়া সম্ভব, কারণ আমি অফিস থেকে অনেক দূরে?",mutation_online_hearing_availability,mutation_online_hearing_availability,0.7262,✓
+"অনলাইনে নামজারি করেছি, দেশের বাইরে থাকায় কি অনলাইনে শুনানিতে অংশ নিতে পারব?",mutation_online_hearing_availability,mutation_online_hearing_availability,0.7216,✓
+"মিউটেশন আবেদন আছে, অফিসে যেতে পারছি না অনলাইনে শুনানির সুযোগ কি আছে?",mutation_online_hearing_availability,mutation_online_hearing_availability,0.7283,✓
+"নামজারি করছি, ভূমি অফিসে যাওয়া ঝামেলা অনলাইনে শুনানি করতে পারব কি?",mutation_online_hearing_availability,mutation_online_hearing_availability,0.7226,✓
+অনলাইনে জমাভাগের আবেদন করেছি। এখন কি ভূমি সেবা পোর্টালে অনলাইন শুনানিতে অংশ নিতে পারব?,mutation_online_hearing_availability,mutation_online_hearing_availability,0.7468,✓
+আমি জমা ভাগের আবেদন অনলাইনে করেছি। এখন কি অনলাইনে শুনানিতে ঢোকা যাবে?,mutation_online_hearing_availability,mutation_online_hearing_availability,0.7534,✓
+জমাভাগের কেস কি এখন অনলাইনে শুনানি হয়?,mutation_online_hearing_availability,mutation_online_hearing_availability,0.6778,✓
+ভূমি অফিসে জমা ভাগের অনলাইন শুনানি কি চলছে?,mutation_office_visit_requirement_after_online,mutation_online_hearing_availability,0.6324,✗
+জমা একত্রিকরণ নিয়ে অনলাইন হিয়ারিং করা কি সম্ভব?,mutation_online_hearing_availability,mutation_online_hearing_availability,0.6891,✓
+জমা একত্রীকরণের শুনানিতে অনলাইনে অংশ নেওয়া কি যাবে?,mutation_online_hearing_availability,mutation_online_hearing_availability,0.6919,✓
+"আমি অনলাইনে জমা একত্রীকরণ করেছি, শুনানির তারিখ এসএমএসে এসেছে, দূরে থাকায় কি মোবাইল দিয়ে অনলাইনে শুনানিতে অংশ নিতে পারি?",mutation_online_hearing_availability,mutation_online_hearing_availability,0.7789,✓
+"জমা একত্রীকরণ আবেদনের শুনানির এসএমএস পেয়েছি, বর্তমানে ঢাকা বাইরে আছি, কি অনলাইন লিংকে শুনানিতে যোগ দেওয়া যাবে?",mutation_online_hearing_availability,mutation_online_hearing_availability,0.6848,✓
+"ভূমি শুনানির সময় এসএমএসে জানানো হয়েছে, অনলাইনে যুক্ত হওয়া যাবে কি?",mutation_online_hearing_availability,mutation_online_hearing_availability,0.6847,✓
+"ভূমি শুনানির জন্য এসএমএস নোটিশ পেয়েছি, আমি কি ডিজিটাল শুনানিতে অংশ নিতে পারব?",mutation_online_hearing_availability,mutation_online_hearing_availability,0.6501,✓
+আমি আগে নাম কর্তনের আবেদন করেছি শুনানির জন্য ওয়েবসাইটে আবেদন করা যাবে কি?,mutation_online_hearing_availability,mutation_online_hearing_availability,0.7660,✓
+আগে করা নাম কর্তনের ফাইলের শুনানির জন্য অনলাইনে আবেদন করা যাবে কি?,mutation_online_hearing_availability,mutation_online_hearing_availability,0.7163,✓
+"ভার্চুয়াল ভূমি শুনানিতে যোগ দিতে চাই, লিংকটা কীভাবে পাব?",ldt_dakhila_authenticity_check,mutation_online_hearing_availability,0.5482,✗
+"অনলাইনে শুনানি করতে চাই, ফি বা নিয়ম কী?",mutation_online_hearing_availability,mutation_online_hearing_availability,0.6709,✓
+ভূমি মন্ত্রণালয়ের নামজারি সেবায় কি একই আবেদনে একাধিক উৎস দেখানো যায়?,mutation_multiple_applications_selection_procedure,mutation_multiple_applications_selection_procedure,0.7290,✓
+নামজারি করতে কি একইসাথে ভিন্ন ভিন্ন উৎস নির্বাচন করা যায়?,mutation_multiple_applications_selection_procedure,mutation_multiple_applications_selection_procedure,0.6081,✓
+খারিজের অনলাইন সেবা ফরমে কি একাধিক কারণ বা সূত্র একসাথে সিলেক্ট করা যাবে?,mutation_online_application_availability,mutation_multiple_applications_selection_procedure,0.6652,✗
+একটাই নামজারি আবেদনে কি একাধিক সূত্র দেখানো যায়?,mutation_multiple_applications_selection_procedure,mutation_multiple_applications_selection_procedure,0.5868,✓
+জমা একত্রীকরণের আবেদন করতে কি এক ফর্মেই একাধিক সূত্র নির্বাচন করা যাবে?,mutation_multiple_applications_selection_procedure,mutation_multiple_applications_selection_procedure,0.6969,✓
+জমা একত্রীকরণের অনলাইন ফর্মে কি একসাথে একাধিক সূত্র নির্বাচন করা যায়?,mutation_online_hearing_availability,mutation_multiple_applications_selection_procedure,0.6437,✗
+জমাভাগের আবেদন কি একাধিক সূত্র দিয়ে একবারেই করা যাবে?,mutation_multiple_applications_selection_procedure,mutation_multiple_applications_selection_procedure,0.6476,✓
+জমাভাগে কি একটা আবেদনেই একাধিক সূত্র সিলেক্ট করা যায়?,mutation_multiple_applications_selection_procedure,mutation_multiple_applications_selection_procedure,0.6616,✓
+ভূমি মন্ত্রণালয়ের নাম কর্তন ফরমে কি একাধিক প্রমাণপত্র একযোগে সিলেক্ট করতে পারি?,mutation_multiple_applications_selection_procedure,mutation_multiple_applications_selection_procedure,0.6726,✓
+ভূমি সেবার নাম কর্তন আবেদন ফর্মে কি একই সাথে একাধিক সূত্র নির্বাচন করা যাবে?,mutation_multiple_applications_selection_procedure,mutation_multiple_applications_selection_procedure,0.7354,✓
+ক্রয় ও উত্তরাধিকার দুটোই কি একটি আবেদনেই সম্পন্ন করা যায়?,mutation_multiple_applications_selection_procedure,mutation_multiple_applications_selection_procedure,0.6456,✓
+ক্রয় এবং উত্তরাধিকার উভয় ভিত্তিতে কি একত্রে নামজারি করা যাবে?,mutation_multiple_applications_selection_procedure,mutation_multiple_applications_selection_procedure,0.6807,✓
+"একটাই আবেদন দিয়ে কি ক্রয়, উত্তরাধিকার ও হেবা তিনটাই সিলেক্ট করা সম্ভব?",mutation_multiple_applications_selection_procedure,mutation_multiple_applications_selection_procedure,0.6828,✓
+"একই সাথে ক্রয়, উত্তরাধিকার ও হেবা সিলেক্ট করে আবেদন করা যাবে তো?",mutation_multiple_applications_selection_procedure,mutation_multiple_applications_selection_procedure,0.7241,✓
+"একই মৌজার ক্রয় ও হেবা দলিল আছে, ওয়ারিশসূত্রেও অংশ রয়েছে, মিউটেশন কি একবারেই করা যাবে?",mutation_multiple_applications_selection_procedure,mutation_multiple_applications_selection_procedure,0.6583,✓
+ক্রয় আর হেবার কাগজপত্র ও ওয়ারিশ সনদ নিয়ে কি একটি মিউটেশন আবেদনই যথেষ্ট?,mutation_multiple_applications_selection_procedure,mutation_multiple_applications_selection_procedure,0.7110,✓
+ই-নামজারি আবেদনে হেবা আর উত্তরাধিকার একসাথে সাবমিট করা যাবে কি?,mutation_multiple_applications_selection_procedure,mutation_multiple_applications_selection_procedure,0.7026,✓
+নামজারি ফরমে হেবা ও উত্তরাধিকার দুটো অপশন কি একসাথেই নির্বাচন করা যায়?,mutation_multiple_applications_selection_procedure,mutation_multiple_applications_selection_procedure,0.6656,✓
+ক্রয়কৃত ও উত্তরাধিকারসূত্রে পাওয়া জমির নামজারি কি একবারেই করা যাবে?,mutation_multiple_applications_selection_procedure,mutation_multiple_applications_selection_procedure,0.6458,✓
+ওয়ারিশ ও নিজের কেনা জমির খারিজ কি একসাথে করতে পারব?,mutation_multiple_applications_selection_procedure,mutation_multiple_applications_selection_procedure,0.6199,✓
+ডিজিটাল নামজারি আবেদনে একত্রে সর্বোচ্চ কয়টি সূত্র যোগ করা যাবে?,mutation_multiple_applications_selection_procedure,mutation_multiple_applications_selection_procedure,0.6610,✓
+জমির নামজারি অনলাইনে একসাথে সর্বোচ্চ কতটি সূত্র সিলেক্ট করা যায়?,mutation_online_application_availability,mutation_multiple_applications_selection_procedure,0.6782,✗
+অনলাইন নামজারি পোর্টালে কি ডিক্রি বন্দোবস্ত এবং এওয়াজ বা বিনিময় একত্রে নির্বাচন করার অপশন আছে?,mutation_multi_source_selection_decree_settlement_exchange,mutation_multi_source_selection_decree_settlement_exchange,0.6709,✓
+নামজারি আবেদন জমা দেয়ার সময় কি ডিক্রি বন্দোবস্ত এওয়াজ বা বিনিময় একযোগে যুক্ত করা যাবে?,mutation_multi_source_selection_decree_settlement_exchange,mutation_multi_source_selection_decree_settlement_exchange,0.6885,✓
+"ভূমি সেবায় কি ডিক্রি, বন্দোবস্ত, এওয়াজ, বিনিময় সূত্র একযোগে নির্বাচন করে খারিজ করা সম্ভব?",mutation_multi_source_selection_decree_settlement_exchange,mutation_multi_source_selection_decree_settlement_exchange,0.6355,✓
+"অনলাইন খারিজে ডিক্রি, বন্দোবস্ত, এওয়াজ, বিনিময় সবগুলো একসাথে সিলেক্ট করে খারিজ করতে পারব কি?",mutation_multi_source_selection_decree_settlement_exchange,mutation_multi_source_selection_decree_settlement_exchange,0.6700,✓
+ক্রয় ও ডিক্রি দুটো কারণ দেখিয়ে কি একসাথে নামজারি হবে?,mutation_multi_source_selection_decree_settlement_exchange,mutation_multi_source_selection_decree_settlement_exchange,0.6835,✓
+ক্রয় ও ডিক্রি দুটোই সিলেক্ট করলে কি এক মিউটেশন নেয়া হবে?,mutation_multi_source_selection_decree_settlement_exchange,mutation_multi_source_selection_decree_settlement_exchange,0.7411,✓
+"মিউটেশনের জন্য কি এক আবেদনেই বন্দোবস্ত, এওয়াজ ও বিনিময় একসাথে সিলেক্ট করা সম্ভব?",mutation_multi_source_selection_decree_settlement_exchange,mutation_multi_source_selection_decree_settlement_exchange,0.6755,✓
+"ভূমি সেবায় কি একসাথে বন্দোবস্ত, এওয়াজ এবং বিনিময় নির্বাচন করে আবেদন করা যাবে?",mutation_multi_source_selection_decree_settlement_exchange,mutation_multi_source_selection_decree_settlement_exchange,0.6418,✓
+দুইখানা দলিল দিয়ে কি এক ফাইলেই নামজারি আবেদন দেওয়া যায়?,mutation_multi_source_selection_decree_settlement_exchange,mutation_multi_source_selection_decree_settlement_exchange,0.6738,✓
+"দুইটি দলিল একত্রে দিয়ে নামজারি করতে পারি কি, না কি আলাদা আবেদন দরকার?",mutation_multi_source_selection_decree_settlement_exchange,mutation_multi_source_selection_decree_settlement_exchange,0.7507,✓
